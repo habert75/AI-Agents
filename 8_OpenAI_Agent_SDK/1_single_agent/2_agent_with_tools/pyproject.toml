@@ -1,0 +1,12 @@
+[project]
+name = "2-simplest-with-tools"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "openai-agents>=0.4.1",
+    "playwright>=1.55.0",
+    "pydantic>=2.10.7,<2.12",
+    "python-dotenv>=1.1.1",
+    "yfinance>=0.2.66",
+]

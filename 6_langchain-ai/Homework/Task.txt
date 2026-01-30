@@ -1,0 +1,7 @@
+A langgraph agent which answer user's queries about individual. It should combine information about the person based on data found in vector database together with information about individual found using tavily mcp tool
+
+The agent should process users request as follows:
+
+retrieve relevant information about individual in documents stored in chromad db
+retrieve information relevant to individual using tavily mcp tools
+Combine information and save the results in a txt file

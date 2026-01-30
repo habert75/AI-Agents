@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  redis:
+    build: .
+    container_name: agent-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      # Persist Redis data
+      - redis-data:/data
+    restart: unless-stopped
+    networks:
+      - agent-network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 3
+
+volumes:
+  redis-data:
+    driver: local
+
+networks:
+  agent-network:
+    driver: bridge

@@ -1,0 +1,20 @@
+{
+  "type": "AIMessage",
+  "content": "",
+  "tool_calls": [
+    {
+      "name": "keyboard_hotkey",
+      "args": {
+        "keys": [
+          "win",
+          "r"
+        ]
+      },
+      "id": "call_Fpu8snBgoLO7A7kkxOUvBEPM",
+      "type": "tool_call"
+    }
+  ],
+  "additional_kwargs": {
+    "refusal": null
+  }
+}

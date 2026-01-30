@@ -1,0 +1,86 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: langgraph-agent
+  labels:
+    app: langgraph-agent
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: langgraph-agent
+  template:
+    metadata:
+      labels:
+        app: langgraph-agent
+    spec:
+      containers:
+        - name: langgraph-agent
+          image: langgraph-agent:latest
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: OPENAI_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: langgraph-agent-secrets
+                  key: OPENAI_API_KEY
+            - name: TAVILY_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: langgraph-agent-secrets
+                  key: TAVILY_API_KEY
+            - name: LANGSMITH_TRACING
+              valueFrom:
+                secretKeyRef:
+                  name: langgraph-agent-secrets
+                  key: LANGSMITH_TRACING
+            - name: LANGSMITH_ENDPOINT
+              valueFrom:
+                secretKeyRef:
+                  name: langgraph-agent-secrets
+                  key: LANGSMITH_ENDPOINT
+            - name: LANGSMITH_PROJECT
+              valueFrom:
+                secretKeyRef:
+                  name: langgraph-agent-secrets
+                  key: LANGSMITH_PROJECT
+            - name: LANGSMITH_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: langgraph-agent-secrets
+                  key: LANGSMITH_API_KEY
+          ports:
+            - containerPort: 8005
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8005
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8005
+            initialDelaySeconds: 10
+            periodSeconds: 20
+          resources:
+            requests:
+              cpu: 250m
+              memory: 512Mi
+            limits:
+              cpu: 500m
+              memory: 1Gi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: langgraph-agent
+spec:
+  type: LoadBalancer
+  selector:
+    app: langgraph-agent
+  ports:
+    - name: http
+      port: 8005
+      targetPort: 8005
+      protocol: TCP

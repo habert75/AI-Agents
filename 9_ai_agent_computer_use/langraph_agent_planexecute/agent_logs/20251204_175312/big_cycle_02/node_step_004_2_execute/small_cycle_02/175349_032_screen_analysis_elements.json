@@ -1,0 +1,691 @@
+[
+  {
+    "type": "text",
+    "bbox": [
+      0.14421364665031433,
+      0.2097107470035553,
+      0.17270030081272125,
+      0.22417356073856354
+    ],
+    "interactivity": false,
+    "content": "Untitled",
+    "source": "box_ocr_content_ocr",
+    "id": 0
+  },
+  {
+    "type": "text",
+    "bbox": [
+      0.48367953300476074,
+      0.23863635957241058,
+      0.533531129360199,
+      0.2572314143180847
+    ],
+    "interactivity": false,
+    "content": "B I 6",
+    "source": "box_ocr_content_ocr",
+    "id": 1
+  },
+  {
+    "type": "text",
+    "bbox": [
+      0.1406528204679489,
+      0.8502066135406494,
+      0.15727002918720245,
+      0.8646694421768188
+    ],
+    "interactivity": false,
+    "content": "Col 1",
+    "source": "box_ocr_content_ocr",
+    "id": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      0.29614242911338806,
+      0.8502066135406494,
+      0.32937684655189514,
+      0.8646694421768188
+    ],
+    "interactivity": false,
+    "content": "Plain text",
+    "source": "box_ocr_content_ocr",
+    "id": 3
+  },
+  {
+    "type": "text",
+    "bbox": [
+      0.6356083154678345,
+      0.8502066135406494,
+      0.6545994281768799,
+      0.8646694421768188
+    ],
+    "interactivity": false,
+    "content": "100%",
+    "source": "box_ocr_content_ocr",
+    "id": 4
+  },
+  {
+    "type": "text",
+    "bbox": [
+      0.6759644150733948,
+      0.8502066135406494,
+      0.7293768525123596,
+      0.8667355179786682
+    ],
+    "interactivity": false,
+    "content": "Windows (CRLF}",
+    "source": "box_ocr_content_ocr",
+    "id": 5
+  },
+  {
+    "type": "text",
+    "bbox": [
+      0.775667667388916,
+      0.8502066135406494,
+      0.7970326542854309,
+      0.8646694421768188
+    ],
+    "interactivity": false,
+    "content": "UTF-8",
+    "source": "box_ocr_content_ocr",
+    "id": 6
+  },
+  {
+    "type": "text",
+    "bbox": [
+      0.029080118983983994,
+      0.9597107172012329,
+      0.045697327703237534,
+      0.9741735458374023
+    ],
+    "interactivity": false,
+    "content": "37'F",
+    "source": "box_ocr_content_ocr",
+    "id": 7
+  },
+  {
+    "type": "text",
+    "bbox": [
+      0.029080118983983994,
+      0.9783057570457458,
+      0.07655785977840424,
+      0.9927685856819153
+    ],
+    "interactivity": false,
+    "content": "Mosty cloudy",
+    "source": "box_ocr_content_ocr",
+    "id": 8
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.3297988772392273,
+      0.955263614654541,
+      0.46134233474731445,
+      0.9926121234893799
+    ],
+    "interactivity": true,
+    "content": "Search ",
+    "source": "box_yolo_content_ocr",
+    "id": 9
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.0013435601722449064,
+      0.10421810299158096,
+      0.04284287616610527,
+      0.1979716718196869
+    ],
+    "interactivity": true,
+    "content": "Microsoft Edge ",
+    "source": "box_yolo_content_ocr",
+    "id": 10
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.0,
+      0.2081429362297058,
+      0.04757525026798248,
+      0.29970404505729675
+    ],
+    "interactivity": true,
+    "content": "Visual Studio Code ",
+    "source": "box_yolo_content_ocr",
+    "id": 11
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5422646403312683,
+      0.006233443971723318,
+      0.5841248631477356,
+      0.09421774744987488
+    ],
+    "interactivity": true,
+    "content": "Learn about this picture ",
+    "source": "box_yolo_content_ocr",
+    "id": 12
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.41492921113967896,
+      0.2333948165178299,
+      0.4414141774177551,
+      0.2617393136024475
+    ],
+    "interactivity": true,
+    "content": "H1 ~ ",
+    "source": "box_yolo_content_ocr",
+    "id": 13
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.0,
+      0.0018900650320574641,
+      0.04407871514558792,
+      0.09652095288038254
+    ],
+    "interactivity": true,
+    "content": "Recycle Bin ",
+    "source": "box_yolo_content_ocr",
+    "id": 14
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.9178888201713562,
+      0.9539885520935059,
+      0.9501741528511047,
+      0.9930471777915955
+    ],
+    "interactivity": true,
+    "content": "ch)) ",
+    "source": "box_yolo_content_ocr",
+    "id": 15
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.4464031159877777,
+      0.23144137859344482,
+      0.4740123748779297,
+      0.26170021295547485
+    ],
+    "interactivity": true,
+    "content": "F v ",
+    "source": "box_yolo_content_ocr",
+    "id": 16
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5365369915962219,
+      0.22972926497459412,
+      0.5531713366508484,
+      0.2646055221557617
+    ],
+    "interactivity": true,
+    "content": "Ak ",
+    "source": "box_yolo_content_ocr",
+    "id": 17
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.11358341574668884,
+      0.23156894743442535,
+      0.1387217491865158,
+      0.2643495500087738
+    ],
+    "interactivity": true,
+    "content": "File ",
+    "source": "box_yolo_content_ocr",
+    "id": 18
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.14231443405151367,
+      0.23225700855255127,
+      0.16932062804698944,
+      0.2638072073459625
+    ],
+    "interactivity": true,
+    "content": "Edit ",
+    "source": "box_yolo_content_ocr",
+    "id": 19
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.9514238834381104,
+      0.9502162933349609,
+      0.9954562187194824,
+      0.9950499534606934
+    ],
+    "interactivity": true,
+    "content": "7.53 12/4/2025 ",
+    "source": "box_yolo_content_ocr",
+    "id": 20
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.17240643501281738,
+      0.23216921091079712,
+      0.2058996707201004,
+      0.26371973752975464
+    ],
+    "interactivity": true,
+    "content": "View ",
+    "source": "box_yolo_content_ocr",
+    "id": 21
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.168344184756279,
+      0.8390929102897644,
+      0.2937556803226471,
+      0.8717364072799683
+    ],
+    "interactivity": true,
+    "content": "Cnaracters ",
+    "source": "box_yolo_content_ocr",
+    "id": 22
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.49082720279693604,
+      0.957004189491272,
+      0.5123666524887085,
+      0.9904515147209167
+    ],
+    "interactivity": true,
+    "content": "Microsoft 365",
+    "source": "box_yolo_content_yolo",
+    "id": 23
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.8023338317871094,
+      0.18596912920475006,
+      0.8260188698768616,
+      0.22228318452835083
+    ],
+    "interactivity": true,
+    "content": "Maximize",
+    "source": "box_yolo_content_yolo",
+    "id": 24
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5437118411064148,
+      0.9572241902351379,
+      0.5639678835868835,
+      0.991472601890564
+    ],
+    "interactivity": true,
+    "content": "Microsoft Edge browser.",
+    "source": "box_yolo_content_yolo",
+    "id": 25
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5171156525611877,
+      0.956432580947876,
+      0.5396692752838135,
+      0.9902658462524414
+    ],
+    "interactivity": true,
+    "content": "folder",
+    "source": "box_yolo_content_yolo",
+    "id": 26
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.672044575214386,
+      0.9562594294548035,
+      0.6957046389579773,
+      0.9983755946159363
+    ],
+    "interactivity": true,
+    "content": "Lime",
+    "source": "box_yolo_content_yolo",
+    "id": 27
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.4636527895927429,
+      0.9567960500717163,
+      0.48533323407173157,
+      0.9936832785606384
+    ],
+    "interactivity": true,
+    "content": "Copy",
+    "source": "box_yolo_content_yolo",
+    "id": 28
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.8983299136161804,
+      0.9547804594039917,
+      0.9177300930023193,
+      0.9912763237953186
+    ],
+    "interactivity": true,
+    "content": "Arrow",
+    "source": "box_yolo_content_yolo",
+    "id": 29
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.6458269953727722,
+      0.9577401280403137,
+      0.6691723465919495,
+      0.9983519315719604
+    ],
+    "interactivity": true,
+    "content": "Mail",
+    "source": "box_yolo_content_yolo",
+    "id": 30
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.11448682099580765,
+      0.1943618208169937,
+      0.1375877559185028,
+      0.23155346512794495
+    ],
+    "interactivity": true,
+    "content": "folder",
+    "source": "box_yolo_content_yolo",
+    "id": 31
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.7779721617698669,
+      0.2311442792415619,
+      0.8059861660003662,
+      0.2628297507762909
+    ],
+    "interactivity": true,
+    "content": "Microsoft Edge browser",
+    "source": "box_yolo_content_yolo",
+    "id": 32
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.51630038022995,
+      0.22895370423793793,
+      0.5359922051429749,
+      0.2648860216140747
+    ],
+    "interactivity": true,
+    "content": "Link",
+    "source": "box_yolo_content_yolo",
+    "id": 33
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.7774654626846313,
+      0.18603777885437012,
+      0.7971894145011902,
+      0.22233031690120697
+    ],
+    "interactivity": true,
+    "content": "Minimize",
+    "source": "box_yolo_content_yolo",
+    "id": 34
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.8811176419258118,
+      0.9576319456100464,
+      0.8971942663192749,
+      0.9893854856491089
+    ],
+    "interactivity": true,
+    "content": "Go to the next item",
+    "source": "box_yolo_content_yolo",
+    "id": 35
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5690431594848633,
+      0.9578520059585571,
+      0.5894483327865601,
+      0.9914002418518066
+    ],
+    "interactivity": true,
+    "content": "Microsoft Office",
+    "source": "box_yolo_content_yolo",
+    "id": 36
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.8122241497039795,
+      0.2301047146320343,
+      0.8303040862083435,
+      0.26405069231987
+    ],
+    "interactivity": true,
+    "content": "a user profile or account.",
+    "source": "box_yolo_content_yolo",
+    "id": 37
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.4793863594532013,
+      0.22929440438747406,
+      0.4962562322616577,
+      0.26443323493003845
+    ],
+    "interactivity": true,
+    "content": "Bold",
+    "source": "box_yolo_content_yolo",
+    "id": 38
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.49724364280700684,
+      0.22962017357349396,
+      0.5151511430740356,
+      0.26479408144950867
+    ],
+    "interactivity": true,
+    "content": "Italic",
+    "source": "box_yolo_content_yolo",
+    "id": 39
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.6228775978088379,
+      0.9573425650596619,
+      0.6426177024841309,
+      0.9982295632362366
+    ],
+    "interactivity": true,
+    "content": "Toggle Terminal",
+    "source": "box_yolo_content_yolo",
+    "id": 40
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.8319504261016846,
+      0.2301817536354065,
+      0.8501222729682922,
+      0.2642148733139038
+    ],
+    "interactivity": true,
+    "content": "Settings",
+    "source": "box_yolo_content_yolo",
+    "id": 41
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5946629047393799,
+      0.9573596119880676,
+      0.6161724925041199,
+      0.9922498464584351
+    ],
+    "interactivity": true,
+    "content": "Microsoft Outlook",
+    "source": "box_yolo_content_yolo",
+    "id": 42
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.8307009339332581,
+      0.18652856349945068,
+      0.8519126176834106,
+      0.22229114174842834
+    ],
+    "interactivity": true,
+    "content": "Close",
+    "source": "box_yolo_content_yolo",
+    "id": 43
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.30556315183639526,
+      0.9587297439575195,
+      0.3271302282810211,
+      0.9937690496444702
+    ],
+    "interactivity": true,
+    "content": "Windows",
+    "source": "box_yolo_content_yolo",
+    "id": 44
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.28620651364326477,
+      0.20164898037910461,
+      0.30373066663742065,
+      0.22727331519126892
+    ],
+    "interactivity": true,
+    "content": "Add",
+    "source": "box_yolo_content_yolo",
+    "id": 45
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.26103001832962036,
+      0.20108668506145477,
+      0.277063250541687,
+      0.2307618260383606
+    ],
+    "interactivity": true,
+    "content": "Close",
+    "source": "box_yolo_content_yolo",
+    "id": 46
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.006351360119879246,
+      0.9506767392158508,
+      0.029304007068276405,
+      0.9948055148124695
+    ],
+    "interactivity": true,
+    "content": "Notifications",
+    "source": "box_yolo_content_yolo",
+    "id": 47
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      4.6212600864237174e-05,
+      0.9491357803344727,
+      0.005671671591699123,
+      0.9958627223968506
+    ],
+    "interactivity": true,
+    "content": "a text box or label.",
+    "source": "box_yolo_content_yolo",
+    "id": 48
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5583074688911438,
+      0.230351984500885,
+      0.5670917630195618,
+      0.2629086375236511
+    ],
+    "interactivity": true,
+    "content": "a document or file.",
+    "source": "box_yolo_content_yolo",
+    "id": 49
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.9944849014282227,
+      0.9498845338821411,
+      1.0,
+      0.9936182498931885
+    ],
+    "interactivity": true,
+    "content": "a loading or buffering indicator.",
+    "source": "box_yolo_content_yolo",
+    "id": 50
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.4624877870082855,
+      0.09552740305662155,
+      0.49967992305755615,
+      0.1458020955324173
+    ],
+    "interactivity": true,
+    "content": "a navigation or map.",
+    "source": "box_yolo_content_yolo",
+    "id": 51
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.6231949329376221,
+      0.09154029190540314,
+      0.6743751764297485,
+      0.12395817041397095
+    ],
+    "interactivity": true,
+    "content": "Firefox",
+    "source": "box_yolo_content_yolo",
+    "id": 52
+  }
+]

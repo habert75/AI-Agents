@@ -1,0 +1,18 @@
+{
+  "type": "AIMessage",
+  "content": "",
+  "tool_calls": [
+    {
+      "name": "mouse_click",
+      "args": {
+        "x": 169,
+        "y": 876
+      },
+      "id": "call_jrRoFHcInfrTcLavCtsJ3nRd",
+      "type": "tool_call"
+    }
+  ],
+  "additional_kwargs": {
+    "refusal": null
+  }
+}

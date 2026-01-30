@@ -1,0 +1,7 @@
+{
+  "type": "AIMessage",
+  "content": "Notepad is open and the joke has been written:\n\n\"Why don't scientists trust atoms? Because they make up everything!\"\n\nIf you need anything else done with this file or want to save it, let me know!",
+  "additional_kwargs": {
+    "refusal": null
+  }
+}

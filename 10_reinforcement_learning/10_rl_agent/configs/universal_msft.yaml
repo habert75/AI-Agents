@@ -1,0 +1,47 @@
+# Universal configuration for MSFT stock - works with both PPO and DQN agents
+# This config includes parameters for both algorithms
+# Each agent will use only the parameters it needs
+
+data:
+  source: yahoo
+  ticker: MSFT
+  start_date: "2013-01-01"
+  end_date: "2025-07-20"
+
+environment:
+  initial_balance: 10000
+  commission: 0.001           # 0.1% transaction cost
+  window_size: 20             # 20 days of historical data
+  max_position_size: 1.0      # Can use full portfolio for positions
+
+agent:
+  # Common parameters used by both agents
+  learning_rate: 0.0002       # Middle ground between PPO (3e-4) and DQN (1e-4)
+  batch_size: 64              # Works well for both
+  gamma: 0.99                 # Discount factor - same for both
+  
+  # PPO-specific parameters (ignored by DQN)
+  n_steps: 2048               # Steps before policy update
+  n_epochs: 10                # Epochs per update
+  gae_lambda: 0.95            # GAE parameter for advantage estimation
+  clip_range: 0.2             # PPO clipping parameter
+  ent_coef: 0.01              # Entropy coefficient for exploration
+  vf_coef: 0.5                # Value function coefficient
+  max_grad_norm: 0.5          # Gradient clipping
+  
+  # DQN-specific parameters (ignored by PPO)
+  buffer_size: 1000000        # Replay buffer size
+  learning_starts: 50000      # Steps before learning starts
+  tau: 1.0                    # Target network update frequency
+  exploration_fraction: 0.15  # 15% of training for exploration decay
+  exploration_initial_eps: 1.0 # Start with full exploration
+  exploration_final_eps: 0.05  # End with 5% exploration
+  train_freq: 4               # Update every 4 steps
+  gradient_steps: 1           # Gradient steps per update
+  target_update_interval: 10000 # Steps between target network updates
+
+training:
+  total_timesteps: 100000     # Total training steps
+  eval_freq: 20000            # Evaluate every 20k steps
+  save_freq: 25000            # Save model every 25k steps
+  eval_episodes: 5            # Episodes for evaluation

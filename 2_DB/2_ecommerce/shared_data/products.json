@@ -1,0 +1,1271 @@
+[
+  {
+    "id": 1,
+    "name": "InnoCore Speaker",
+    "description": "Professional-grade speaker featuring cutting-edge innovation. Perfect for work and entertainment.",
+    "category": "Electronics",
+    "brand": "InnoCore",
+    "price": 1283,
+    "currency": "USD",
+    "in_stock": false,
+    "stock_quantity": 26,
+    "rating": 4.8,
+    "review_count": 256,
+    "sku": "ELE-000001",
+    "weight": 4.67,
+    "dimensions": {
+      "length": 48.0,
+      "width": 15.1,
+      "height": 4.5,
+      "unit": "cm"
+    },
+    "features": {
+      "power": "Battery",
+      "warranty": "3 years",
+      "connectivity": "USB"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "speaker",
+      "device",
+      "gadget",
+      "tech",
+      "electronics"
+    ],
+    "created_at": "2025-05-10 03:23:16",
+    "updated_at": "2025-11-26 23:36:07"
+  },
+  {
+    "id": 2,
+    "name": "ProGear Mouse Elite",
+    "description": "High-performance elite from ProGear. Advanced technology meets sleek design for exceptional user experience.",
+    "category": "Electronics",
+    "brand": "ProGear",
+    "price": 359,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 87,
+    "rating": 3.4,
+    "review_count": 423,
+    "sku": "ELE-000002",
+    "weight": 4.1,
+    "dimensions": {
+      "length": 16.4,
+      "width": 49.8,
+      "height": 28.4,
+      "unit": "cm"
+    },
+    "features": {
+      "power": "Battery",
+      "warranty": "2 years",
+      "connectivity": "Wired"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "mouse",
+      "device",
+      "gadget",
+      "tech",
+      "electronics"
+    ],
+    "created_at": "2025-01-22 04:18:30",
+    "updated_at": "2025-11-30 08:57:26"
+  },
+  {
+    "id": 3,
+    "name": "SmartLine Smartwatch Plus",
+    "description": "Professional-grade plus featuring cutting-edge innovation. Perfect for work and entertainment.",
+    "category": "Electronics",
+    "brand": "SmartLine",
+    "price": 737,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 1,
+    "rating": 4.3,
+    "review_count": 485,
+    "sku": "ELE-000003",
+    "weight": 1.69,
+    "dimensions": {
+      "length": 42.6,
+      "width": 28.4,
+      "height": 5.6,
+      "unit": "cm"
+    },
+    "features": {
+      "power": "Battery",
+      "warranty": "1 year",
+      "connectivity": "Wired"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "smartwatch",
+      "device",
+      "gadget",
+      "tech",
+      "electronics"
+    ],
+    "created_at": "2025-07-02 16:14:37",
+    "updated_at": "2025-11-30 01:46:40"
+  },
+  {
+    "id": 4,
+    "name": "DigitalEdge Tablet",
+    "description": "Professional-grade tablet featuring cutting-edge innovation. Perfect for work and entertainment.",
+    "category": "Electronics",
+    "brand": "DigitalEdge",
+    "price": 643,
+    "currency": "USD",
+    "in_stock": false,
+    "stock_quantity": 32,
+    "rating": 3.7,
+    "review_count": 266,
+    "sku": "ELE-000004",
+    "weight": 0.59,
+    "dimensions": {
+      "length": 48.5,
+      "width": 45.1,
+      "height": 13.6,
+      "unit": "cm"
+    },
+    "features": {
+      "screen_size": "8\"",
+      "storage": "512GB",
+      "processor": "Apple A14",
+      "battery": "7000mAh"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "device",
+      "gadget",
+      "tablet",
+      "tech",
+      "electronics"
+    ],
+    "created_at": "2025-08-02 19:47:10",
+    "updated_at": "2025-11-06 02:56:30"
+  },
+  {
+    "id": 5,
+    "name": "DigitalEdge Camera",
+    "description": "Premium camera with superior build quality. Designed for performance and reliability.",
+    "category": "Electronics",
+    "brand": "DigitalEdge",
+    "price": 1694,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 12,
+    "rating": 4.2,
+    "review_count": 104,
+    "sku": "ELE-000005",
+    "weight": 3.01,
+    "dimensions": {
+      "length": 39.1,
+      "width": 46.7,
+      "height": 3.9,
+      "unit": "cm"
+    },
+    "features": {
+      "power": "AC Power",
+      "warranty": "2 years",
+      "connectivity": "USB"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "device",
+      "gadget",
+      "camera",
+      "tech",
+      "electronics"
+    ],
+    "created_at": "2025-05-24 09:25:37",
+    "updated_at": "2025-11-06 08:19:42"
+  },
+  {
+    "id": 6,
+    "name": "DigitalMax Laptop Max",
+    "description": "High-performance max from DigitalMax. Advanced technology meets sleek design for exceptional user experience.",
+    "category": "Electronics",
+    "brand": "DigitalMax",
+    "price": 4078,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 42,
+    "rating": 3.9,
+    "review_count": 303,
+    "sku": "ELE-000006",
+    "weight": 4.45,
+    "dimensions": {
+      "length": 39.6,
+      "width": 20.4,
+      "height": 24.5,
+      "unit": "cm"
+    },
+    "features": {
+      "processor": "Intel i7",
+      "ram": "32GB",
+      "storage": "512GB SSD",
+      "screen_size": "13.3\""
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "work",
+      "device",
+      "gadget",
+      "computing",
+      "laptop",
+      "tech",
+      "electronics"
+    ],
+    "created_at": "2025-07-22 06:59:59",
+    "updated_at": "2025-11-25 06:19:13"
+  },
+  {
+    "id": 7,
+    "name": "ElegantLine Sweater Ultra",
+    "description": "Trendy ultra designed for comfort and style. Quality craftsmanship meets modern fashion.",
+    "category": "Clothing",
+    "brand": "ElegantLine",
+    "price": 50.0,
+    "currency": "USD",
+    "in_stock": false,
+    "stock_quantity": 89,
+    "rating": 3.5,
+    "review_count": 490,
+    "sku": "CLO-000007",
+    "weight": 1.86,
+    "dimensions": {
+      "length": 8.9,
+      "width": 35.9,
+      "height": 15.6,
+      "unit": "cm"
+    },
+    "features": {
+      "size": "L",
+      "color": "Green",
+      "material": "Wool"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "green",
+      "fashion",
+      "style",
+      "clothing",
+      "apparel",
+      "size-l",
+      "wool",
+      "sweater"
+    ],
+    "created_at": "2025-01-23 20:18:52",
+    "updated_at": "2025-11-14 03:14:26"
+  },
+  {
+    "id": 8,
+    "name": "TrendSetter Hoodie Max",
+    "description": "Stylish and comfortable max from TrendSetter. Premium materials and perfect fit for any occasion.",
+    "category": "Clothing",
+    "brand": "TrendSetter",
+    "price": 116,
+    "currency": "USD",
+    "in_stock": false,
+    "stock_quantity": 69,
+    "rating": 3.5,
+    "review_count": 179,
+    "sku": "CLO-000008",
+    "weight": 1.91,
+    "dimensions": {
+      "length": 10.3,
+      "width": 37.8,
+      "height": 2.9,
+      "unit": "cm"
+    },
+    "features": {
+      "size": "M",
+      "color": "Gray",
+      "material": "Denim"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "fashion",
+      "hoodie",
+      "style",
+      "denim",
+      "clothing",
+      "gray",
+      "apparel",
+      "size-m"
+    ],
+    "created_at": "2025-09-22 02:38:00",
+    "updated_at": "2025-11-14 12:56:49"
+  },
+  {
+    "id": 9,
+    "name": "StreetWear Hoodie Elite",
+    "description": "Stylish and comfortable elite from StreetWear. Premium materials and perfect fit for any occasion.",
+    "category": "Clothing",
+    "brand": "StreetWear",
+    "price": 89,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 59,
+    "rating": 3.4,
+    "review_count": 390,
+    "sku": "CLO-000009",
+    "weight": 0.52,
+    "dimensions": {
+      "length": 37.1,
+      "width": 40.4,
+      "height": 22.5,
+      "unit": "cm"
+    },
+    "features": {
+      "size": "XS",
+      "color": "Navy",
+      "material": "Cotton"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "size-xs",
+      "fashion",
+      "cotton",
+      "navy",
+      "hoodie",
+      "style",
+      "clothing",
+      "apparel"
+    ],
+    "created_at": "2025-10-09 08:28:52",
+    "updated_at": "2025-11-28 03:41:11"
+  },
+  {
+    "id": 10,
+    "name": "StyleCraft Jeans X",
+    "description": "Stylish and comfortable x from StyleCraft. Premium materials and perfect fit for any occasion.",
+    "category": "Clothing",
+    "brand": "StyleCraft",
+    "price": 197,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 14,
+    "rating": 4.2,
+    "review_count": 426,
+    "sku": "CLO-000010",
+    "weight": 0.7,
+    "dimensions": {
+      "length": 18.8,
+      "width": 23.8,
+      "height": 6.9,
+      "unit": "cm"
+    },
+    "features": {
+      "size": "L",
+      "color": "Black",
+      "material": "Denim"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "fashion",
+      "style",
+      "jeans",
+      "denim",
+      "clothing",
+      "apparel",
+      "size-l",
+      "black"
+    ],
+    "created_at": "2025-09-27 11:46:42",
+    "updated_at": "2025-11-25 06:59:59"
+  },
+  {
+    "id": 11,
+    "name": "FashionForward Pants Elite",
+    "description": "Stylish and comfortable elite from FashionForward. Premium materials and perfect fit for any occasion.",
+    "category": "Clothing",
+    "brand": "FashionForward",
+    "price": 162,
+    "currency": "USD",
+    "in_stock": false,
+    "stock_quantity": 1,
+    "rating": 5.0,
+    "review_count": 109,
+    "sku": "CLO-000011",
+    "weight": 4.94,
+    "dimensions": {
+      "length": 43.7,
+      "width": 25.1,
+      "height": 13.4,
+      "unit": "cm"
+    },
+    "features": {
+      "size": "XXL",
+      "color": "Blue",
+      "material": "Polyester"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "blue",
+      "fashion",
+      "style",
+      "clothing",
+      "size-xxl",
+      "apparel",
+      "pants",
+      "polyester"
+    ],
+    "created_at": "2025-04-21 17:03:11",
+    "updated_at": "2025-11-01 20:19:55"
+  },
+  {
+    "id": 12,
+    "name": "CasualPlus Jeans",
+    "description": "Trendy jeans designed for comfort and style. Quality craftsmanship meets modern fashion.",
+    "category": "Clothing",
+    "brand": "CasualPlus",
+    "price": 183,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 57,
+    "rating": 4.9,
+    "review_count": 176,
+    "sku": "CLO-000012",
+    "weight": 1.69,
+    "dimensions": {
+      "length": 39.2,
+      "width": 27.0,
+      "height": 23.1,
+      "unit": "cm"
+    },
+    "features": {
+      "size": "S",
+      "color": "White",
+      "material": "Cotton Blend"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "fashion",
+      "style",
+      "size-s",
+      "jeans",
+      "clothing",
+      "cotton blend",
+      "apparel",
+      "white"
+    ],
+    "created_at": "2025-06-01 15:08:25",
+    "updated_at": "2025-11-23 05:45:47"
+  },
+  {
+    "id": 13,
+    "name": "DeepThought Biography",
+    "description": "Must-read biography offering valuable knowledge. Thoughtfully written and expertly crafted.",
+    "category": "Books",
+    "brand": "DeepThought",
+    "price": 46.5,
+    "currency": "USD",
+    "in_stock": false,
+    "stock_quantity": 1,
+    "rating": 3.2,
+    "review_count": 443,
+    "sku": "BOO-000013",
+    "weight": 4.29,
+    "dimensions": {
+      "length": 32.0,
+      "width": 32.9,
+      "height": 3.1,
+      "unit": "cm"
+    },
+    "features": {
+      "pages": 318,
+      "format": "E-book",
+      "language": "English",
+      "isbn": "978-1-69981-678-3"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "biography",
+      "books",
+      "literature",
+      "education",
+      "reading"
+    ],
+    "created_at": "2025-04-25 21:09:21",
+    "updated_at": "2025-11-05 19:46:43"
+  },
+  {
+    "id": 14,
+    "name": "ClearPath Romance Elite",
+    "description": "Engaging elite that captivates readers. Well-researched content and compelling narrative.",
+    "category": "Books",
+    "brand": "ClearPath",
+    "price": 41.0,
+    "currency": "USD",
+    "in_stock": false,
+    "stock_quantity": 90,
+    "rating": 3.3,
+    "review_count": 373,
+    "sku": "BOO-000014",
+    "weight": 4.25,
+    "dimensions": {
+      "length": 20.4,
+      "width": 23.7,
+      "height": 10.6,
+      "unit": "cm"
+    },
+    "features": {
+      "pages": 452,
+      "format": "E-book",
+      "language": "English",
+      "isbn": "978-1-284-08678-2"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "romance",
+      "books",
+      "literature",
+      "education",
+      "reading"
+    ],
+    "created_at": "2025-06-28 00:00:58",
+    "updated_at": "2025-11-10 18:36:04"
+  },
+  {
+    "id": 15,
+    "name": "WisdomBooks Cookbook",
+    "description": "Comprehensive cookbook perfect for learning and entertainment. Expert insights and clear presentation.",
+    "category": "Books",
+    "brand": "WisdomBooks",
+    "price": 36.0,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 73,
+    "rating": 3.4,
+    "review_count": 214,
+    "sku": "BOO-000015",
+    "weight": 4.09,
+    "dimensions": {
+      "length": 20.2,
+      "width": 49.1,
+      "height": 28.3,
+      "unit": "cm"
+    },
+    "features": {
+      "pages": 606,
+      "format": "Hardcover",
+      "language": "English",
+      "isbn": "978-1-03-963571-5"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "books",
+      "literature",
+      "education",
+      "cookbook",
+      "reading"
+    ],
+    "created_at": "2025-03-25 13:55:01",
+    "updated_at": "2025-11-22 23:17:15"
+  },
+  {
+    "id": 16,
+    "name": "InsightPublishing History",
+    "description": "Must-read history offering valuable knowledge. Thoughtfully written and expertly crafted.",
+    "category": "Books",
+    "brand": "InsightPublishing",
+    "price": 58,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 9,
+    "rating": 4.8,
+    "review_count": 308,
+    "sku": "BOO-000016",
+    "weight": 2.62,
+    "dimensions": {
+      "length": 5.5,
+      "width": 5.6,
+      "height": 8.3,
+      "unit": "cm"
+    },
+    "features": {
+      "pages": 693,
+      "format": "Paperback",
+      "language": "English",
+      "isbn": "978-0-484-73107-2"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "books",
+      "literature",
+      "education",
+      "history",
+      "reading"
+    ],
+    "created_at": "2025-11-21 12:21:15",
+    "updated_at": "2025-11-27 06:14:38"
+  },
+  {
+    "id": 17,
+    "name": "BrightMinds Novel",
+    "description": "Must-read novel offering valuable knowledge. Thoughtfully written and expertly crafted.",
+    "category": "Books",
+    "brand": "BrightMinds",
+    "price": 61,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 39,
+    "rating": 4.3,
+    "review_count": 95,
+    "sku": "BOO-000017",
+    "weight": 0.28,
+    "dimensions": {
+      "length": 49.5,
+      "width": 9.5,
+      "height": 12.5,
+      "unit": "cm"
+    },
+    "features": {
+      "pages": 422,
+      "format": "Hardcover",
+      "language": "English",
+      "isbn": "978-0-421-49792-4"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "books",
+      "novel",
+      "literature",
+      "education",
+      "reading"
+    ],
+    "created_at": "2025-01-10 00:28:08",
+    "updated_at": "2025-11-27 06:55:38"
+  },
+  {
+    "id": 18,
+    "name": "ClearPath Novel Plus",
+    "description": "Comprehensive plus perfect for learning and entertainment. Expert insights and clear presentation.",
+    "category": "Books",
+    "brand": "ClearPath",
+    "price": 85,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 29,
+    "rating": 3.1,
+    "review_count": 405,
+    "sku": "BOO-000018",
+    "weight": 3.27,
+    "dimensions": {
+      "length": 36.1,
+      "width": 14.4,
+      "height": 25.9,
+      "unit": "cm"
+    },
+    "features": {
+      "pages": 733,
+      "format": "Hardcover",
+      "language": "English",
+      "isbn": "978-0-9938649-2-6"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "books",
+      "novel",
+      "literature",
+      "education",
+      "reading"
+    ],
+    "created_at": "2025-02-04 02:11:20",
+    "updated_at": "2025-11-19 23:35:00"
+  },
+  {
+    "id": 19,
+    "name": "GardenPro Kitchen Utensils X",
+    "description": "Durable x built to last. Combines functionality with aesthetic appeal.",
+    "category": "Home & Garden",
+    "brand": "GardenPro",
+    "price": 247,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 22,
+    "rating": 3.1,
+    "review_count": 92,
+    "sku": "HOM-000019",
+    "weight": 4.89,
+    "dimensions": {
+      "length": 39.9,
+      "width": 43.9,
+      "height": 7.3,
+      "unit": "cm"
+    },
+    "features": {},
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "home",
+      "home & garden",
+      "domestic",
+      "household",
+      "kitchen utensils"
+    ],
+    "created_at": "2025-02-16 14:25:42",
+    "updated_at": "2025-11-30 12:26:17"
+  },
+  {
+    "id": 20,
+    "name": "HomeEssentials Bedding",
+    "description": "Reliable bedding that enhances your living space. Professional quality for home use.",
+    "category": "Home & Garden",
+    "brand": "HomeEssentials",
+    "price": 296,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 39,
+    "rating": 4.7,
+    "review_count": 42,
+    "sku": "HOM-000020",
+    "weight": 0.3,
+    "dimensions": {
+      "length": 15.1,
+      "width": 26.0,
+      "height": 20.2,
+      "unit": "cm"
+    },
+    "features": {},
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "home",
+      "home & garden",
+      "domestic",
+      "household",
+      "bedding"
+    ],
+    "created_at": "2025-11-15 22:31:48",
+    "updated_at": "2025-11-17 19:43:11"
+  },
+  {
+    "id": 21,
+    "name": "PracticalLiving Coffee Maker",
+    "description": "Reliable maker that enhances your living space. Professional quality for home use.",
+    "category": "Home & Garden",
+    "brand": "PracticalLiving",
+    "price": 205,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 72,
+    "rating": 4.8,
+    "review_count": 15,
+    "sku": "HOM-000021",
+    "weight": 2.06,
+    "dimensions": {
+      "length": 5.9,
+      "width": 48.1,
+      "height": 21.4,
+      "unit": "cm"
+    },
+    "features": {
+      "capacity": "12 cups",
+      "type": "Drip"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "home",
+      "coffee maker",
+      "home & garden",
+      "domestic",
+      "household"
+    ],
+    "created_at": "2025-10-08 22:10:08",
+    "updated_at": "2025-11-21 01:36:28"
+  },
+  {
+    "id": 22,
+    "name": "HomeCraft Garden Tools",
+    "description": "Essential tools for modern homes. Quality construction and practical design for everyday use.",
+    "category": "Home & Garden",
+    "brand": "HomeCraft",
+    "price": 396,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 90,
+    "rating": 3.5,
+    "review_count": 349,
+    "sku": "HOM-000022",
+    "weight": 0.75,
+    "dimensions": {
+      "length": 40.3,
+      "width": 48.1,
+      "height": 3.9,
+      "unit": "cm"
+    },
+    "features": {},
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "home",
+      "home & garden",
+      "domestic",
+      "household",
+      "garden tools"
+    ],
+    "created_at": "2025-06-11 13:42:06",
+    "updated_at": "2025-11-04 03:34:40"
+  },
+  {
+    "id": 23,
+    "name": "GardenPro Blender",
+    "description": "Durable blender built to last. Combines functionality with aesthetic appeal.",
+    "category": "Home & Garden",
+    "brand": "GardenPro",
+    "price": 490,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 1,
+    "rating": 4.6,
+    "review_count": 422,
+    "sku": "HOM-000023",
+    "weight": 3.68,
+    "dimensions": {
+      "length": 9.3,
+      "width": 39.9,
+      "height": 18.4,
+      "unit": "cm"
+    },
+    "features": {
+      "power": "1000W",
+      "capacity": "1.5L"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "home",
+      "home & garden",
+      "domestic",
+      "household",
+      "blender"
+    ],
+    "created_at": "2025-01-23 08:36:48",
+    "updated_at": "2025-11-23 15:56:07"
+  },
+  {
+    "id": 24,
+    "name": "ComfortZone Lamp",
+    "description": "Durable lamp built to last. Combines functionality with aesthetic appeal.",
+    "category": "Home & Garden",
+    "brand": "ComfortZone",
+    "price": 230,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 53,
+    "rating": 4.1,
+    "review_count": 201,
+    "sku": "HOM-000024",
+    "weight": 1.68,
+    "dimensions": {
+      "length": 41.5,
+      "width": 42.6,
+      "height": 22.0,
+      "unit": "cm"
+    },
+    "features": {},
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "lamp",
+      "home",
+      "home & garden",
+      "domestic",
+      "household"
+    ],
+    "created_at": "2024-12-13 10:47:24",
+    "updated_at": "2025-11-01 12:49:56"
+  },
+  {
+    "id": 25,
+    "name": "ActiveLife Yoga Mat",
+    "description": "High-performance mat for athletes and fitness enthusiasts. Built for durability and optimal results.",
+    "category": "Sports",
+    "brand": "ActiveLife",
+    "price": 226,
+    "currency": "USD",
+    "in_stock": false,
+    "stock_quantity": 30,
+    "rating": 4.9,
+    "review_count": 81,
+    "sku": "SPO-000025",
+    "weight": 3.06,
+    "dimensions": {
+      "length": 20.1,
+      "width": 15.2,
+      "height": 23.4,
+      "unit": "cm"
+    },
+    "features": {
+      "material": "Rubber",
+      "suitable_for": "Indoor"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "athletic",
+      "sports",
+      "rubber",
+      "exercise",
+      "yoga mat",
+      "fitness"
+    ],
+    "created_at": "2025-07-12 19:54:00",
+    "updated_at": "2025-11-04 09:01:06"
+  },
+  {
+    "id": 26,
+    "name": "PowerSport Swimming Goggles",
+    "description": "Essential goggles for active lifestyles. Engineered for performance and comfort.",
+    "category": "Sports",
+    "brand": "PowerSport",
+    "price": 228,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 36,
+    "rating": 4.4,
+    "review_count": 182,
+    "sku": "SPO-000026",
+    "weight": 4.4,
+    "dimensions": {
+      "length": 21.1,
+      "width": 26.2,
+      "height": 12.8,
+      "unit": "cm"
+    },
+    "features": {
+      "material": "Rubber",
+      "suitable_for": "Both"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "athletic",
+      "sports",
+      "rubber",
+      "exercise",
+      "swimming goggles",
+      "fitness"
+    ],
+    "created_at": "2025-03-26 22:25:51",
+    "updated_at": "2025-11-22 23:45:28"
+  },
+  {
+    "id": 27,
+    "name": "FitGear Protein Powder",
+    "description": "Essential powder for active lifestyles. Engineered for performance and comfort.",
+    "category": "Sports",
+    "brand": "FitGear",
+    "price": 122,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 22,
+    "rating": 4.2,
+    "review_count": 154,
+    "sku": "SPO-000027",
+    "weight": 2.23,
+    "dimensions": {
+      "length": 28.6,
+      "width": 19.1,
+      "height": 7.6,
+      "unit": "cm"
+    },
+    "features": {
+      "material": "Rubber",
+      "suitable_for": "Outdoor"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "protein powder",
+      "athletic",
+      "sports",
+      "rubber",
+      "exercise",
+      "fitness"
+    ],
+    "created_at": "2025-03-30 02:17:43",
+    "updated_at": "2025-11-19 01:31:30"
+  },
+  {
+    "id": 28,
+    "name": "SportCraft Running Shoes",
+    "description": "Essential shoes for active lifestyles. Engineered for performance and comfort.",
+    "category": "Sports",
+    "brand": "SportCraft",
+    "price": 225,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 32,
+    "rating": 4.3,
+    "review_count": 71,
+    "sku": "SPO-000028",
+    "weight": 0.64,
+    "dimensions": {
+      "length": 42.8,
+      "width": 33.0,
+      "height": 23.0,
+      "unit": "cm"
+    },
+    "features": {
+      "shoe_size": "8",
+      "surface": "All-terrain"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "athletic",
+      "sports",
+      "exercise",
+      "running shoes",
+      "fitness"
+    ],
+    "created_at": "2025-02-07 19:50:05",
+    "updated_at": "2025-11-29 10:01:59"
+  },
+  {
+    "id": 29,
+    "name": "ActiveZone Bicycle",
+    "description": "Essential bicycle for active lifestyles. Engineered for performance and comfort.",
+    "category": "Sports",
+    "brand": "ActiveZone",
+    "price": 99,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 3,
+    "rating": 3.6,
+    "review_count": 219,
+    "sku": "SPO-000029",
+    "weight": 0.98,
+    "dimensions": {
+      "length": 19.0,
+      "width": 21.4,
+      "height": 13.3,
+      "unit": "cm"
+    },
+    "features": {
+      "material": "Nylon",
+      "suitable_for": "Both"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "bicycle",
+      "athletic",
+      "sports",
+      "exercise",
+      "nylon",
+      "fitness"
+    ],
+    "created_at": "2025-05-05 13:31:52",
+    "updated_at": "2025-11-30 03:40:41"
+  },
+  {
+    "id": 30,
+    "name": "EndurancePro Fitness Tracker",
+    "description": "High-performance tracker for athletes and fitness enthusiasts. Built for durability and optimal results.",
+    "category": "Sports",
+    "brand": "EndurancePro",
+    "price": 165,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_quantity": 27,
+    "rating": 4.2,
+    "review_count": 96,
+    "sku": "SPO-000030",
+    "weight": 4.14,
+    "dimensions": {
+      "length": 24.5,
+      "width": 18.0,
+      "height": 9.6,
+      "unit": "cm"
+    },
+    "features": {
+      "material": "Rubber",
+      "suitable_for": "Both"
+    },
+    "images": {
+      "main_image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "thumbnail": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>",
+      "gallery": [
+        "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%25' height='100%25' fill='%23ddd'/><text x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23999'>Product Image</text></svg>"
+      ]
+    },
+    "tags": [
+      "fitness tracker",
+      "athletic",
+      "sports",
+      "rubber",
+      "exercise",
+      "fitness"
+    ],
+    "created_at": "2025-11-23 18:36:42",
+    "updated_at": "2025-11-08 00:49:10"
+  }
+]

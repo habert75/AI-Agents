@@ -1,0 +1,10 @@
+[project]
+name = "openai-agents-handoffs"
+version = "0.1.0"
+description = "Comprehensive examples of agent handoffs using OpenAI Agent SDK"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai-agents-python",
+    "python-dotenv",
+]

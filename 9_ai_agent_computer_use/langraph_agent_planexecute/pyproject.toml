@@ -1,0 +1,33 @@
+[project]
+name = "langraph_agent_planexecute"
+version = "0.1.0"
+description = "Plan-Execute computer control agent using LangGraph"
+requires-python = ">=3.10"
+dependencies = [
+    "langgraph>=0.2.58",
+    "langchain[openai]>=1.0.2",
+    "mcp>=1.0.0",
+    "Pillow>=11.0.0",
+    "requests>=2.32.3",
+    "python-dotenv>=1.0.1",
+    "pyautogui>=0.9.54",
+]
+
+[tool.ruff]
+fix = true
+
+[tool.ruff.lint]
+select = [
+    # pycodestyle
+    "E",
+    # Pyflakes
+    "F",
+    # pyupgrade
+    "UP",
+    # flake8-bugbear
+    "B",
+    # flake8-simplify
+    "SIM",
+    # isort
+    "I",
+]

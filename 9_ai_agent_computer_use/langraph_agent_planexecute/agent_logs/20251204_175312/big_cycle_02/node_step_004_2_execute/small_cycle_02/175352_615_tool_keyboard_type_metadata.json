@@ -1,0 +1,12 @@
+{
+  "action_type": "tool_keyboard_type",
+  "data": {
+    "tool": "keyboard_type",
+    "args": {
+      "text": "Hello world"
+    },
+    "result": "{'success': True, 'action': 'keyboard_type', 'text_length': 11, 'interval': 0.0, 'message': 'Successfully typed 11 characters'}"
+  },
+  "timestamp": "2025-12-04T17:53:52.615144",
+  "parsed_elements_count": 52
+}

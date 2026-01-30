@@ -1,0 +1,19 @@
+{
+  "step_id": "step_0007",
+  "step_number": 7,
+  "timestamp": "2025-12-04T17:48:08.534356",
+  "step_type": "vision",
+  "node_name": "vision_analyzer",
+  "data": {
+    "analysis_time": 0,
+    "elements_found": 38,
+    "element_types": [
+      "text",
+      "icon"
+    ]
+  },
+  "metadata": {},
+  "has_screenshot": true,
+  "has_annotated_screenshot": true,
+  "parsed_elements_count": 38
+}

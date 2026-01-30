@@ -1,0 +1,18 @@
+{
+  "type": "AIMessage",
+  "content": "",
+  "tool_calls": [
+    {
+      "name": "keyboard_type",
+      "args": {
+        "text": "Why don't scientists trust atoms? Because they make up everything!",
+        "interval": 0.05
+      },
+      "id": "call_k8M3zTQwwFjy1XjOqV3Amodp",
+      "type": "tool_call"
+    }
+  ],
+  "additional_kwargs": {
+    "refusal": null
+  }
+}

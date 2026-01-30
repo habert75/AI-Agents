@@ -1,0 +1,13 @@
+{
+  "action_type": "tool_mouse_click",
+  "data": {
+    "tool": "mouse_click",
+    "args": {
+      "x": 735,
+      "y": 264
+    },
+    "result": "{'success': True, 'action': 'mouse_click', 'x': 735, 'y': 264, 'clicks': 1, 'button': 'left', 'message': 'Successfully clicked left button at (735, 264)'}"
+  },
+  "timestamp": "2025-12-04T17:53:47.851153",
+  "parsed_elements_count": 54
+}

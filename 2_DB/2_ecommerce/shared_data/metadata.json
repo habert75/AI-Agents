@@ -1,0 +1,26 @@
+[
+  {
+    "generated_at": "2025-11-30T17:12:10.512134",
+    "counts": {
+      "products": 30,
+      "users": 5,
+      "orders": 37,
+      "reviews": 126
+    },
+    "generator_config": {
+      "num_products": 30,
+      "num_users": 5,
+      "orders_per_user_range": [
+        0,
+        10
+      ],
+      "reviews_per_product_range": [
+        0,
+        20
+      ],
+      "use_llm": true,
+      "use_stable_diffusion": true,
+      "use_minio": true
+    }
+  }
+]

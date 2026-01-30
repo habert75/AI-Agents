@@ -1,0 +1,27 @@
+{
+  "step_id": "step_0012",
+  "step_number": 12,
+  "timestamp": "2025-12-04T17:48:19.068969",
+  "step_type": "tool_execution",
+  "node_name": "tools",
+  "data": {
+    "tool": "keyboard_type",
+    "args": {
+      "text": "Why don't scientists trust atoms? Because they make up everything!",
+      "interval": 0.05
+    },
+    "result": {
+      "success": true,
+      "action": "keyboard_type",
+      "text_length": 66,
+      "interval": 0.05,
+      "message": "Successfully typed 66 characters"
+    }
+  },
+  "metadata": {
+    "tool_name": "keyboard_type"
+  },
+  "has_screenshot": true,
+  "has_annotated_screenshot": false,
+  "parsed_elements_count": 0
+}

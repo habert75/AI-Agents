@@ -1,0 +1,4197 @@
+[
+  {
+    "id": 1,
+    "order_number": "ORD00000001",
+    "user_id": 1,
+    "user_email": "morgan.butler@hotmail.com",
+    "order_date": "2024-12-17 10:54:05",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 9,
+        "product_name": "StreetWear Hoodie Elite",
+        "quantity": 3,
+        "unit_price": 89,
+        "discounted_price": 89,
+        "discount_percentage": 0,
+        "total_price": 267,
+        "sku": "CLO-000009",
+        "category": "Clothing"
+      },
+      {
+        "product_id": 24,
+        "product_name": "ComfortZone Lamp",
+        "quantity": 3,
+        "unit_price": 230,
+        "discounted_price": 230,
+        "discount_percentage": 0,
+        "total_price": 690,
+        "sku": "HOM-000024",
+        "category": "Home & Garden"
+      }
+    ],
+    "totals": {
+      "subtotal": 957,
+      "tax_amount": 76.56,
+      "shipping_cost": 26.39,
+      "total": 1059.95
+    },
+    "shipping_address": {
+      "street": "8631 Lucas Forge",
+      "city": "Greeneside",
+      "state": "Montana",
+      "postal_code": "19885",
+      "country": "ID",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "8631 Lucas Forge",
+      "city": "Greeneside",
+      "state": "Montana",
+      "postal_code": "19885",
+      "country": "ID",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "USPS",
+      "service": "Standard",
+      "tracking_number": "USP877916889",
+      "estimated_delivery": "2025-12-06",
+      "shipping_cost": 26.39
+    },
+    "payment_info": {
+      "method": "debit_card",
+      "amount": 1059.95,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN8460865978",
+      "processed_at": "2025-02-27 04:46:23"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2024-12-17 10:54:05",
+        "note": "Order received"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2024-12-17 16:54:05",
+        "note": "Processing started"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2024-12-19 05:54:05",
+        "note": "Preparing items"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2024-12-20 05:54:05",
+        "note": "Order shipped"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2024-12-27 05:54:05",
+        "note": "Delivery confirmed"
+      }
+    ],
+    "notes": [
+      "Delivery to front door"
+    ],
+    "created_at": "2024-12-17 10:54:05",
+    "updated_at": "2024-12-27 05:54:05"
+  },
+  {
+    "id": 2,
+    "order_number": "ORD00000002",
+    "user_id": 1,
+    "user_email": "morgan.butler@hotmail.com",
+    "order_date": "2025-05-30 22:51:53",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 7,
+        "product_name": "ElegantLine Sweater Ultra",
+        "quantity": 3,
+        "unit_price": 50.0,
+        "discounted_price": 50.0,
+        "discount_percentage": 0,
+        "total_price": 150.0,
+        "sku": "CLO-000007",
+        "category": "Clothing"
+      },
+      {
+        "product_id": 27,
+        "product_name": "FitGear Protein Powder",
+        "quantity": 3,
+        "unit_price": 122,
+        "discounted_price": 122,
+        "discount_percentage": 0,
+        "total_price": 366,
+        "sku": "SPO-000027",
+        "category": "Sports"
+      },
+      {
+        "product_id": 17,
+        "product_name": "BrightMinds Novel",
+        "quantity": 2,
+        "unit_price": 61,
+        "discounted_price": 61,
+        "discount_percentage": 0,
+        "total_price": 122,
+        "sku": "BOO-000017",
+        "category": "Books"
+      }
+    ],
+    "totals": {
+      "subtotal": 638.0,
+      "tax_amount": 51.04,
+      "shipping_cost": 20.1,
+      "total": 709.14
+    },
+    "shipping_address": {
+      "street": "8631 Lucas Forge",
+      "city": "Greeneside",
+      "state": "Montana",
+      "postal_code": "19885",
+      "country": "ID",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "8631 Lucas Forge",
+      "city": "Greeneside",
+      "state": "Montana",
+      "postal_code": "19885",
+      "country": "ID",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "UPS",
+      "service": "Express",
+      "tracking_number": "UPS692164275",
+      "estimated_delivery": "2025-12-08",
+      "shipping_cost": 20.1
+    },
+    "payment_info": {
+      "method": "google_pay",
+      "amount": 709.14,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN6594084322",
+      "processed_at": "2025-09-06 19:18:05"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-05-30 22:51:53",
+        "note": "Awaiting confirmation"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-05-31 10:51:53",
+        "note": "Processing started"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-05-31 22:51:53",
+        "note": "Items collected"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-06-01 22:51:53",
+        "note": "Order shipped"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-06-05 22:51:53",
+        "note": "Package delivered"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-05-30 22:51:53",
+    "updated_at": "2025-06-05 22:51:53"
+  },
+  {
+    "id": 3,
+    "order_number": "ORD00000003",
+    "user_id": 1,
+    "user_email": "morgan.butler@hotmail.com",
+    "order_date": "2025-09-22 03:00:53",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 8,
+        "product_name": "TrendSetter Hoodie Max",
+        "quantity": 2,
+        "unit_price": 116,
+        "discounted_price": 97.44,
+        "discount_percentage": 0.16,
+        "total_price": 194.88,
+        "sku": "CLO-000008",
+        "category": "Clothing"
+      },
+      {
+        "product_id": 26,
+        "product_name": "PowerSport Swimming Goggles",
+        "quantity": 1,
+        "unit_price": 228,
+        "discounted_price": 196.08,
+        "discount_percentage": 0.14,
+        "total_price": 196.08,
+        "sku": "SPO-000026",
+        "category": "Sports"
+      },
+      {
+        "product_id": 18,
+        "product_name": "ClearPath Novel Plus",
+        "quantity": 1,
+        "unit_price": 85,
+        "discounted_price": 73.1,
+        "discount_percentage": 0.14,
+        "total_price": 73.1,
+        "sku": "BOO-000018",
+        "category": "Books"
+      }
+    ],
+    "totals": {
+      "subtotal": 464.06,
+      "tax_amount": 37.12,
+      "shipping_cost": 6.53,
+      "total": 507.71
+    },
+    "shipping_address": {
+      "street": "8631 Lucas Forge",
+      "city": "Greeneside",
+      "state": "Montana",
+      "postal_code": "19885",
+      "country": "ID",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "8631 Lucas Forge",
+      "city": "Greeneside",
+      "state": "Montana",
+      "postal_code": "19885",
+      "country": "ID",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "FedEx",
+      "service": "Next Day",
+      "tracking_number": "FED485761083",
+      "estimated_delivery": "2025-12-03",
+      "shipping_cost": 6.53
+    },
+    "payment_info": {
+      "method": "paypal",
+      "amount": 507.71,
+      "currency": "USD",
+      "status": "failed",
+      "transaction_id": "TXN1649470022",
+      "processed_at": "2025-09-07 15:15:33",
+      "paypal_transaction_id": "PAY702137032"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-09-22 03:00:53",
+        "note": "Awaiting confirmation"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-09-22 20:00:53",
+        "note": "Order confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-09-23 18:00:53",
+        "note": "Preparing items"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-09-25 18:00:53",
+        "note": "Tracking number assigned"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-09-29 18:00:53",
+        "note": "Delivery confirmed"
+      }
+    ],
+    "notes": [
+      "Customer requested expedited shipping",
+      "Delivery to front door"
+    ],
+    "created_at": "2025-09-22 03:00:53",
+    "updated_at": "2025-09-29 18:00:53"
+  },
+  {
+    "id": 4,
+    "order_number": "ORD00000004",
+    "user_id": 1,
+    "user_email": "morgan.butler@hotmail.com",
+    "order_date": "2024-12-25 07:22:22",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 3,
+        "product_name": "SmartLine Smartwatch Plus",
+        "quantity": 2,
+        "unit_price": 737,
+        "discounted_price": 737,
+        "discount_percentage": 0,
+        "total_price": 1474,
+        "sku": "ELE-000003",
+        "category": "Electronics"
+      },
+      {
+        "product_id": 17,
+        "product_name": "BrightMinds Novel",
+        "quantity": 2,
+        "unit_price": 61,
+        "discounted_price": 61,
+        "discount_percentage": 0,
+        "total_price": 122,
+        "sku": "BOO-000017",
+        "category": "Books"
+      },
+      {
+        "product_id": 25,
+        "product_name": "ActiveLife Yoga Mat",
+        "quantity": 1,
+        "unit_price": 226,
+        "discounted_price": 226,
+        "discount_percentage": 0,
+        "total_price": 226,
+        "sku": "SPO-000025",
+        "category": "Sports"
+      },
+      {
+        "product_id": 6,
+        "product_name": "DigitalMax Laptop Max",
+        "quantity": 2,
+        "unit_price": 4078,
+        "discounted_price": 4078,
+        "discount_percentage": 0,
+        "total_price": 8156,
+        "sku": "ELE-000006",
+        "category": "Electronics"
+      }
+    ],
+    "totals": {
+      "subtotal": 9978,
+      "tax_amount": 798.24,
+      "shipping_cost": 22.61,
+      "total": 10798.85
+    },
+    "shipping_address": {
+      "street": "8631 Lucas Forge",
+      "city": "Greeneside",
+      "state": "Montana",
+      "postal_code": "19885",
+      "country": "ID",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "8631 Lucas Forge",
+      "city": "Greeneside",
+      "state": "Montana",
+      "postal_code": "19885",
+      "country": "ID",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "USPS",
+      "service": "Express",
+      "tracking_number": "USP567864860",
+      "estimated_delivery": "2025-12-01",
+      "shipping_cost": 22.61
+    },
+    "payment_info": {
+      "method": "debit_card",
+      "amount": 10798.85,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN9733379973",
+      "processed_at": "2024-12-24 18:45:09"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2024-12-25 07:22:22",
+        "note": "Payment pending"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2024-12-25 10:22:22",
+        "note": "Order confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2024-12-26 08:22:22",
+        "note": "Items collected"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2024-12-28 08:22:22",
+        "note": "Order shipped"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2024-12-30 08:22:22",
+        "note": "Package delivered"
+      }
+    ],
+    "notes": [],
+    "created_at": "2024-12-25 07:22:22",
+    "updated_at": "2024-12-30 08:22:22"
+  },
+  {
+    "id": 5,
+    "order_number": "ORD00000005",
+    "user_id": 1,
+    "user_email": "morgan.butler@hotmail.com",
+    "order_date": "2025-01-03 16:25:03",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 20,
+        "product_name": "HomeEssentials Bedding",
+        "quantity": 1,
+        "unit_price": 296,
+        "discounted_price": 296,
+        "discount_percentage": 0,
+        "total_price": 296,
+        "sku": "HOM-000020",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 16,
+        "product_name": "InsightPublishing History",
+        "quantity": 1,
+        "unit_price": 58,
+        "discounted_price": 58,
+        "discount_percentage": 0,
+        "total_price": 58,
+        "sku": "BOO-000016",
+        "category": "Books"
+      },
+      {
+        "product_id": 14,
+        "product_name": "ClearPath Romance Elite",
+        "quantity": 2,
+        "unit_price": 41.0,
+        "discounted_price": 41.0,
+        "discount_percentage": 0,
+        "total_price": 82.0,
+        "sku": "BOO-000014",
+        "category": "Books"
+      },
+      {
+        "product_id": 19,
+        "product_name": "GardenPro Kitchen Utensils X",
+        "quantity": 1,
+        "unit_price": 247,
+        "discounted_price": 247,
+        "discount_percentage": 0,
+        "total_price": 247,
+        "sku": "HOM-000019",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 13,
+        "product_name": "DeepThought Biography",
+        "quantity": 3,
+        "unit_price": 46.5,
+        "discounted_price": 42.32,
+        "discount_percentage": 0.09,
+        "total_price": 126.96,
+        "sku": "BOO-000013",
+        "category": "Books"
+      }
+    ],
+    "totals": {
+      "subtotal": 809.96,
+      "tax_amount": 64.8,
+      "shipping_cost": 25.29,
+      "total": 900.05
+    },
+    "shipping_address": {
+      "street": "8631 Lucas Forge",
+      "city": "Greeneside",
+      "state": "Montana",
+      "postal_code": "19885",
+      "country": "ID",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "8631 Lucas Forge",
+      "city": "Greeneside",
+      "state": "Montana",
+      "postal_code": "19885",
+      "country": "ID",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "FedEx",
+      "service": "Standard",
+      "tracking_number": "FED696783843",
+      "estimated_delivery": "2025-12-07",
+      "shipping_cost": 25.29
+    },
+    "payment_info": {
+      "method": "paypal",
+      "amount": 900.05,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN7529865268",
+      "processed_at": "2025-02-15 08:19:26",
+      "paypal_transaction_id": "PAY532033284"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-01-03 16:25:03",
+        "note": "Order received"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-01-04 15:25:03",
+        "note": "Order confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-01-04 23:25:03",
+        "note": "Items collected"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-01-06 23:25:03",
+        "note": "Package in transit"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-01-11 23:25:03",
+        "note": "Order completed"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-01-03 16:25:03",
+    "updated_at": "2025-01-11 23:25:03"
+  },
+  {
+    "id": 6,
+    "order_number": "ORD00000006",
+    "user_id": 1,
+    "user_email": "morgan.butler@hotmail.com",
+    "order_date": "2025-03-18 16:17:36",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 19,
+        "product_name": "GardenPro Kitchen Utensils X",
+        "quantity": 3,
+        "unit_price": 247,
+        "discounted_price": 247,
+        "discount_percentage": 0,
+        "total_price": 741,
+        "sku": "HOM-000019",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 28,
+        "product_name": "SportCraft Running Shoes",
+        "quantity": 3,
+        "unit_price": 225,
+        "discounted_price": 225,
+        "discount_percentage": 0,
+        "total_price": 675,
+        "sku": "SPO-000028",
+        "category": "Sports"
+      },
+      {
+        "product_id": 13,
+        "product_name": "DeepThought Biography",
+        "quantity": 1,
+        "unit_price": 46.5,
+        "discounted_price": 46.5,
+        "discount_percentage": 0,
+        "total_price": 46.5,
+        "sku": "BOO-000013",
+        "category": "Books"
+      }
+    ],
+    "totals": {
+      "subtotal": 1462.5,
+      "tax_amount": 117.0,
+      "shipping_cost": 16.45,
+      "total": 1595.95
+    },
+    "shipping_address": {
+      "street": "8631 Lucas Forge",
+      "city": "Greeneside",
+      "state": "Montana",
+      "postal_code": "19885",
+      "country": "ID",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "8631 Lucas Forge",
+      "city": "Greeneside",
+      "state": "Montana",
+      "postal_code": "19885",
+      "country": "ID",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "USPS",
+      "service": "Next Day",
+      "tracking_number": "USP368421381",
+      "estimated_delivery": "2025-12-07",
+      "shipping_cost": 16.45
+    },
+    "payment_info": {
+      "method": "apple_pay",
+      "amount": 1595.95,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN3844145930",
+      "processed_at": "2025-10-22 08:41:06"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-03-18 16:17:36",
+        "note": "Payment pending"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-03-18 19:17:36",
+        "note": "Order confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-03-20 19:17:36",
+        "note": "Items collected"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-03-21 19:17:36",
+        "note": "Order shipped"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-03-27 19:17:36",
+        "note": "Delivery confirmed"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-03-18 16:17:36",
+    "updated_at": "2025-03-27 19:17:36"
+  },
+  {
+    "id": 7,
+    "order_number": "ORD00000007",
+    "user_id": 1,
+    "user_email": "morgan.butler@hotmail.com",
+    "order_date": "2025-05-18 09:07:51",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 23,
+        "product_name": "GardenPro Blender",
+        "quantity": 3,
+        "unit_price": 490,
+        "discounted_price": 490,
+        "discount_percentage": 0,
+        "total_price": 1470,
+        "sku": "HOM-000023",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 13,
+        "product_name": "DeepThought Biography",
+        "quantity": 1,
+        "unit_price": 46.5,
+        "discounted_price": 46.5,
+        "discount_percentage": 0,
+        "total_price": 46.5,
+        "sku": "BOO-000013",
+        "category": "Books"
+      }
+    ],
+    "totals": {
+      "subtotal": 1516.5,
+      "tax_amount": 121.32,
+      "shipping_cost": 25.13,
+      "total": 1662.95
+    },
+    "shipping_address": {
+      "street": "8631 Lucas Forge",
+      "city": "Greeneside",
+      "state": "Montana",
+      "postal_code": "19885",
+      "country": "ID",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "8631 Lucas Forge",
+      "city": "Greeneside",
+      "state": "Montana",
+      "postal_code": "19885",
+      "country": "ID",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "FedEx",
+      "service": "Next Day",
+      "tracking_number": "FED133333647",
+      "estimated_delivery": "2025-12-01",
+      "shipping_cost": 25.13
+    },
+    "payment_info": {
+      "method": "apple_pay",
+      "amount": 1662.95,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN3091203733",
+      "processed_at": "2024-12-07 01:47:00"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-05-18 09:07:51",
+        "note": "Awaiting confirmation"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-05-18 12:07:51",
+        "note": "Payment confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-05-19 04:07:51",
+        "note": "Packaging in progress"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-05-20 04:07:51",
+        "note": "Order shipped"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-05-22 04:07:51",
+        "note": "Package delivered"
+      }
+    ],
+    "notes": [
+      "Delivery to front door",
+      "Leave with neighbor if not home"
+    ],
+    "created_at": "2025-05-18 09:07:51",
+    "updated_at": "2025-05-22 04:07:51"
+  },
+  {
+    "id": 8,
+    "order_number": "ORD00000008",
+    "user_id": 2,
+    "user_email": "david.garcia@gmail.com",
+    "order_date": "2025-01-13 23:34:01",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 20,
+        "product_name": "HomeEssentials Bedding",
+        "quantity": 1,
+        "unit_price": 296,
+        "discounted_price": 296,
+        "discount_percentage": 0,
+        "total_price": 296,
+        "sku": "HOM-000020",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 4,
+        "product_name": "DigitalEdge Tablet",
+        "quantity": 3,
+        "unit_price": 643,
+        "discounted_price": 643,
+        "discount_percentage": 0,
+        "total_price": 1929,
+        "sku": "ELE-000004",
+        "category": "Electronics"
+      },
+      {
+        "product_id": 24,
+        "product_name": "ComfortZone Lamp",
+        "quantity": 1,
+        "unit_price": 230,
+        "discounted_price": 230,
+        "discount_percentage": 0,
+        "total_price": 230,
+        "sku": "HOM-000024",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 9,
+        "product_name": "StreetWear Hoodie Elite",
+        "quantity": 2,
+        "unit_price": 89,
+        "discounted_price": 89,
+        "discount_percentage": 0,
+        "total_price": 178,
+        "sku": "CLO-000009",
+        "category": "Clothing"
+      },
+      {
+        "product_id": 13,
+        "product_name": "DeepThought Biography",
+        "quantity": 2,
+        "unit_price": 46.5,
+        "discounted_price": 46.5,
+        "discount_percentage": 0,
+        "total_price": 93.0,
+        "sku": "BOO-000013",
+        "category": "Books"
+      }
+    ],
+    "totals": {
+      "subtotal": 2726.0,
+      "tax_amount": 218.08,
+      "shipping_cost": 23.57,
+      "total": 2967.65
+    },
+    "shipping_address": {
+      "street": "26476 Michael Inlet Suite 161",
+      "city": "Tonychester",
+      "state": "Iowa",
+      "postal_code": "77954",
+      "country": "ZW",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "26476 Michael Inlet Suite 161",
+      "city": "Tonychester",
+      "state": "Iowa",
+      "postal_code": "77954",
+      "country": "ZW",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "FedEx",
+      "service": "2-Day",
+      "tracking_number": "FED765789914",
+      "estimated_delivery": "2025-12-06",
+      "shipping_cost": 23.57
+    },
+    "payment_info": {
+      "method": "debit_card",
+      "amount": 2967.65,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN4800142083",
+      "processed_at": "2025-03-21 07:12:47"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-01-13 23:34:01",
+        "note": "Order received"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-01-14 23:34:01",
+        "note": "Order confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-01-16 17:34:01",
+        "note": "Preparing items"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-01-19 17:34:01",
+        "note": "Package in transit"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-01-24 17:34:01",
+        "note": "Delivery confirmed"
+      }
+    ],
+    "notes": [
+      "Leave with neighbor if not home"
+    ],
+    "created_at": "2025-01-13 23:34:01",
+    "updated_at": "2025-01-24 17:34:01"
+  },
+  {
+    "id": 9,
+    "order_number": "ORD00000009",
+    "user_id": 2,
+    "user_email": "david.garcia@gmail.com",
+    "order_date": "2025-01-03 07:19:29",
+    "status": "pending",
+    "items": [
+      {
+        "product_id": 29,
+        "product_name": "ActiveZone Bicycle",
+        "quantity": 3,
+        "unit_price": 99,
+        "discounted_price": 99,
+        "discount_percentage": 0,
+        "total_price": 297,
+        "sku": "SPO-000029",
+        "category": "Sports"
+      },
+      {
+        "product_id": 6,
+        "product_name": "DigitalMax Laptop Max",
+        "quantity": 2,
+        "unit_price": 4078,
+        "discounted_price": 4078,
+        "discount_percentage": 0,
+        "total_price": 8156,
+        "sku": "ELE-000006",
+        "category": "Electronics"
+      },
+      {
+        "product_id": 11,
+        "product_name": "FashionForward Pants Elite",
+        "quantity": 1,
+        "unit_price": 162,
+        "discounted_price": 162,
+        "discount_percentage": 0,
+        "total_price": 162,
+        "sku": "CLO-000011",
+        "category": "Clothing"
+      }
+    ],
+    "totals": {
+      "subtotal": 8615,
+      "tax_amount": 689.2,
+      "shipping_cost": 26.62,
+      "total": 9330.82
+    },
+    "shipping_address": {
+      "street": "26476 Michael Inlet Suite 161",
+      "city": "Tonychester",
+      "state": "Iowa",
+      "postal_code": "77954",
+      "country": "ZW",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "26476 Michael Inlet Suite 161",
+      "city": "Tonychester",
+      "state": "Iowa",
+      "postal_code": "77954",
+      "country": "ZW",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "FedEx",
+      "service": "Ground",
+      "tracking_number": "FED533940550",
+      "estimated_delivery": "2025-11-30",
+      "shipping_cost": 26.62
+    },
+    "payment_info": {
+      "method": "paypal",
+      "amount": 9330.82,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN2651654060",
+      "processed_at": "2024-12-05 13:28:40",
+      "paypal_transaction_id": "PAY983889331"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-01-03 07:19:29",
+        "note": "Order received"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-01-03 07:19:29",
+    "updated_at": "2025-01-03 07:19:29"
+  },
+  {
+    "id": 10,
+    "order_number": "ORD00000010",
+    "user_id": 2,
+    "user_email": "david.garcia@gmail.com",
+    "order_date": "2025-07-19 18:22:57",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 17,
+        "product_name": "BrightMinds Novel",
+        "quantity": 1,
+        "unit_price": 61,
+        "discounted_price": 61,
+        "discount_percentage": 0,
+        "total_price": 61,
+        "sku": "BOO-000017",
+        "category": "Books"
+      },
+      {
+        "product_id": 16,
+        "product_name": "InsightPublishing History",
+        "quantity": 3,
+        "unit_price": 58,
+        "discounted_price": 58,
+        "discount_percentage": 0,
+        "total_price": 174,
+        "sku": "BOO-000016",
+        "category": "Books"
+      },
+      {
+        "product_id": 10,
+        "product_name": "StyleCraft Jeans X",
+        "quantity": 2,
+        "unit_price": 197,
+        "discounted_price": 197,
+        "discount_percentage": 0,
+        "total_price": 394,
+        "sku": "CLO-000010",
+        "category": "Clothing"
+      }
+    ],
+    "totals": {
+      "subtotal": 629,
+      "tax_amount": 50.32,
+      "shipping_cost": 26.71,
+      "total": 706.03
+    },
+    "shipping_address": {
+      "street": "26476 Michael Inlet Suite 161",
+      "city": "Tonychester",
+      "state": "Iowa",
+      "postal_code": "77954",
+      "country": "ZW",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "26476 Michael Inlet Suite 161",
+      "city": "Tonychester",
+      "state": "Iowa",
+      "postal_code": "77954",
+      "country": "ZW",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "FedEx",
+      "service": "Next Day",
+      "tracking_number": "FED525268266",
+      "estimated_delivery": "2025-12-06",
+      "shipping_cost": 26.71
+    },
+    "payment_info": {
+      "method": "debit_card",
+      "amount": 706.03,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN2418207624",
+      "processed_at": "2025-06-23 22:35:58"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-07-19 18:22:57",
+        "note": "Payment pending"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-07-19 20:22:57",
+        "note": "Order confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-07-20 06:22:57",
+        "note": "Items collected"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-07-23 06:22:57",
+        "note": "Tracking number assigned"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-07-30 06:22:57",
+        "note": "Delivery confirmed"
+      }
+    ],
+    "notes": [
+      "Delivery to front door"
+    ],
+    "created_at": "2025-07-19 18:22:57",
+    "updated_at": "2025-07-30 06:22:57"
+  },
+  {
+    "id": 11,
+    "order_number": "ORD00000011",
+    "user_id": 2,
+    "user_email": "david.garcia@gmail.com",
+    "order_date": "2025-01-01 12:55:11",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 30,
+        "product_name": "EndurancePro Fitness Tracker",
+        "quantity": 2,
+        "unit_price": 165,
+        "discounted_price": 143.55,
+        "discount_percentage": 0.13,
+        "total_price": 287.1,
+        "sku": "SPO-000030",
+        "category": "Sports"
+      },
+      {
+        "product_id": 21,
+        "product_name": "PracticalLiving Coffee Maker",
+        "quantity": 2,
+        "unit_price": 205,
+        "discounted_price": 205,
+        "discount_percentage": 0,
+        "total_price": 410,
+        "sku": "HOM-000021",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 2,
+        "product_name": "ProGear Mouse Elite",
+        "quantity": 1,
+        "unit_price": 359,
+        "discounted_price": 359,
+        "discount_percentage": 0,
+        "total_price": 359,
+        "sku": "ELE-000002",
+        "category": "Electronics"
+      },
+      {
+        "product_id": 13,
+        "product_name": "DeepThought Biography",
+        "quantity": 2,
+        "unit_price": 46.5,
+        "discounted_price": 46.5,
+        "discount_percentage": 0,
+        "total_price": 93.0,
+        "sku": "BOO-000013",
+        "category": "Books"
+      }
+    ],
+    "totals": {
+      "subtotal": 1149.1,
+      "tax_amount": 91.93,
+      "shipping_cost": 27.87,
+      "total": 1268.9
+    },
+    "shipping_address": {
+      "street": "26476 Michael Inlet Suite 161",
+      "city": "Tonychester",
+      "state": "Iowa",
+      "postal_code": "77954",
+      "country": "ZW",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "26476 Michael Inlet Suite 161",
+      "city": "Tonychester",
+      "state": "Iowa",
+      "postal_code": "77954",
+      "country": "ZW",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "DHL",
+      "service": "Standard",
+      "tracking_number": "DHL470504688",
+      "estimated_delivery": "2025-12-08",
+      "shipping_cost": 27.87
+    },
+    "payment_info": {
+      "method": "apple_pay",
+      "amount": 1268.9,
+      "currency": "USD",
+      "status": "failed",
+      "transaction_id": "TXN5807004202",
+      "processed_at": "2025-08-30 03:53:10"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-01-01 12:55:11",
+        "note": "Awaiting confirmation"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-01-01 21:55:11",
+        "note": "Order confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-01-02 11:55:11",
+        "note": "Items collected"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-01-04 11:55:11",
+        "note": "Tracking number assigned"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-01-11 11:55:11",
+        "note": "Delivery confirmed"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-01-01 12:55:11",
+    "updated_at": "2025-01-11 11:55:11"
+  },
+  {
+    "id": 12,
+    "order_number": "ORD00000012",
+    "user_id": 2,
+    "user_email": "david.garcia@gmail.com",
+    "order_date": "2025-09-21 18:54:51",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 27,
+        "product_name": "FitGear Protein Powder",
+        "quantity": 1,
+        "unit_price": 122,
+        "discounted_price": 122,
+        "discount_percentage": 0,
+        "total_price": 122,
+        "sku": "SPO-000027",
+        "category": "Sports"
+      },
+      {
+        "product_id": 14,
+        "product_name": "ClearPath Romance Elite",
+        "quantity": 2,
+        "unit_price": 41.0,
+        "discounted_price": 41.0,
+        "discount_percentage": 0,
+        "total_price": 82.0,
+        "sku": "BOO-000014",
+        "category": "Books"
+      },
+      {
+        "product_id": 16,
+        "product_name": "InsightPublishing History",
+        "quantity": 2,
+        "unit_price": 58,
+        "discounted_price": 58,
+        "discount_percentage": 0,
+        "total_price": 116,
+        "sku": "BOO-000016",
+        "category": "Books"
+      },
+      {
+        "product_id": 11,
+        "product_name": "FashionForward Pants Elite",
+        "quantity": 2,
+        "unit_price": 162,
+        "discounted_price": 162,
+        "discount_percentage": 0,
+        "total_price": 324,
+        "sku": "CLO-000011",
+        "category": "Clothing"
+      }
+    ],
+    "totals": {
+      "subtotal": 644.0,
+      "tax_amount": 51.52,
+      "shipping_cost": 24.34,
+      "total": 719.86
+    },
+    "shipping_address": {
+      "street": "26476 Michael Inlet Suite 161",
+      "city": "Tonychester",
+      "state": "Iowa",
+      "postal_code": "77954",
+      "country": "ZW",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "26476 Michael Inlet Suite 161",
+      "city": "Tonychester",
+      "state": "Iowa",
+      "postal_code": "77954",
+      "country": "ZW",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "USPS",
+      "service": "Express",
+      "tracking_number": "USP792130664",
+      "estimated_delivery": "2025-12-06",
+      "shipping_cost": 24.34
+    },
+    "payment_info": {
+      "method": "paypal",
+      "amount": 719.86,
+      "currency": "USD",
+      "status": "failed",
+      "transaction_id": "TXN9100504571",
+      "processed_at": "2025-08-07 14:36:14",
+      "paypal_transaction_id": "PAY203990647"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-09-21 18:54:51",
+        "note": "Payment pending"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-09-22 07:54:51",
+        "note": "Payment confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-09-22 10:54:51",
+        "note": "Preparing items"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-09-24 10:54:51",
+        "note": "Package in transit"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-10-01 10:54:51",
+        "note": "Order completed"
+      }
+    ],
+    "notes": [
+      "Customer requested expedited shipping"
+    ],
+    "created_at": "2025-09-21 18:54:51",
+    "updated_at": "2025-10-01 10:54:51"
+  },
+  {
+    "id": 13,
+    "order_number": "ORD00000013",
+    "user_id": 2,
+    "user_email": "david.garcia@gmail.com",
+    "order_date": "2025-09-11 08:21:24",
+    "status": "returned",
+    "items": [
+      {
+        "product_id": 20,
+        "product_name": "HomeEssentials Bedding",
+        "quantity": 3,
+        "unit_price": 296,
+        "discounted_price": 296,
+        "discount_percentage": 0,
+        "total_price": 888,
+        "sku": "HOM-000020",
+        "category": "Home & Garden"
+      }
+    ],
+    "totals": {
+      "subtotal": 888,
+      "tax_amount": 71.04,
+      "shipping_cost": 12.02,
+      "total": 971.06
+    },
+    "shipping_address": {
+      "street": "26476 Michael Inlet Suite 161",
+      "city": "Tonychester",
+      "state": "Iowa",
+      "postal_code": "77954",
+      "country": "ZW",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "26476 Michael Inlet Suite 161",
+      "city": "Tonychester",
+      "state": "Iowa",
+      "postal_code": "77954",
+      "country": "ZW",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "Amazon Logistics",
+      "service": "2-Day",
+      "tracking_number": "AMA717491552",
+      "estimated_delivery": "2025-12-02",
+      "shipping_cost": 12.02
+    },
+    "payment_info": {
+      "method": "google_pay",
+      "amount": 971.06,
+      "currency": "USD",
+      "status": "failed",
+      "transaction_id": "TXN2901631450",
+      "processed_at": "2024-12-30 04:02:14"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-09-11 08:21:24",
+        "note": "Awaiting confirmation"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-09-11 23:21:24",
+        "note": "Processing started"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-09-13 05:21:24",
+        "note": "Preparing items"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-09-14 05:21:24",
+        "note": "Tracking number assigned"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-09-19 05:21:24",
+        "note": "Delivery confirmed"
+      },
+      {
+        "status": "returned",
+        "timestamp": "2025-09-29 05:21:24",
+        "note": "Item returned"
+      }
+    ],
+    "notes": [
+      "Business address - deliver during office hours"
+    ],
+    "created_at": "2025-09-11 08:21:24",
+    "updated_at": "2025-09-29 05:21:24"
+  },
+  {
+    "id": 14,
+    "order_number": "ORD00000014",
+    "user_id": 2,
+    "user_email": "david.garcia@gmail.com",
+    "order_date": "2025-04-23 23:05:20",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 16,
+        "product_name": "InsightPublishing History",
+        "quantity": 3,
+        "unit_price": 58,
+        "discounted_price": 58,
+        "discount_percentage": 0,
+        "total_price": 174,
+        "sku": "BOO-000016",
+        "category": "Books"
+      },
+      {
+        "product_id": 2,
+        "product_name": "ProGear Mouse Elite",
+        "quantity": 2,
+        "unit_price": 359,
+        "discounted_price": 359,
+        "discount_percentage": 0,
+        "total_price": 718,
+        "sku": "ELE-000002",
+        "category": "Electronics"
+      },
+      {
+        "product_id": 18,
+        "product_name": "ClearPath Novel Plus",
+        "quantity": 3,
+        "unit_price": 85,
+        "discounted_price": 85,
+        "discount_percentage": 0,
+        "total_price": 255,
+        "sku": "BOO-000018",
+        "category": "Books"
+      },
+      {
+        "product_id": 14,
+        "product_name": "ClearPath Romance Elite",
+        "quantity": 1,
+        "unit_price": 41.0,
+        "discounted_price": 41.0,
+        "discount_percentage": 0,
+        "total_price": 41.0,
+        "sku": "BOO-000014",
+        "category": "Books"
+      }
+    ],
+    "totals": {
+      "subtotal": 1188.0,
+      "tax_amount": 95.04,
+      "shipping_cost": 20.42,
+      "total": 1303.46
+    },
+    "shipping_address": {
+      "street": "26476 Michael Inlet Suite 161",
+      "city": "Tonychester",
+      "state": "Iowa",
+      "postal_code": "77954",
+      "country": "ZW",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "26476 Michael Inlet Suite 161",
+      "city": "Tonychester",
+      "state": "Iowa",
+      "postal_code": "77954",
+      "country": "ZW",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "FedEx",
+      "service": "Express",
+      "tracking_number": "FED239788785",
+      "estimated_delivery": "2025-12-05",
+      "shipping_cost": 20.42
+    },
+    "payment_info": {
+      "method": "paypal",
+      "amount": 1303.46,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN1104415976",
+      "processed_at": "2025-08-03 04:14:40",
+      "paypal_transaction_id": "PAY644863682"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-04-23 23:05:20",
+        "note": "Order received"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-04-24 14:05:20",
+        "note": "Order confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-04-25 16:05:20",
+        "note": "Preparing items"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-04-26 16:05:20",
+        "note": "Tracking number assigned"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-04-29 16:05:20",
+        "note": "Package delivered"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-04-23 23:05:20",
+    "updated_at": "2025-04-29 16:05:20"
+  },
+  {
+    "id": 15,
+    "order_number": "ORD00000015",
+    "user_id": 3,
+    "user_email": "stacey.russo@gmail.com",
+    "order_date": "2025-11-26 10:00:22",
+    "status": "returned",
+    "items": [
+      {
+        "product_id": 14,
+        "product_name": "ClearPath Romance Elite",
+        "quantity": 3,
+        "unit_price": 41.0,
+        "discounted_price": 41.0,
+        "discount_percentage": 0,
+        "total_price": 123.0,
+        "sku": "BOO-000014",
+        "category": "Books"
+      },
+      {
+        "product_id": 15,
+        "product_name": "WisdomBooks Cookbook",
+        "quantity": 2,
+        "unit_price": 36.0,
+        "discounted_price": 36.0,
+        "discount_percentage": 0,
+        "total_price": 72.0,
+        "sku": "BOO-000015",
+        "category": "Books"
+      },
+      {
+        "product_id": 2,
+        "product_name": "ProGear Mouse Elite",
+        "quantity": 3,
+        "unit_price": 359,
+        "discounted_price": 359,
+        "discount_percentage": 0,
+        "total_price": 1077,
+        "sku": "ELE-000002",
+        "category": "Electronics"
+      },
+      {
+        "product_id": 12,
+        "product_name": "CasualPlus Jeans",
+        "quantity": 3,
+        "unit_price": 183,
+        "discounted_price": 183,
+        "discount_percentage": 0,
+        "total_price": 549,
+        "sku": "CLO-000012",
+        "category": "Clothing"
+      },
+      {
+        "product_id": 10,
+        "product_name": "StyleCraft Jeans X",
+        "quantity": 1,
+        "unit_price": 197,
+        "discounted_price": 197,
+        "discount_percentage": 0,
+        "total_price": 197,
+        "sku": "CLO-000010",
+        "category": "Clothing"
+      }
+    ],
+    "totals": {
+      "subtotal": 2018.0,
+      "tax_amount": 161.44,
+      "shipping_cost": 16.66,
+      "total": 2196.1
+    },
+    "shipping_address": {
+      "street": "749 Romero Crescent",
+      "city": "North Amyshire",
+      "state": "Alabama",
+      "postal_code": "63914",
+      "country": "BF",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "749 Romero Crescent",
+      "city": "North Amyshire",
+      "state": "Alabama",
+      "postal_code": "63914",
+      "country": "BF",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "Amazon Logistics",
+      "service": "Express",
+      "tracking_number": "AMA924824191",
+      "estimated_delivery": "2025-12-01",
+      "shipping_cost": 16.66
+    },
+    "payment_info": {
+      "method": "google_pay",
+      "amount": 2196.1,
+      "currency": "USD",
+      "status": "failed",
+      "transaction_id": "TXN2667700370",
+      "processed_at": "2025-02-20 15:06:15"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-11-26 10:00:22",
+        "note": "Order received"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-11-26 18:00:22",
+        "note": "Payment confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-11-28 05:00:22",
+        "note": "Preparing items"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-12-01 05:00:22",
+        "note": "Tracking number assigned"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-12-07 05:00:22",
+        "note": "Package delivered"
+      },
+      {
+        "status": "returned",
+        "timestamp": "2025-12-16 05:00:22",
+        "note": "Item returned"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-11-26 10:00:22",
+    "updated_at": "2025-12-16 05:00:22"
+  },
+  {
+    "id": 16,
+    "order_number": "ORD00000016",
+    "user_id": 3,
+    "user_email": "stacey.russo@gmail.com",
+    "order_date": "2025-07-08 16:33:46",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 24,
+        "product_name": "ComfortZone Lamp",
+        "quantity": 2,
+        "unit_price": 230,
+        "discounted_price": 230,
+        "discount_percentage": 0,
+        "total_price": 460,
+        "sku": "HOM-000024",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 8,
+        "product_name": "TrendSetter Hoodie Max",
+        "quantity": 3,
+        "unit_price": 116,
+        "discounted_price": 116,
+        "discount_percentage": 0,
+        "total_price": 348,
+        "sku": "CLO-000008",
+        "category": "Clothing"
+      },
+      {
+        "product_id": 17,
+        "product_name": "BrightMinds Novel",
+        "quantity": 1,
+        "unit_price": 61,
+        "discounted_price": 61,
+        "discount_percentage": 0,
+        "total_price": 61,
+        "sku": "BOO-000017",
+        "category": "Books"
+      },
+      {
+        "product_id": 25,
+        "product_name": "ActiveLife Yoga Mat",
+        "quantity": 2,
+        "unit_price": 226,
+        "discounted_price": 226,
+        "discount_percentage": 0,
+        "total_price": 452,
+        "sku": "SPO-000025",
+        "category": "Sports"
+      },
+      {
+        "product_id": 29,
+        "product_name": "ActiveZone Bicycle",
+        "quantity": 1,
+        "unit_price": 99,
+        "discounted_price": 99,
+        "discount_percentage": 0,
+        "total_price": 99,
+        "sku": "SPO-000029",
+        "category": "Sports"
+      }
+    ],
+    "totals": {
+      "subtotal": 1420,
+      "tax_amount": 113.6,
+      "shipping_cost": 21.58,
+      "total": 1555.18
+    },
+    "shipping_address": {
+      "street": "749 Romero Crescent",
+      "city": "North Amyshire",
+      "state": "Alabama",
+      "postal_code": "63914",
+      "country": "BF",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "749 Romero Crescent",
+      "city": "North Amyshire",
+      "state": "Alabama",
+      "postal_code": "63914",
+      "country": "BF",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "USPS",
+      "service": "2-Day",
+      "tracking_number": "USP832748535",
+      "estimated_delivery": "2025-12-05",
+      "shipping_cost": 21.58
+    },
+    "payment_info": {
+      "method": "apple_pay",
+      "amount": 1555.18,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN9736112325",
+      "processed_at": "2025-05-12 02:13:55"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-07-08 16:33:46",
+        "note": "Order received"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-07-09 13:33:46",
+        "note": "Order confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-07-10 23:33:46",
+        "note": "Preparing items"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-07-12 23:33:46",
+        "note": "Package in transit"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-07-17 23:33:46",
+        "note": "Delivery confirmed"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-07-08 16:33:46",
+    "updated_at": "2025-07-17 23:33:46"
+  },
+  {
+    "id": 17,
+    "order_number": "ORD00000017",
+    "user_id": 3,
+    "user_email": "stacey.russo@gmail.com",
+    "order_date": "2025-07-10 23:35:25",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 12,
+        "product_name": "CasualPlus Jeans",
+        "quantity": 2,
+        "unit_price": 183,
+        "discounted_price": 183,
+        "discount_percentage": 0,
+        "total_price": 366,
+        "sku": "CLO-000012",
+        "category": "Clothing"
+      },
+      {
+        "product_id": 22,
+        "product_name": "HomeCraft Garden Tools",
+        "quantity": 2,
+        "unit_price": 396,
+        "discounted_price": 396,
+        "discount_percentage": 0,
+        "total_price": 792,
+        "sku": "HOM-000022",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 10,
+        "product_name": "StyleCraft Jeans X",
+        "quantity": 3,
+        "unit_price": 197,
+        "discounted_price": 159.57,
+        "discount_percentage": 0.19,
+        "total_price": 478.71,
+        "sku": "CLO-000010",
+        "category": "Clothing"
+      }
+    ],
+    "totals": {
+      "subtotal": 1636.71,
+      "tax_amount": 130.94,
+      "shipping_cost": 28.48,
+      "total": 1796.13
+    },
+    "shipping_address": {
+      "street": "749 Romero Crescent",
+      "city": "North Amyshire",
+      "state": "Alabama",
+      "postal_code": "63914",
+      "country": "BF",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "749 Romero Crescent",
+      "city": "North Amyshire",
+      "state": "Alabama",
+      "postal_code": "63914",
+      "country": "BF",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "DHL",
+      "service": "Next Day",
+      "tracking_number": "DHL637982886",
+      "estimated_delivery": "2025-12-03",
+      "shipping_cost": 28.48
+    },
+    "payment_info": {
+      "method": "google_pay",
+      "amount": 1796.13,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN5304996149",
+      "processed_at": "2025-07-05 06:56:37"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-07-10 23:35:25",
+        "note": "Payment pending"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-07-11 18:35:25",
+        "note": "Payment confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-07-12 09:35:25",
+        "note": "Packaging in progress"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-07-13 09:35:25",
+        "note": "Tracking number assigned"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-07-17 09:35:25",
+        "note": "Order completed"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-07-10 23:35:25",
+    "updated_at": "2025-07-17 09:35:25"
+  },
+  {
+    "id": 18,
+    "order_number": "ORD00000018",
+    "user_id": 3,
+    "user_email": "stacey.russo@gmail.com",
+    "order_date": "2025-07-23 21:51:10",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 6,
+        "product_name": "DigitalMax Laptop Max",
+        "quantity": 3,
+        "unit_price": 4078,
+        "discounted_price": 4078,
+        "discount_percentage": 0,
+        "total_price": 12234,
+        "sku": "ELE-000006",
+        "category": "Electronics"
+      },
+      {
+        "product_id": 28,
+        "product_name": "SportCraft Running Shoes",
+        "quantity": 2,
+        "unit_price": 225,
+        "discounted_price": 225,
+        "discount_percentage": 0,
+        "total_price": 450,
+        "sku": "SPO-000028",
+        "category": "Sports"
+      },
+      {
+        "product_id": 15,
+        "product_name": "WisdomBooks Cookbook",
+        "quantity": 2,
+        "unit_price": 36.0,
+        "discounted_price": 36.0,
+        "discount_percentage": 0,
+        "total_price": 72.0,
+        "sku": "BOO-000015",
+        "category": "Books"
+      },
+      {
+        "product_id": 20,
+        "product_name": "HomeEssentials Bedding",
+        "quantity": 1,
+        "unit_price": 296,
+        "discounted_price": 230.88,
+        "discount_percentage": 0.22,
+        "total_price": 230.88,
+        "sku": "HOM-000020",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 12,
+        "product_name": "CasualPlus Jeans",
+        "quantity": 1,
+        "unit_price": 183,
+        "discounted_price": 183,
+        "discount_percentage": 0,
+        "total_price": 183,
+        "sku": "CLO-000012",
+        "category": "Clothing"
+      }
+    ],
+    "totals": {
+      "subtotal": 13169.88,
+      "tax_amount": 1053.59,
+      "shipping_cost": 22.91,
+      "total": 14246.38
+    },
+    "shipping_address": {
+      "street": "749 Romero Crescent",
+      "city": "North Amyshire",
+      "state": "Alabama",
+      "postal_code": "63914",
+      "country": "BF",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "749 Romero Crescent",
+      "city": "North Amyshire",
+      "state": "Alabama",
+      "postal_code": "63914",
+      "country": "BF",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "DHL",
+      "service": "Next Day",
+      "tracking_number": "DHL859250798",
+      "estimated_delivery": "2025-12-02",
+      "shipping_cost": 22.91
+    },
+    "payment_info": {
+      "method": "debit_card",
+      "amount": 14246.38,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN5980878819",
+      "processed_at": "2025-04-20 00:50:57"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-07-23 21:51:10",
+        "note": "Payment pending"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-07-24 06:51:10",
+        "note": "Payment confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-07-25 06:51:10",
+        "note": "Preparing items"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-07-26 06:51:10",
+        "note": "Package in transit"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-07-28 06:51:10",
+        "note": "Order completed"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-07-23 21:51:10",
+    "updated_at": "2025-07-28 06:51:10"
+  },
+  {
+    "id": 19,
+    "order_number": "ORD00000019",
+    "user_id": 3,
+    "user_email": "stacey.russo@gmail.com",
+    "order_date": "2025-03-16 16:14:14",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 2,
+        "product_name": "ProGear Mouse Elite",
+        "quantity": 2,
+        "unit_price": 359,
+        "discounted_price": 359,
+        "discount_percentage": 0,
+        "total_price": 718,
+        "sku": "ELE-000002",
+        "category": "Electronics"
+      }
+    ],
+    "totals": {
+      "subtotal": 718,
+      "tax_amount": 57.44,
+      "shipping_cost": 12.51,
+      "total": 787.95
+    },
+    "shipping_address": {
+      "street": "749 Romero Crescent",
+      "city": "North Amyshire",
+      "state": "Alabama",
+      "postal_code": "63914",
+      "country": "BF",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "749 Romero Crescent",
+      "city": "North Amyshire",
+      "state": "Alabama",
+      "postal_code": "63914",
+      "country": "BF",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "Amazon Logistics",
+      "service": "2-Day",
+      "tracking_number": "AMA601410773",
+      "estimated_delivery": "2025-12-01",
+      "shipping_cost": 12.51
+    },
+    "payment_info": {
+      "method": "debit_card",
+      "amount": 787.95,
+      "currency": "USD",
+      "status": "failed",
+      "transaction_id": "TXN1487998582",
+      "processed_at": "2025-06-22 23:05:37"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-03-16 16:14:14",
+        "note": "Order received"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-03-17 01:14:14",
+        "note": "Payment confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-03-18 22:14:14",
+        "note": "Packaging in progress"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-03-20 22:14:14",
+        "note": "Order shipped"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-03-22 22:14:14",
+        "note": "Delivery confirmed"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-03-16 16:14:14",
+    "updated_at": "2025-03-22 22:14:14"
+  },
+  {
+    "id": 20,
+    "order_number": "ORD00000020",
+    "user_id": 3,
+    "user_email": "stacey.russo@gmail.com",
+    "order_date": "2025-09-17 21:45:01",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 15,
+        "product_name": "WisdomBooks Cookbook",
+        "quantity": 1,
+        "unit_price": 36.0,
+        "discounted_price": 36.0,
+        "discount_percentage": 0,
+        "total_price": 36.0,
+        "sku": "BOO-000015",
+        "category": "Books"
+      },
+      {
+        "product_id": 13,
+        "product_name": "DeepThought Biography",
+        "quantity": 2,
+        "unit_price": 46.5,
+        "discounted_price": 46.5,
+        "discount_percentage": 0,
+        "total_price": 93.0,
+        "sku": "BOO-000013",
+        "category": "Books"
+      },
+      {
+        "product_id": 4,
+        "product_name": "DigitalEdge Tablet",
+        "quantity": 3,
+        "unit_price": 643,
+        "discounted_price": 643,
+        "discount_percentage": 0,
+        "total_price": 1929,
+        "sku": "ELE-000004",
+        "category": "Electronics"
+      }
+    ],
+    "totals": {
+      "subtotal": 2058.0,
+      "tax_amount": 164.64,
+      "shipping_cost": 13.31,
+      "total": 2235.95
+    },
+    "shipping_address": {
+      "street": "749 Romero Crescent",
+      "city": "North Amyshire",
+      "state": "Alabama",
+      "postal_code": "63914",
+      "country": "BF",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "749 Romero Crescent",
+      "city": "North Amyshire",
+      "state": "Alabama",
+      "postal_code": "63914",
+      "country": "BF",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "USPS",
+      "service": "Ground",
+      "tracking_number": "USP106082423",
+      "estimated_delivery": "2025-12-02",
+      "shipping_cost": 13.31
+    },
+    "payment_info": {
+      "method": "debit_card",
+      "amount": 2235.95,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN7929784242",
+      "processed_at": "2025-11-04 04:31:16"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-09-17 21:45:01",
+        "note": "Payment pending"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-09-18 19:45:01",
+        "note": "Payment confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-09-19 03:45:01",
+        "note": "Items collected"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-09-21 03:45:01",
+        "note": "Order shipped"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-09-26 03:45:01",
+        "note": "Order completed"
+      }
+    ],
+    "notes": [
+      "Leave with neighbor if not home"
+    ],
+    "created_at": "2025-09-17 21:45:01",
+    "updated_at": "2025-09-26 03:45:01"
+  },
+  {
+    "id": 21,
+    "order_number": "ORD00000021",
+    "user_id": 3,
+    "user_email": "stacey.russo@gmail.com",
+    "order_date": "2025-06-09 07:39:30",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 26,
+        "product_name": "PowerSport Swimming Goggles",
+        "quantity": 1,
+        "unit_price": 228,
+        "discounted_price": 228,
+        "discount_percentage": 0,
+        "total_price": 228,
+        "sku": "SPO-000026",
+        "category": "Sports"
+      },
+      {
+        "product_id": 16,
+        "product_name": "InsightPublishing History",
+        "quantity": 1,
+        "unit_price": 58,
+        "discounted_price": 58,
+        "discount_percentage": 0,
+        "total_price": 58,
+        "sku": "BOO-000016",
+        "category": "Books"
+      },
+      {
+        "product_id": 19,
+        "product_name": "GardenPro Kitchen Utensils X",
+        "quantity": 1,
+        "unit_price": 247,
+        "discounted_price": 247,
+        "discount_percentage": 0,
+        "total_price": 247,
+        "sku": "HOM-000019",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 21,
+        "product_name": "PracticalLiving Coffee Maker",
+        "quantity": 1,
+        "unit_price": 205,
+        "discounted_price": 205,
+        "discount_percentage": 0,
+        "total_price": 205,
+        "sku": "HOM-000021",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 17,
+        "product_name": "BrightMinds Novel",
+        "quantity": 1,
+        "unit_price": 61,
+        "discounted_price": 61,
+        "discount_percentage": 0,
+        "total_price": 61,
+        "sku": "BOO-000017",
+        "category": "Books"
+      }
+    ],
+    "totals": {
+      "subtotal": 799,
+      "tax_amount": 63.92,
+      "shipping_cost": 21.15,
+      "total": 884.07
+    },
+    "shipping_address": {
+      "street": "749 Romero Crescent",
+      "city": "North Amyshire",
+      "state": "Alabama",
+      "postal_code": "63914",
+      "country": "BF",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "749 Romero Crescent",
+      "city": "North Amyshire",
+      "state": "Alabama",
+      "postal_code": "63914",
+      "country": "BF",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "FedEx",
+      "service": "Next Day",
+      "tracking_number": "FED363947483",
+      "estimated_delivery": "2025-12-08",
+      "shipping_cost": 21.15
+    },
+    "payment_info": {
+      "method": "google_pay",
+      "amount": 884.07,
+      "currency": "USD",
+      "status": "failed",
+      "transaction_id": "TXN4818339835",
+      "processed_at": "2025-11-20 18:47:28"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-06-09 07:39:30",
+        "note": "Payment pending"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-06-09 16:39:30",
+        "note": "Processing started"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-06-10 09:39:30",
+        "note": "Items collected"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-06-13 09:39:30",
+        "note": "Order shipped"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-06-20 09:39:30",
+        "note": "Package delivered"
+      }
+    ],
+    "notes": [
+      "Call before delivery",
+      "Leave with neighbor if not home"
+    ],
+    "created_at": "2025-06-09 07:39:30",
+    "updated_at": "2025-06-20 09:39:30"
+  },
+  {
+    "id": 22,
+    "order_number": "ORD00000022",
+    "user_id": 4,
+    "user_email": "sean.conway@hotmail.com",
+    "order_date": "2024-12-21 10:43:00",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 26,
+        "product_name": "PowerSport Swimming Goggles",
+        "quantity": 2,
+        "unit_price": 228,
+        "discounted_price": 228,
+        "discount_percentage": 0,
+        "total_price": 456,
+        "sku": "SPO-000026",
+        "category": "Sports"
+      },
+      {
+        "product_id": 1,
+        "product_name": "InnoCore Speaker",
+        "quantity": 3,
+        "unit_price": 1283,
+        "discounted_price": 1283,
+        "discount_percentage": 0,
+        "total_price": 3849,
+        "sku": "ELE-000001",
+        "category": "Electronics"
+      },
+      {
+        "product_id": 21,
+        "product_name": "PracticalLiving Coffee Maker",
+        "quantity": 2,
+        "unit_price": 205,
+        "discounted_price": 205,
+        "discount_percentage": 0,
+        "total_price": 410,
+        "sku": "HOM-000021",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 3,
+        "product_name": "SmartLine Smartwatch Plus",
+        "quantity": 1,
+        "unit_price": 737,
+        "discounted_price": 737,
+        "discount_percentage": 0,
+        "total_price": 737,
+        "sku": "ELE-000003",
+        "category": "Electronics"
+      },
+      {
+        "product_id": 11,
+        "product_name": "FashionForward Pants Elite",
+        "quantity": 2,
+        "unit_price": 162,
+        "discounted_price": 121.5,
+        "discount_percentage": 0.25,
+        "total_price": 243.0,
+        "sku": "CLO-000011",
+        "category": "Clothing"
+      }
+    ],
+    "totals": {
+      "subtotal": 5695.0,
+      "tax_amount": 455.6,
+      "shipping_cost": 21.72,
+      "total": 6172.32
+    },
+    "shipping_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "UPS",
+      "service": "Next Day",
+      "tracking_number": "UPS306973083",
+      "estimated_delivery": "2025-12-02",
+      "shipping_cost": 21.72
+    },
+    "payment_info": {
+      "method": "apple_pay",
+      "amount": 6172.32,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN1538613926",
+      "processed_at": "2025-06-22 04:35:32"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2024-12-21 10:43:00",
+        "note": "Awaiting confirmation"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2024-12-21 17:43:00",
+        "note": "Payment confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2024-12-22 11:43:00",
+        "note": "Packaging in progress"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2024-12-23 11:43:00",
+        "note": "Order shipped"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2024-12-27 11:43:00",
+        "note": "Package delivered"
+      }
+    ],
+    "notes": [],
+    "created_at": "2024-12-21 10:43:00",
+    "updated_at": "2024-12-27 11:43:00"
+  },
+  {
+    "id": 23,
+    "order_number": "ORD00000023",
+    "user_id": 4,
+    "user_email": "sean.conway@hotmail.com",
+    "order_date": "2025-08-23 22:18:09",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 2,
+        "product_name": "ProGear Mouse Elite",
+        "quantity": 1,
+        "unit_price": 359,
+        "discounted_price": 297.97,
+        "discount_percentage": 0.17,
+        "total_price": 297.97,
+        "sku": "ELE-000002",
+        "category": "Electronics"
+      },
+      {
+        "product_id": 7,
+        "product_name": "ElegantLine Sweater Ultra",
+        "quantity": 3,
+        "unit_price": 50.0,
+        "discounted_price": 50.0,
+        "discount_percentage": 0,
+        "total_price": 150.0,
+        "sku": "CLO-000007",
+        "category": "Clothing"
+      }
+    ],
+    "totals": {
+      "subtotal": 447.97,
+      "tax_amount": 35.84,
+      "shipping_cost": 29.66,
+      "total": 513.47
+    },
+    "shipping_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "DHL",
+      "service": "2-Day",
+      "tracking_number": "DHL511480217",
+      "estimated_delivery": "2025-12-01",
+      "shipping_cost": 29.66
+    },
+    "payment_info": {
+      "method": "credit_card",
+      "amount": 513.47,
+      "currency": "USD",
+      "status": "failed",
+      "transaction_id": "TXN8664060379",
+      "processed_at": "2025-05-27 16:39:43",
+      "card_type": "Mastercard",
+      "last_four": "9803"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-08-23 22:18:09",
+        "note": "Awaiting confirmation"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-08-24 08:18:09",
+        "note": "Order confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-08-26 06:18:09",
+        "note": "Items collected"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-08-28 06:18:09",
+        "note": "Order shipped"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-09-01 06:18:09",
+        "note": "Delivery confirmed"
+      }
+    ],
+    "notes": [
+      "Leave with neighbor if not home",
+      "Fragile items - handle with care"
+    ],
+    "created_at": "2025-08-23 22:18:09",
+    "updated_at": "2025-09-01 06:18:09"
+  },
+  {
+    "id": 24,
+    "order_number": "ORD00000024",
+    "user_id": 4,
+    "user_email": "sean.conway@hotmail.com",
+    "order_date": "2025-07-07 16:12:49",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 12,
+        "product_name": "CasualPlus Jeans",
+        "quantity": 3,
+        "unit_price": 183,
+        "discounted_price": 183,
+        "discount_percentage": 0,
+        "total_price": 549,
+        "sku": "CLO-000012",
+        "category": "Clothing"
+      },
+      {
+        "product_id": 16,
+        "product_name": "InsightPublishing History",
+        "quantity": 2,
+        "unit_price": 58,
+        "discounted_price": 58,
+        "discount_percentage": 0,
+        "total_price": 116,
+        "sku": "BOO-000016",
+        "category": "Books"
+      },
+      {
+        "product_id": 7,
+        "product_name": "ElegantLine Sweater Ultra",
+        "quantity": 1,
+        "unit_price": 50.0,
+        "discounted_price": 50.0,
+        "discount_percentage": 0,
+        "total_price": 50.0,
+        "sku": "CLO-000007",
+        "category": "Clothing"
+      },
+      {
+        "product_id": 20,
+        "product_name": "HomeEssentials Bedding",
+        "quantity": 1,
+        "unit_price": 296,
+        "discounted_price": 296,
+        "discount_percentage": 0,
+        "total_price": 296,
+        "sku": "HOM-000020",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 25,
+        "product_name": "ActiveLife Yoga Mat",
+        "quantity": 3,
+        "unit_price": 226,
+        "discounted_price": 226,
+        "discount_percentage": 0,
+        "total_price": 678,
+        "sku": "SPO-000025",
+        "category": "Sports"
+      }
+    ],
+    "totals": {
+      "subtotal": 1689.0,
+      "tax_amount": 135.12,
+      "shipping_cost": 9.02,
+      "total": 1833.14
+    },
+    "shipping_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "USPS",
+      "service": "Standard",
+      "tracking_number": "USP687004290",
+      "estimated_delivery": "2025-12-04",
+      "shipping_cost": 9.02
+    },
+    "payment_info": {
+      "method": "debit_card",
+      "amount": 1833.14,
+      "currency": "USD",
+      "status": "failed",
+      "transaction_id": "TXN6095560174",
+      "processed_at": "2025-05-22 15:50:32"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-07-07 16:12:49",
+        "note": "Awaiting confirmation"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-07-07 22:12:49",
+        "note": "Payment confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-07-09 13:12:49",
+        "note": "Items collected"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-07-12 13:12:49",
+        "note": "Package in transit"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-07-18 13:12:49",
+        "note": "Order completed"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-07-07 16:12:49",
+    "updated_at": "2025-07-18 13:12:49"
+  },
+  {
+    "id": 25,
+    "order_number": "ORD00000025",
+    "user_id": 4,
+    "user_email": "sean.conway@hotmail.com",
+    "order_date": "2025-07-09 11:57:29",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 18,
+        "product_name": "ClearPath Novel Plus",
+        "quantity": 1,
+        "unit_price": 85,
+        "discounted_price": 85,
+        "discount_percentage": 0,
+        "total_price": 85,
+        "sku": "BOO-000018",
+        "category": "Books"
+      }
+    ],
+    "totals": {
+      "subtotal": 85,
+      "tax_amount": 6.8,
+      "shipping_cost": 14.88,
+      "total": 106.68
+    },
+    "shipping_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "UPS",
+      "service": "Next Day",
+      "tracking_number": "UPS463502233",
+      "estimated_delivery": "2025-12-01",
+      "shipping_cost": 14.88
+    },
+    "payment_info": {
+      "method": "apple_pay",
+      "amount": 106.68,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN8959518041",
+      "processed_at": "2025-08-05 03:57:16"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-07-09 11:57:29",
+        "note": "Payment pending"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-07-10 04:57:29",
+        "note": "Payment confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-07-11 03:57:29",
+        "note": "Items collected"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-07-13 03:57:29",
+        "note": "Order shipped"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-07-20 03:57:29",
+        "note": "Order completed"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-07-09 11:57:29",
+    "updated_at": "2025-07-20 03:57:29"
+  },
+  {
+    "id": 26,
+    "order_number": "ORD00000026",
+    "user_id": 4,
+    "user_email": "sean.conway@hotmail.com",
+    "order_date": "2025-04-09 08:34:11",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 9,
+        "product_name": "StreetWear Hoodie Elite",
+        "quantity": 3,
+        "unit_price": 89,
+        "discounted_price": 89,
+        "discount_percentage": 0,
+        "total_price": 267,
+        "sku": "CLO-000009",
+        "category": "Clothing"
+      }
+    ],
+    "totals": {
+      "subtotal": 267,
+      "tax_amount": 21.36,
+      "shipping_cost": 8.5,
+      "total": 296.86
+    },
+    "shipping_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "USPS",
+      "service": "Next Day",
+      "tracking_number": "USP633033568",
+      "estimated_delivery": "2025-12-09",
+      "shipping_cost": 8.5
+    },
+    "payment_info": {
+      "method": "credit_card",
+      "amount": 296.86,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN7652711139",
+      "processed_at": "2025-06-07 03:41:26",
+      "card_type": "American Express",
+      "last_four": "8449"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-04-09 08:34:11",
+        "note": "Awaiting confirmation"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-04-09 09:34:11",
+        "note": "Processing started"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-04-10 17:34:11",
+        "note": "Packaging in progress"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-04-12 17:34:11",
+        "note": "Order shipped"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-04-16 17:34:11",
+        "note": "Package delivered"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-04-09 08:34:11",
+    "updated_at": "2025-04-16 17:34:11"
+  },
+  {
+    "id": 27,
+    "order_number": "ORD00000027",
+    "user_id": 4,
+    "user_email": "sean.conway@hotmail.com",
+    "order_date": "2025-09-26 14:12:16",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 2,
+        "product_name": "ProGear Mouse Elite",
+        "quantity": 3,
+        "unit_price": 359,
+        "discounted_price": 359,
+        "discount_percentage": 0,
+        "total_price": 1077,
+        "sku": "ELE-000002",
+        "category": "Electronics"
+      },
+      {
+        "product_id": 27,
+        "product_name": "FitGear Protein Powder",
+        "quantity": 3,
+        "unit_price": 122,
+        "discounted_price": 98.82,
+        "discount_percentage": 0.19,
+        "total_price": 296.46,
+        "sku": "SPO-000027",
+        "category": "Sports"
+      },
+      {
+        "product_id": 3,
+        "product_name": "SmartLine Smartwatch Plus",
+        "quantity": 2,
+        "unit_price": 737,
+        "discounted_price": 737,
+        "discount_percentage": 0,
+        "total_price": 1474,
+        "sku": "ELE-000003",
+        "category": "Electronics"
+      },
+      {
+        "product_id": 18,
+        "product_name": "ClearPath Novel Plus",
+        "quantity": 3,
+        "unit_price": 85,
+        "discounted_price": 85,
+        "discount_percentage": 0,
+        "total_price": 255,
+        "sku": "BOO-000018",
+        "category": "Books"
+      }
+    ],
+    "totals": {
+      "subtotal": 3102.46,
+      "tax_amount": 248.2,
+      "shipping_cost": 17.69,
+      "total": 3368.35
+    },
+    "shipping_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "Amazon Logistics",
+      "service": "Standard",
+      "tracking_number": "AMA320977318",
+      "estimated_delivery": "2025-12-04",
+      "shipping_cost": 17.69
+    },
+    "payment_info": {
+      "method": "paypal",
+      "amount": 3368.35,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN1654805173",
+      "processed_at": "2024-12-16 18:37:10",
+      "paypal_transaction_id": "PAY147934675"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-09-26 14:12:16",
+        "note": "Order received"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-09-27 08:12:16",
+        "note": "Payment confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-09-27 13:12:16",
+        "note": "Preparing items"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-09-28 13:12:16",
+        "note": "Order shipped"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-10-03 13:12:16",
+        "note": "Order completed"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-09-26 14:12:16",
+    "updated_at": "2025-10-03 13:12:16"
+  },
+  {
+    "id": 28,
+    "order_number": "ORD00000028",
+    "user_id": 4,
+    "user_email": "sean.conway@hotmail.com",
+    "order_date": "2025-07-30 15:57:02",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 21,
+        "product_name": "PracticalLiving Coffee Maker",
+        "quantity": 2,
+        "unit_price": 205,
+        "discounted_price": 205,
+        "discount_percentage": 0,
+        "total_price": 410,
+        "sku": "HOM-000021",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 20,
+        "product_name": "HomeEssentials Bedding",
+        "quantity": 3,
+        "unit_price": 296,
+        "discounted_price": 296,
+        "discount_percentage": 0,
+        "total_price": 888,
+        "sku": "HOM-000020",
+        "category": "Home & Garden"
+      }
+    ],
+    "totals": {
+      "subtotal": 1298,
+      "tax_amount": 103.84,
+      "shipping_cost": 9.66,
+      "total": 1411.5
+    },
+    "shipping_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "Amazon Logistics",
+      "service": "Ground",
+      "tracking_number": "AMA757988104",
+      "estimated_delivery": "2025-12-02",
+      "shipping_cost": 9.66
+    },
+    "payment_info": {
+      "method": "credit_card",
+      "amount": 1411.5,
+      "currency": "USD",
+      "status": "failed",
+      "transaction_id": "TXN1605197591",
+      "processed_at": "2025-02-01 11:07:47",
+      "card_type": "Visa",
+      "last_four": "2735"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-07-30 15:57:02",
+        "note": "Order received"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-07-31 00:57:02",
+        "note": "Processing started"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-07-31 17:57:02",
+        "note": "Packaging in progress"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-08-03 17:57:02",
+        "note": "Tracking number assigned"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-08-06 17:57:02",
+        "note": "Delivery confirmed"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-07-30 15:57:02",
+    "updated_at": "2025-08-06 17:57:02"
+  },
+  {
+    "id": 29,
+    "order_number": "ORD00000029",
+    "user_id": 4,
+    "user_email": "sean.conway@hotmail.com",
+    "order_date": "2025-09-24 07:03:45",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 6,
+        "product_name": "DigitalMax Laptop Max",
+        "quantity": 2,
+        "unit_price": 4078,
+        "discounted_price": 4078,
+        "discount_percentage": 0,
+        "total_price": 8156,
+        "sku": "ELE-000006",
+        "category": "Electronics"
+      },
+      {
+        "product_id": 25,
+        "product_name": "ActiveLife Yoga Mat",
+        "quantity": 2,
+        "unit_price": 226,
+        "discounted_price": 226,
+        "discount_percentage": 0,
+        "total_price": 452,
+        "sku": "SPO-000025",
+        "category": "Sports"
+      },
+      {
+        "product_id": 16,
+        "product_name": "InsightPublishing History",
+        "quantity": 3,
+        "unit_price": 58,
+        "discounted_price": 58,
+        "discount_percentage": 0,
+        "total_price": 174,
+        "sku": "BOO-000016",
+        "category": "Books"
+      },
+      {
+        "product_id": 3,
+        "product_name": "SmartLine Smartwatch Plus",
+        "quantity": 1,
+        "unit_price": 737,
+        "discounted_price": 737,
+        "discount_percentage": 0,
+        "total_price": 737,
+        "sku": "ELE-000003",
+        "category": "Electronics"
+      }
+    ],
+    "totals": {
+      "subtotal": 9519,
+      "tax_amount": 761.52,
+      "shipping_cost": 28.96,
+      "total": 10309.48
+    },
+    "shipping_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "FedEx",
+      "service": "2-Day",
+      "tracking_number": "FED241813024",
+      "estimated_delivery": "2025-12-09",
+      "shipping_cost": 28.96
+    },
+    "payment_info": {
+      "method": "paypal",
+      "amount": 10309.48,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN8377064464",
+      "processed_at": "2025-04-25 18:25:15",
+      "paypal_transaction_id": "PAY535920110"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-09-24 07:03:45",
+        "note": "Order received"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-09-24 14:03:45",
+        "note": "Processing started"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-09-26 05:03:45",
+        "note": "Packaging in progress"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-09-29 05:03:45",
+        "note": "Tracking number assigned"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-10-02 05:03:45",
+        "note": "Order completed"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-09-24 07:03:45",
+    "updated_at": "2025-10-02 05:03:45"
+  },
+  {
+    "id": 30,
+    "order_number": "ORD00000030",
+    "user_id": 4,
+    "user_email": "sean.conway@hotmail.com",
+    "order_date": "2025-05-08 10:16:31",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 12,
+        "product_name": "CasualPlus Jeans",
+        "quantity": 2,
+        "unit_price": 183,
+        "discounted_price": 183,
+        "discount_percentage": 0,
+        "total_price": 366,
+        "sku": "CLO-000012",
+        "category": "Clothing"
+      }
+    ],
+    "totals": {
+      "subtotal": 366,
+      "tax_amount": 29.28,
+      "shipping_cost": 10.21,
+      "total": 405.49
+    },
+    "shipping_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "USPS",
+      "service": "Next Day",
+      "tracking_number": "USP436854745",
+      "estimated_delivery": "2025-12-08",
+      "shipping_cost": 10.21
+    },
+    "payment_info": {
+      "method": "debit_card",
+      "amount": 405.49,
+      "currency": "USD",
+      "status": "failed",
+      "transaction_id": "TXN7139367121",
+      "processed_at": "2024-12-13 14:59:33"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-05-08 10:16:31",
+        "note": "Awaiting confirmation"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-05-08 16:16:31",
+        "note": "Order confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-05-09 19:16:31",
+        "note": "Packaging in progress"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-05-12 19:16:31",
+        "note": "Order shipped"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-05-16 19:16:31",
+        "note": "Delivery confirmed"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-05-08 10:16:31",
+    "updated_at": "2025-05-16 19:16:31"
+  },
+  {
+    "id": 31,
+    "order_number": "ORD00000031",
+    "user_id": 4,
+    "user_email": "sean.conway@hotmail.com",
+    "order_date": "2025-08-27 00:24:52",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 3,
+        "product_name": "SmartLine Smartwatch Plus",
+        "quantity": 2,
+        "unit_price": 737,
+        "discounted_price": 737,
+        "discount_percentage": 0,
+        "total_price": 1474,
+        "sku": "ELE-000003",
+        "category": "Electronics"
+      },
+      {
+        "product_id": 12,
+        "product_name": "CasualPlus Jeans",
+        "quantity": 3,
+        "unit_price": 183,
+        "discounted_price": 183,
+        "discount_percentage": 0,
+        "total_price": 549,
+        "sku": "CLO-000012",
+        "category": "Clothing"
+      }
+    ],
+    "totals": {
+      "subtotal": 2023,
+      "tax_amount": 161.84,
+      "shipping_cost": 25.71,
+      "total": 2210.55
+    },
+    "shipping_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "694 Jones Crossing",
+      "city": "Williamside",
+      "state": "Texas",
+      "postal_code": "87408",
+      "country": "GY",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "Amazon Logistics",
+      "service": "Standard",
+      "tracking_number": "AMA466951478",
+      "estimated_delivery": "2025-12-01",
+      "shipping_cost": 25.71
+    },
+    "payment_info": {
+      "method": "paypal",
+      "amount": 2210.55,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN1283909100",
+      "processed_at": "2025-10-30 04:24:45",
+      "paypal_transaction_id": "PAY874702167"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-08-27 00:24:52",
+        "note": "Order received"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-08-27 14:24:52",
+        "note": "Processing started"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-08-27 22:24:52",
+        "note": "Items collected"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-08-30 22:24:52",
+        "note": "Order shipped"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-09-06 22:24:52",
+        "note": "Delivery confirmed"
+      }
+    ],
+    "notes": [
+      "Leave with neighbor if not home"
+    ],
+    "created_at": "2025-08-27 00:24:52",
+    "updated_at": "2025-09-06 22:24:52"
+  },
+  {
+    "id": 32,
+    "order_number": "ORD00000032",
+    "user_id": 5,
+    "user_email": "micheal.crawford@hotmail.com",
+    "order_date": "2025-07-23 21:30:24",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 7,
+        "product_name": "ElegantLine Sweater Ultra",
+        "quantity": 2,
+        "unit_price": 50.0,
+        "discounted_price": 50.0,
+        "discount_percentage": 0,
+        "total_price": 100.0,
+        "sku": "CLO-000007",
+        "category": "Clothing"
+      },
+      {
+        "product_id": 2,
+        "product_name": "ProGear Mouse Elite",
+        "quantity": 1,
+        "unit_price": 359,
+        "discounted_price": 337.46,
+        "discount_percentage": 0.06,
+        "total_price": 337.46,
+        "sku": "ELE-000002",
+        "category": "Electronics"
+      },
+      {
+        "product_id": 21,
+        "product_name": "PracticalLiving Coffee Maker",
+        "quantity": 3,
+        "unit_price": 205,
+        "discounted_price": 205,
+        "discount_percentage": 0,
+        "total_price": 615,
+        "sku": "HOM-000021",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 18,
+        "product_name": "ClearPath Novel Plus",
+        "quantity": 2,
+        "unit_price": 85,
+        "discounted_price": 85,
+        "discount_percentage": 0,
+        "total_price": 170,
+        "sku": "BOO-000018",
+        "category": "Books"
+      },
+      {
+        "product_id": 10,
+        "product_name": "StyleCraft Jeans X",
+        "quantity": 2,
+        "unit_price": 197,
+        "discounted_price": 175.33,
+        "discount_percentage": 0.11,
+        "total_price": 350.66,
+        "sku": "CLO-000010",
+        "category": "Clothing"
+      }
+    ],
+    "totals": {
+      "subtotal": 1573.1200000000001,
+      "tax_amount": 125.85,
+      "shipping_cost": 20.15,
+      "total": 1719.12
+    },
+    "shipping_address": {
+      "street": "3568 Billy Mall Suite 713",
+      "city": "Levishire",
+      "state": "Idaho",
+      "postal_code": "03166",
+      "country": "BZ",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "3568 Billy Mall Suite 713",
+      "city": "Levishire",
+      "state": "Idaho",
+      "postal_code": "03166",
+      "country": "BZ",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "DHL",
+      "service": "Next Day",
+      "tracking_number": "DHL942590618",
+      "estimated_delivery": "2025-12-02",
+      "shipping_cost": 20.15
+    },
+    "payment_info": {
+      "method": "apple_pay",
+      "amount": 1719.12,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN8761615464",
+      "processed_at": "2025-01-12 09:37:57"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-07-23 21:30:24",
+        "note": "Order received"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-07-24 03:30:24",
+        "note": "Payment confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-07-24 23:30:24",
+        "note": "Preparing items"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-07-25 23:30:24",
+        "note": "Tracking number assigned"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-07-29 23:30:24",
+        "note": "Order completed"
+      }
+    ],
+    "notes": [
+      "Leave with neighbor if not home",
+      "Business address - deliver during office hours"
+    ],
+    "created_at": "2025-07-23 21:30:24",
+    "updated_at": "2025-07-29 23:30:24"
+  },
+  {
+    "id": 33,
+    "order_number": "ORD00000033",
+    "user_id": 5,
+    "user_email": "micheal.crawford@hotmail.com",
+    "order_date": "2025-11-25 23:47:13",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 17,
+        "product_name": "BrightMinds Novel",
+        "quantity": 2,
+        "unit_price": 61,
+        "discounted_price": 61,
+        "discount_percentage": 0,
+        "total_price": 122,
+        "sku": "BOO-000017",
+        "category": "Books"
+      },
+      {
+        "product_id": 20,
+        "product_name": "HomeEssentials Bedding",
+        "quantity": 1,
+        "unit_price": 296,
+        "discounted_price": 296,
+        "discount_percentage": 0,
+        "total_price": 296,
+        "sku": "HOM-000020",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 26,
+        "product_name": "PowerSport Swimming Goggles",
+        "quantity": 1,
+        "unit_price": 228,
+        "discounted_price": 228,
+        "discount_percentage": 0,
+        "total_price": 228,
+        "sku": "SPO-000026",
+        "category": "Sports"
+      },
+      {
+        "product_id": 30,
+        "product_name": "EndurancePro Fitness Tracker",
+        "quantity": 3,
+        "unit_price": 165,
+        "discounted_price": 117.15,
+        "discount_percentage": 0.29,
+        "total_price": 351.45,
+        "sku": "SPO-000030",
+        "category": "Sports"
+      },
+      {
+        "product_id": 10,
+        "product_name": "StyleCraft Jeans X",
+        "quantity": 1,
+        "unit_price": 197,
+        "discounted_price": 197,
+        "discount_percentage": 0,
+        "total_price": 197,
+        "sku": "CLO-000010",
+        "category": "Clothing"
+      }
+    ],
+    "totals": {
+      "subtotal": 1194.45,
+      "tax_amount": 95.56,
+      "shipping_cost": 26.46,
+      "total": 1316.47
+    },
+    "shipping_address": {
+      "street": "3568 Billy Mall Suite 713",
+      "city": "Levishire",
+      "state": "Idaho",
+      "postal_code": "03166",
+      "country": "BZ",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "3568 Billy Mall Suite 713",
+      "city": "Levishire",
+      "state": "Idaho",
+      "postal_code": "03166",
+      "country": "BZ",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "FedEx",
+      "service": "Next Day",
+      "tracking_number": "FED478188016",
+      "estimated_delivery": "2025-12-05",
+      "shipping_cost": 26.46
+    },
+    "payment_info": {
+      "method": "paypal",
+      "amount": 1316.47,
+      "currency": "USD",
+      "status": "failed",
+      "transaction_id": "TXN8755033649",
+      "processed_at": "2025-07-13 18:40:00",
+      "paypal_transaction_id": "PAY735018166"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-11-25 23:47:13",
+        "note": "Payment pending"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-11-26 20:47:13",
+        "note": "Processing started"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-11-27 10:47:13",
+        "note": "Packaging in progress"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-11-30 10:47:13",
+        "note": "Tracking number assigned"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-12-05 10:47:13",
+        "note": "Delivery confirmed"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-11-25 23:47:13",
+    "updated_at": "2025-12-05 10:47:13"
+  },
+  {
+    "id": 34,
+    "order_number": "ORD00000034",
+    "user_id": 5,
+    "user_email": "micheal.crawford@hotmail.com",
+    "order_date": "2025-11-03 13:50:01",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 22,
+        "product_name": "HomeCraft Garden Tools",
+        "quantity": 2,
+        "unit_price": 396,
+        "discounted_price": 396,
+        "discount_percentage": 0,
+        "total_price": 792,
+        "sku": "HOM-000022",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 20,
+        "product_name": "HomeEssentials Bedding",
+        "quantity": 1,
+        "unit_price": 296,
+        "discounted_price": 296,
+        "discount_percentage": 0,
+        "total_price": 296,
+        "sku": "HOM-000020",
+        "category": "Home & Garden"
+      },
+      {
+        "product_id": 30,
+        "product_name": "EndurancePro Fitness Tracker",
+        "quantity": 2,
+        "unit_price": 165,
+        "discounted_price": 165,
+        "discount_percentage": 0,
+        "total_price": 330,
+        "sku": "SPO-000030",
+        "category": "Sports"
+      },
+      {
+        "product_id": 5,
+        "product_name": "DigitalEdge Camera",
+        "quantity": 1,
+        "unit_price": 1694,
+        "discounted_price": 1575.42,
+        "discount_percentage": 0.07,
+        "total_price": 1575.42,
+        "sku": "ELE-000005",
+        "category": "Electronics"
+      }
+    ],
+    "totals": {
+      "subtotal": 2993.42,
+      "tax_amount": 239.47,
+      "shipping_cost": 18.09,
+      "total": 3250.98
+    },
+    "shipping_address": {
+      "street": "3568 Billy Mall Suite 713",
+      "city": "Levishire",
+      "state": "Idaho",
+      "postal_code": "03166",
+      "country": "BZ",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "3568 Billy Mall Suite 713",
+      "city": "Levishire",
+      "state": "Idaho",
+      "postal_code": "03166",
+      "country": "BZ",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "FedEx",
+      "service": "2-Day",
+      "tracking_number": "FED778865600",
+      "estimated_delivery": "2025-12-02",
+      "shipping_cost": 18.09
+    },
+    "payment_info": {
+      "method": "debit_card",
+      "amount": 3250.98,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN4002680910",
+      "processed_at": "2025-08-08 17:20:12"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-11-03 13:50:01",
+        "note": "Payment pending"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-11-04 10:50:01",
+        "note": "Processing started"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-11-06 02:50:01",
+        "note": "Items collected"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-11-08 02:50:01",
+        "note": "Package in transit"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-11-13 02:50:01",
+        "note": "Package delivered"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-11-03 13:50:01",
+    "updated_at": "2025-11-13 02:50:01"
+  },
+  {
+    "id": 35,
+    "order_number": "ORD00000035",
+    "user_id": 5,
+    "user_email": "micheal.crawford@hotmail.com",
+    "order_date": "2025-07-15 18:12:06",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 23,
+        "product_name": "GardenPro Blender",
+        "quantity": 1,
+        "unit_price": 490,
+        "discounted_price": 490,
+        "discount_percentage": 0,
+        "total_price": 490,
+        "sku": "HOM-000023",
+        "category": "Home & Garden"
+      }
+    ],
+    "totals": {
+      "subtotal": 490,
+      "tax_amount": 39.2,
+      "shipping_cost": 16.33,
+      "total": 545.53
+    },
+    "shipping_address": {
+      "street": "3568 Billy Mall Suite 713",
+      "city": "Levishire",
+      "state": "Idaho",
+      "postal_code": "03166",
+      "country": "BZ",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "3568 Billy Mall Suite 713",
+      "city": "Levishire",
+      "state": "Idaho",
+      "postal_code": "03166",
+      "country": "BZ",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "Amazon Logistics",
+      "service": "Standard",
+      "tracking_number": "AMA722141324",
+      "estimated_delivery": "2025-12-04",
+      "shipping_cost": 16.33
+    },
+    "payment_info": {
+      "method": "paypal",
+      "amount": 545.53,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN6005179877",
+      "processed_at": "2025-06-20 05:13:33",
+      "paypal_transaction_id": "PAY493540685"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-07-15 18:12:06",
+        "note": "Payment pending"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-07-15 20:12:06",
+        "note": "Order confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-07-17 19:12:06",
+        "note": "Items collected"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-07-20 19:12:06",
+        "note": "Tracking number assigned"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-07-23 19:12:06",
+        "note": "Order completed"
+      }
+    ],
+    "notes": [
+      "Gift wrapping requested"
+    ],
+    "created_at": "2025-07-15 18:12:06",
+    "updated_at": "2025-07-23 19:12:06"
+  },
+  {
+    "id": 36,
+    "order_number": "ORD00000036",
+    "user_id": 5,
+    "user_email": "micheal.crawford@hotmail.com",
+    "order_date": "2025-10-03 01:34:12",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 28,
+        "product_name": "SportCraft Running Shoes",
+        "quantity": 1,
+        "unit_price": 225,
+        "discounted_price": 225,
+        "discount_percentage": 0,
+        "total_price": 225,
+        "sku": "SPO-000028",
+        "category": "Sports"
+      }
+    ],
+    "totals": {
+      "subtotal": 225,
+      "tax_amount": 18.0,
+      "shipping_cost": 9.39,
+      "total": 252.39
+    },
+    "shipping_address": {
+      "street": "3568 Billy Mall Suite 713",
+      "city": "Levishire",
+      "state": "Idaho",
+      "postal_code": "03166",
+      "country": "BZ",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "3568 Billy Mall Suite 713",
+      "city": "Levishire",
+      "state": "Idaho",
+      "postal_code": "03166",
+      "country": "BZ",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "USPS",
+      "service": "Ground",
+      "tracking_number": "USP233287275",
+      "estimated_delivery": "2025-12-06",
+      "shipping_cost": 9.39
+    },
+    "payment_info": {
+      "method": "debit_card",
+      "amount": 252.39,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN3086803872",
+      "processed_at": "2025-07-15 09:36:06"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-10-03 01:34:12",
+        "note": "Order received"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-10-03 19:34:12",
+        "note": "Payment confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-10-04 07:34:12",
+        "note": "Items collected"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-10-05 07:34:12",
+        "note": "Order shipped"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-10-11 07:34:12",
+        "note": "Package delivered"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-10-03 01:34:12",
+    "updated_at": "2025-10-11 07:34:12"
+  },
+  {
+    "id": 37,
+    "order_number": "ORD00000037",
+    "user_id": 5,
+    "user_email": "micheal.crawford@hotmail.com",
+    "order_date": "2025-11-13 09:05:47",
+    "status": "delivered",
+    "items": [
+      {
+        "product_id": 27,
+        "product_name": "FitGear Protein Powder",
+        "quantity": 1,
+        "unit_price": 122,
+        "discounted_price": 89.06,
+        "discount_percentage": 0.27,
+        "total_price": 89.06,
+        "sku": "SPO-000027",
+        "category": "Sports"
+      },
+      {
+        "product_id": 10,
+        "product_name": "StyleCraft Jeans X",
+        "quantity": 1,
+        "unit_price": 197,
+        "discounted_price": 197,
+        "discount_percentage": 0,
+        "total_price": 197,
+        "sku": "CLO-000010",
+        "category": "Clothing"
+      },
+      {
+        "product_id": 22,
+        "product_name": "HomeCraft Garden Tools",
+        "quantity": 2,
+        "unit_price": 396,
+        "discounted_price": 396,
+        "discount_percentage": 0,
+        "total_price": 792,
+        "sku": "HOM-000022",
+        "category": "Home & Garden"
+      }
+    ],
+    "totals": {
+      "subtotal": 1078.06,
+      "tax_amount": 86.24,
+      "shipping_cost": 23.25,
+      "total": 1187.55
+    },
+    "shipping_address": {
+      "street": "3568 Billy Mall Suite 713",
+      "city": "Levishire",
+      "state": "Idaho",
+      "postal_code": "03166",
+      "country": "BZ",
+      "is_default": true
+    },
+    "billing_address": {
+      "street": "3568 Billy Mall Suite 713",
+      "city": "Levishire",
+      "state": "Idaho",
+      "postal_code": "03166",
+      "country": "BZ",
+      "is_default": true
+    },
+    "shipping_info": {
+      "carrier": "USPS",
+      "service": "Express",
+      "tracking_number": "USP875958536",
+      "estimated_delivery": "2025-12-07",
+      "shipping_cost": 23.25
+    },
+    "payment_info": {
+      "method": "debit_card",
+      "amount": 1187.55,
+      "currency": "USD",
+      "status": "completed",
+      "transaction_id": "TXN6710680515",
+      "processed_at": "2025-04-02 21:20:54"
+    },
+    "status_history": [
+      {
+        "status": "pending",
+        "timestamp": "2025-11-13 09:05:47",
+        "note": "Order received"
+      },
+      {
+        "status": "confirmed",
+        "timestamp": "2025-11-14 07:05:47",
+        "note": "Order confirmed"
+      },
+      {
+        "status": "processing",
+        "timestamp": "2025-11-15 02:05:47",
+        "note": "Packaging in progress"
+      },
+      {
+        "status": "shipped",
+        "timestamp": "2025-11-16 02:05:47",
+        "note": "Order shipped"
+      },
+      {
+        "status": "delivered",
+        "timestamp": "2025-11-19 02:05:47",
+        "note": "Delivery confirmed"
+      }
+    ],
+    "notes": [],
+    "created_at": "2025-11-13 09:05:47",
+    "updated_at": "2025-11-19 02:05:47"
+  }
+]

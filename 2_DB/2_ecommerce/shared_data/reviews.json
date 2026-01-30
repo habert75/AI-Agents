@@ -1,0 +1,4088 @@
+[
+  {
+    "id": 1,
+    "product_id": 1,
+    "product_name": "InnoCore Speaker",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 5,
+    "title": "Love this speaker",
+    "comment": "Great speaker! Exactly what I was looking for.",
+    "pros": [
+      "Good value",
+      "Fast delivery",
+      "Great performance",
+      "Easy to use"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 39,
+      "total_votes": 39,
+      "helpfulness_ratio": 1.0
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-01-18 10:43:00",
+    "created_at": "2025-01-18 10:43:00",
+    "updated_at": "2025-01-18 10:43:00"
+  },
+  {
+    "id": 2,
+    "product_id": 2,
+    "product_name": "ProGear Mouse Elite",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 3,
+    "title": "Average elite",
+    "comment": "Good elite, but could be better.",
+    "pros": [
+      "Easy to use",
+      "Great performance"
+    ],
+    "cons": [
+      "Battery life could be better",
+      "Expensive"
+    ],
+    "helpfulness": {
+      "helpful_votes": 81,
+      "total_votes": 92,
+      "helpfulness_ratio": 0.88
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": true,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-10-11 10:24:38",
+    "created_at": "2025-10-11 10:24:38",
+    "updated_at": "2025-10-11 10:24:38"
+  },
+  {
+    "id": 3,
+    "product_id": 2,
+    "product_name": "ProGear Mouse Elite",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 4,
+    "title": "Great elite!",
+    "comment": "Excellent quality and fast shipping. Highly recommend!",
+    "pros": [
+      "Good build quality",
+      "Great performance",
+      "Good value",
+      "Easy to use"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 27,
+      "total_votes": 43,
+      "helpfulness_ratio": 0.63
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-01-11 12:55:11",
+    "created_at": "2025-01-11 12:55:11",
+    "updated_at": "2025-01-11 12:55:11"
+  },
+  {
+    "id": 4,
+    "product_id": 2,
+    "product_name": "ProGear Mouse Elite",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 3,
+    "title": "Okay elite",
+    "comment": "Decent elite for the price.",
+    "pros": [
+      "Good build quality"
+    ],
+    "cons": [
+      "Expensive",
+      "Setup was confusing"
+    ],
+    "helpfulness": {
+      "helpful_votes": 91,
+      "total_votes": 109,
+      "helpfulness_ratio": 0.83
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-09-16 22:18:09",
+    "created_at": "2025-09-16 22:18:09",
+    "updated_at": "2025-09-16 22:18:09"
+  },
+  {
+    "id": 5,
+    "product_id": 2,
+    "product_name": "ProGear Mouse Elite",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 5,
+    "title": "Outstanding elite",
+    "comment": "Outstanding elite. Will definitely buy again.",
+    "pros": [
+      "Great performance",
+      "Easy to use"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 9,
+      "total_votes": 22,
+      "helpfulness_ratio": 0.41
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-07-29 21:30:24",
+    "created_at": "2025-07-29 21:30:24",
+    "updated_at": "2025-07-29 21:30:24"
+  },
+  {
+    "id": 6,
+    "product_id": 2,
+    "product_name": "ProGear Mouse Elite",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 3,
+    "title": "Good elite, but...",
+    "comment": "Average quality. Does the job but nothing special.",
+    "pros": [
+      "Good value"
+    ],
+    "cons": [
+      "Battery life could be better"
+    ],
+    "helpfulness": {
+      "helpful_votes": 88,
+      "total_votes": 98,
+      "helpfulness_ratio": 0.9
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-12-20 10:00:22",
+    "created_at": "2025-12-20 10:00:22",
+    "updated_at": "2025-12-20 10:00:22"
+  },
+  {
+    "id": 7,
+    "product_id": 3,
+    "product_name": "SmartLine Smartwatch Plus",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 5,
+    "title": "Outstanding plus",
+    "comment": "Love this plus. Works perfectly and looks great.",
+    "pros": [
+      "Good build quality",
+      "Good value",
+      "Easy to use",
+      "Fast delivery"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 63,
+      "total_votes": 75,
+      "helpfulness_ratio": 0.84
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-01-13 10:43:00",
+    "created_at": "2025-01-13 10:43:00",
+    "updated_at": "2025-01-13 10:43:00"
+  },
+  {
+    "id": 8,
+    "product_id": 3,
+    "product_name": "SmartLine Smartwatch Plus",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 5,
+    "title": "Very satisfied with plus",
+    "comment": "Love this plus. Works perfectly and looks great.",
+    "pros": [
+      "Good value",
+      "Easy to use"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 13,
+      "total_votes": 30,
+      "helpfulness_ratio": 0.43
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-01-16 07:22:22",
+    "created_at": "2025-01-16 07:22:22",
+    "updated_at": "2025-01-16 07:22:22"
+  },
+  {
+    "id": 9,
+    "product_id": 3,
+    "product_name": "SmartLine Smartwatch Plus",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 4,
+    "title": "Outstanding plus",
+    "comment": "Very satisfied with this purchase. Good value for money.",
+    "pros": [
+      "Great performance",
+      "Good value"
+    ],
+    "cons": [
+      "Expensive"
+    ],
+    "helpfulness": {
+      "helpful_votes": 23,
+      "total_votes": 25,
+      "helpfulness_ratio": 0.92
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-03-26 18:53:28",
+    "created_at": "2025-03-26 18:53:28",
+    "updated_at": "2025-03-26 18:53:28"
+  },
+  {
+    "id": 10,
+    "product_id": 3,
+    "product_name": "SmartLine Smartwatch Plus",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 5,
+    "title": "Outstanding plus",
+    "comment": "Outstanding plus. Will definitely buy again.",
+    "pros": [
+      "Easy to use",
+      "Good value",
+      "Fast delivery",
+      "Great performance"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 73,
+      "total_votes": 80,
+      "helpfulness_ratio": 0.91
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-10-15 10:30:32",
+    "created_at": "2025-10-15 10:30:32",
+    "updated_at": "2025-10-15 10:30:32"
+  },
+  {
+    "id": 11,
+    "product_id": 3,
+    "product_name": "SmartLine Smartwatch Plus",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 4,
+    "title": "Love this plus",
+    "comment": "Love this plus. Works perfectly and looks great.",
+    "pros": [
+      "Good value",
+      "Great performance",
+      "Good build quality"
+    ],
+    "cons": [
+      "Battery life could be better"
+    ],
+    "helpfulness": {
+      "helpful_votes": 39,
+      "total_votes": 59,
+      "helpfulness_ratio": 0.66
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2024-12-27 05:51:45",
+    "created_at": "2024-12-27 05:51:45",
+    "updated_at": "2024-12-27 05:51:45"
+  },
+  {
+    "id": 12,
+    "product_id": 4,
+    "product_name": "DigitalEdge Tablet",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 4,
+    "title": "Love this tablet",
+    "comment": "Outstanding tablet. Will definitely buy again.",
+    "pros": [
+      "Fast delivery",
+      "Good value"
+    ],
+    "cons": [
+      "Battery life could be better"
+    ],
+    "helpfulness": {
+      "helpful_votes": 91,
+      "total_votes": 96,
+      "helpfulness_ratio": 0.95
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-10-05 21:45:01",
+    "created_at": "2025-10-05 21:45:01",
+    "updated_at": "2025-10-05 21:45:01"
+  },
+  {
+    "id": 13,
+    "product_id": 4,
+    "product_name": "DigitalEdge Tablet",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 3,
+    "title": "Decent tablet for the price",
+    "comment": "Okay purchase. Some issues but generally fine.",
+    "pros": [
+      "Good value"
+    ],
+    "cons": [
+      "Battery life could be better"
+    ],
+    "helpfulness": {
+      "helpful_votes": 26,
+      "total_votes": 26,
+      "helpfulness_ratio": 1.0
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-01-30 23:34:01",
+    "created_at": "2025-01-30 23:34:01",
+    "updated_at": "2025-01-30 23:34:01"
+  },
+  {
+    "id": 14,
+    "product_id": 4,
+    "product_name": "DigitalEdge Tablet",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 4,
+    "title": "Love this tablet",
+    "comment": "Very satisfied with this purchase. Good value for money.",
+    "pros": [
+      "Good value",
+      "Easy to use"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 96,
+      "total_votes": 111,
+      "helpfulness_ratio": 0.86
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-08-06 21:03:14",
+    "created_at": "2025-08-06 21:03:14",
+    "updated_at": "2025-08-06 21:03:14"
+  },
+  {
+    "id": 15,
+    "product_id": 4,
+    "product_name": "DigitalEdge Tablet",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 1,
+    "title": "Disappointed with tablet",
+    "comment": "Not what I expected. Poor quality.",
+    "pros": [],
+    "cons": [
+      "Not as described",
+      "Expensive"
+    ],
+    "helpfulness": {
+      "helpful_votes": 92,
+      "total_votes": 93,
+      "helpfulness_ratio": 0.99
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-10-17 10:29:48",
+    "created_at": "2025-10-17 10:29:48",
+    "updated_at": "2025-10-17 10:29:48"
+  },
+  {
+    "id": 16,
+    "product_id": 4,
+    "product_name": "DigitalEdge Tablet",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 2,
+    "title": "Would not recommend",
+    "comment": "Not what I expected. Poor quality.",
+    "pros": [
+      "Good value"
+    ],
+    "cons": [
+      "Battery life could be better",
+      "Setup was confusing",
+      "Expensive"
+    ],
+    "helpfulness": {
+      "helpful_votes": 22,
+      "total_votes": 31,
+      "helpfulness_ratio": 0.71
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-01-30 04:50:17",
+    "created_at": "2025-01-30 04:50:17",
+    "updated_at": "2025-01-30 04:50:17"
+  },
+  {
+    "id": 17,
+    "product_id": 5,
+    "product_name": "DigitalEdge Camera",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 5,
+    "title": "Outstanding camera",
+    "comment": "Love this camera. Works perfectly and looks great.",
+    "pros": [
+      "Great performance",
+      "Good build quality",
+      "Easy to use",
+      "Good value"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 15,
+      "total_votes": 34,
+      "helpfulness_ratio": 0.44
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-11-30 13:50:01",
+    "created_at": "2025-11-30 13:50:01",
+    "updated_at": "2025-11-30 13:50:01"
+  },
+  {
+    "id": 18,
+    "product_id": 5,
+    "product_name": "DigitalEdge Camera",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 5,
+    "title": "Great camera!",
+    "comment": "Love this camera. Works perfectly and looks great.",
+    "pros": [
+      "Easy to use",
+      "Great performance"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 67,
+      "total_votes": 74,
+      "helpfulness_ratio": 0.91
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-01-25 13:38:18",
+    "created_at": "2025-01-25 13:38:18",
+    "updated_at": "2025-01-25 13:38:18"
+  },
+  {
+    "id": 19,
+    "product_id": 5,
+    "product_name": "DigitalEdge Camera",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 4,
+    "title": "Love this camera",
+    "comment": "Great camera! Exactly what I was looking for.",
+    "pros": [
+      "Fast delivery",
+      "Good value",
+      "Easy to use",
+      "Great performance"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 0,
+      "total_votes": 7,
+      "helpfulness_ratio": 0.0
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-06-08 18:26:24",
+    "created_at": "2025-06-08 18:26:24",
+    "updated_at": "2025-06-08 18:26:24"
+  },
+  {
+    "id": 20,
+    "product_id": 5,
+    "product_name": "DigitalEdge Camera",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 4,
+    "title": "Great camera!",
+    "comment": "Love this camera. Works perfectly and looks great.",
+    "pros": [
+      "Great performance",
+      "Good build quality",
+      "Fast delivery"
+    ],
+    "cons": [
+      "Battery life could be better"
+    ],
+    "helpfulness": {
+      "helpful_votes": 100,
+      "total_votes": 107,
+      "helpfulness_ratio": 0.93
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-04-19 15:35:07",
+    "created_at": "2025-04-19 15:35:07",
+    "updated_at": "2025-04-19 15:35:07"
+  },
+  {
+    "id": 21,
+    "product_id": 5,
+    "product_name": "DigitalEdge Camera",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 5,
+    "title": "Love this camera",
+    "comment": "Love this camera. Works perfectly and looks great.",
+    "pros": [
+      "Good build quality",
+      "Great performance",
+      "Fast delivery",
+      "Good value"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 98,
+      "total_votes": 109,
+      "helpfulness_ratio": 0.9
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": true
+    },
+    "review_date": "2025-02-27 08:04:29",
+    "created_at": "2025-02-27 08:04:29",
+    "updated_at": "2025-02-27 08:04:29"
+  },
+  {
+    "id": 22,
+    "product_id": 6,
+    "product_name": "DigitalMax Laptop Max",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 4,
+    "title": "Outstanding max",
+    "comment": "Excellent quality and fast shipping. Highly recommend!",
+    "pros": [
+      "Good build quality",
+      "Fast delivery"
+    ],
+    "cons": [
+      "Expensive"
+    ],
+    "helpfulness": {
+      "helpful_votes": 71,
+      "total_votes": 86,
+      "helpfulness_ratio": 0.83
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-10-22 07:03:45",
+    "created_at": "2025-10-22 07:03:45",
+    "updated_at": "2025-10-22 07:03:45"
+  },
+  {
+    "id": 23,
+    "product_id": 6,
+    "product_name": "DigitalMax Laptop Max",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 5,
+    "title": "Great max!",
+    "comment": "Love this max. Works perfectly and looks great.",
+    "pros": [
+      "Good value",
+      "Easy to use",
+      "Fast delivery"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 27,
+      "total_votes": 30,
+      "helpfulness_ratio": 0.9
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-01-19 07:22:22",
+    "created_at": "2025-01-19 07:22:22",
+    "updated_at": "2025-01-19 07:22:22"
+  },
+  {
+    "id": 24,
+    "product_id": 6,
+    "product_name": "DigitalMax Laptop Max",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 5,
+    "title": "Great max!",
+    "comment": "Great max! Exactly what I was looking for.",
+    "pros": [
+      "Easy to use",
+      "Great performance",
+      "Good value",
+      "Fast delivery"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 59,
+      "total_votes": 59,
+      "helpfulness_ratio": 1.0
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-08-11 21:51:10",
+    "created_at": "2025-08-11 21:51:10",
+    "updated_at": "2025-08-11 21:51:10"
+  },
+  {
+    "id": 25,
+    "product_id": 6,
+    "product_name": "DigitalMax Laptop Max",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 4,
+    "title": "Love this max",
+    "comment": "Love this max. Works perfectly and looks great.",
+    "pros": [
+      "Easy to use",
+      "Good build quality"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 2,
+      "total_votes": 2,
+      "helpfulness_ratio": 1.0
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": true,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": true
+    },
+    "review_date": "2025-01-14 07:19:29",
+    "created_at": "2025-01-14 07:19:29",
+    "updated_at": "2025-01-14 07:19:29"
+  },
+  {
+    "id": 26,
+    "product_id": 7,
+    "product_name": "ElegantLine Sweater Ultra",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 4,
+    "title": "Excellent quality ultra",
+    "comment": "Love this ultra. Works perfectly and looks great.",
+    "pros": [
+      "Nice color",
+      "Good quality fabric",
+      "True to size",
+      "Stylish design"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 79,
+      "total_votes": 86,
+      "helpfulness_ratio": 0.92
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-07-05 22:51:53",
+    "created_at": "2025-07-05 22:51:53",
+    "updated_at": "2025-07-05 22:51:53"
+  },
+  {
+    "id": 27,
+    "product_id": 7,
+    "product_name": "ElegantLine Sweater Ultra",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 3,
+    "title": "Average ultra",
+    "comment": "Good ultra, but could be better.",
+    "pros": [
+      "True to size"
+    ],
+    "cons": [
+      "Color different than expected"
+    ],
+    "helpfulness": {
+      "helpful_votes": 89,
+      "total_votes": 102,
+      "helpfulness_ratio": 0.87
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-09-17 21:30:24",
+    "created_at": "2025-09-17 21:30:24",
+    "updated_at": "2025-09-17 21:30:24"
+  },
+  {
+    "id": 28,
+    "product_id": 7,
+    "product_name": "ElegantLine Sweater Ultra",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 4,
+    "title": "Outstanding ultra",
+    "comment": "Great ultra! Exactly what I was looking for.",
+    "pros": [
+      "Nice color",
+      "Stylish design"
+    ],
+    "cons": [
+      "Fabric quality poor"
+    ],
+    "helpfulness": {
+      "helpful_votes": 85,
+      "total_votes": 99,
+      "helpfulness_ratio": 0.86
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": true
+    },
+    "review_date": "2025-04-24 06:25:08",
+    "created_at": "2025-04-24 06:25:08",
+    "updated_at": "2025-04-24 06:25:08"
+  },
+  {
+    "id": 29,
+    "product_id": 7,
+    "product_name": "ElegantLine Sweater Ultra",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 5,
+    "title": "Very satisfied with ultra",
+    "comment": "Very satisfied with this purchase. Good value for money.",
+    "pros": [
+      "Nice color",
+      "Comfortable fit"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 83,
+      "total_votes": 93,
+      "helpfulness_ratio": 0.89
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": true
+    },
+    "review_date": "2025-08-12 13:13:59",
+    "created_at": "2025-08-12 13:13:59",
+    "updated_at": "2025-08-12 13:13:59"
+  },
+  {
+    "id": 30,
+    "product_id": 7,
+    "product_name": "ElegantLine Sweater Ultra",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 3,
+    "title": "Decent ultra for the price",
+    "comment": "Okay purchase. Some issues but generally fine.",
+    "pros": [
+      "Comfortable fit"
+    ],
+    "cons": [
+      "Color different than expected"
+    ],
+    "helpfulness": {
+      "helpful_votes": 71,
+      "total_votes": 71,
+      "helpfulness_ratio": 1.0
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": true
+    },
+    "review_date": "2025-10-01 22:18:09",
+    "created_at": "2025-10-01 22:18:09",
+    "updated_at": "2025-10-01 22:18:09"
+  },
+  {
+    "id": 31,
+    "product_id": 8,
+    "product_name": "TrendSetter Hoodie Max",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 5,
+    "title": "Very satisfied with max",
+    "comment": "Outstanding max. Will definitely buy again.",
+    "pros": [
+      "Comfortable fit",
+      "Stylish design",
+      "Good quality fabric",
+      "True to size"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 58,
+      "total_votes": 75,
+      "helpfulness_ratio": 0.77
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-08-30 16:33:46",
+    "created_at": "2025-08-30 16:33:46",
+    "updated_at": "2025-08-30 16:33:46"
+  },
+  {
+    "id": 32,
+    "product_id": 8,
+    "product_name": "TrendSetter Hoodie Max",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 4,
+    "title": "Love this max",
+    "comment": "Great max! Exactly what I was looking for.",
+    "pros": [
+      "Comfortable fit",
+      "True to size"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 67,
+      "total_votes": 85,
+      "helpfulness_ratio": 0.79
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-07-26 18:20:50",
+    "created_at": "2025-07-26 18:20:50",
+    "updated_at": "2025-07-26 18:20:50"
+  },
+  {
+    "id": 33,
+    "product_id": 9,
+    "product_name": "StreetWear Hoodie Elite",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 1,
+    "title": "Would not recommend",
+    "comment": "elite doesn't match description.",
+    "pros": [],
+    "cons": [
+      "Runs small",
+      "Expensive"
+    ],
+    "helpfulness": {
+      "helpful_votes": 37,
+      "total_votes": 44,
+      "helpfulness_ratio": 0.84
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": true
+    },
+    "review_date": "2024-12-29 10:54:05",
+    "created_at": "2024-12-29 10:54:05",
+    "updated_at": "2024-12-29 10:54:05"
+  },
+  {
+    "id": 34,
+    "product_id": 9,
+    "product_name": "StreetWear Hoodie Elite",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 4,
+    "title": "Outstanding elite",
+    "comment": "Love this elite. Works perfectly and looks great.",
+    "pros": [
+      "Comfortable fit",
+      "Nice color",
+      "Stylish design",
+      "True to size"
+    ],
+    "cons": [
+      "Runs small"
+    ],
+    "helpfulness": {
+      "helpful_votes": 38,
+      "total_votes": 49,
+      "helpfulness_ratio": 0.78
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-02-27 23:34:01",
+    "created_at": "2025-02-27 23:34:01",
+    "updated_at": "2025-02-27 23:34:01"
+  },
+  {
+    "id": 35,
+    "product_id": 9,
+    "product_name": "StreetWear Hoodie Elite",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 4,
+    "title": "Great elite!",
+    "comment": "Excellent quality and fast shipping. Highly recommend!",
+    "pros": [
+      "Comfortable fit",
+      "True to size",
+      "Stylish design"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 27,
+      "total_votes": 36,
+      "helpfulness_ratio": 0.75
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": true
+    },
+    "review_date": "2025-09-11 21:28:33",
+    "created_at": "2025-09-11 21:28:33",
+    "updated_at": "2025-09-11 21:28:33"
+  },
+  {
+    "id": 36,
+    "product_id": 9,
+    "product_name": "StreetWear Hoodie Elite",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 2,
+    "title": "Disappointed with elite",
+    "comment": "Not what I expected. Poor quality.",
+    "pros": [],
+    "cons": [
+      "Color different than expected",
+      "Runs small",
+      "Expensive"
+    ],
+    "helpfulness": {
+      "helpful_votes": 26,
+      "total_votes": 45,
+      "helpfulness_ratio": 0.58
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-01-08 02:44:36",
+    "created_at": "2025-01-08 02:44:36",
+    "updated_at": "2025-01-08 02:44:36"
+  },
+  {
+    "id": 37,
+    "product_id": 9,
+    "product_name": "StreetWear Hoodie Elite",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 4,
+    "title": "Very satisfied with elite",
+    "comment": "Love this elite. Works perfectly and looks great.",
+    "pros": [
+      "Good quality fabric",
+      "Nice color",
+      "Stylish design",
+      "True to size"
+    ],
+    "cons": [
+      "Fabric quality poor"
+    ],
+    "helpfulness": {
+      "helpful_votes": 45,
+      "total_votes": 46,
+      "helpfulness_ratio": 0.98
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-05-05 08:34:11",
+    "created_at": "2025-05-05 08:34:11",
+    "updated_at": "2025-05-05 08:34:11"
+  },
+  {
+    "id": 38,
+    "product_id": 10,
+    "product_name": "StyleCraft Jeans X",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 4,
+    "title": "Great x!",
+    "comment": "Great x! Exactly what I was looking for.",
+    "pros": [
+      "Stylish design",
+      "Good quality fabric"
+    ],
+    "cons": [
+      "Runs small"
+    ],
+    "helpfulness": {
+      "helpful_votes": 99,
+      "total_votes": 100,
+      "helpfulness_ratio": 0.99
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-08-08 21:30:24",
+    "created_at": "2025-08-08 21:30:24",
+    "updated_at": "2025-08-08 21:30:24"
+  },
+  {
+    "id": 39,
+    "product_id": 10,
+    "product_name": "StyleCraft Jeans X",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 3,
+    "title": "Okay x",
+    "comment": "Decent x for the price.",
+    "pros": [
+      "Good quality fabric"
+    ],
+    "cons": [
+      "Fabric quality poor",
+      "Color different than expected"
+    ],
+    "helpfulness": {
+      "helpful_votes": 47,
+      "total_votes": 59,
+      "helpfulness_ratio": 0.8
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-09-01 18:22:57",
+    "created_at": "2025-09-01 18:22:57",
+    "updated_at": "2025-09-01 18:22:57"
+  },
+  {
+    "id": 40,
+    "product_id": 10,
+    "product_name": "StyleCraft Jeans X",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 5,
+    "title": "Love this x",
+    "comment": "Outstanding x. Will definitely buy again.",
+    "pros": [
+      "Good quality fabric",
+      "Nice color",
+      "Stylish design"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 50,
+      "total_votes": 65,
+      "helpfulness_ratio": 0.77
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-04-22 06:11:21",
+    "created_at": "2025-04-22 06:11:21",
+    "updated_at": "2025-04-22 06:11:21"
+  },
+  {
+    "id": 41,
+    "product_id": 10,
+    "product_name": "StyleCraft Jeans X",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 4,
+    "title": "Excellent quality x",
+    "comment": "Love this x. Works perfectly and looks great.",
+    "pros": [
+      "True to size",
+      "Stylish design"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 3,
+      "total_votes": 12,
+      "helpfulness_ratio": 0.25
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-02-07 02:18:27",
+    "created_at": "2025-02-07 02:18:27",
+    "updated_at": "2025-02-07 02:18:27"
+  },
+  {
+    "id": 42,
+    "product_id": 10,
+    "product_name": "StyleCraft Jeans X",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 5,
+    "title": "Love this x",
+    "comment": "Love this x. Works perfectly and looks great.",
+    "pros": [
+      "Good quality fabric",
+      "Nice color",
+      "Comfortable fit"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 32,
+      "total_votes": 45,
+      "helpfulness_ratio": 0.71
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-12-16 10:00:22",
+    "created_at": "2025-12-16 10:00:22",
+    "updated_at": "2025-12-16 10:00:22"
+  },
+  {
+    "id": 43,
+    "product_id": 11,
+    "product_name": "FashionForward Pants Elite",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 5,
+    "title": "Great elite!",
+    "comment": "Excellent quality and fast shipping. Highly recommend!",
+    "pros": [
+      "True to size",
+      "Good quality fabric"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 51,
+      "total_votes": 68,
+      "helpfulness_ratio": 0.75
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-03-15 22:39:03",
+    "created_at": "2025-03-15 22:39:03",
+    "updated_at": "2025-03-15 22:39:03"
+  },
+  {
+    "id": 44,
+    "product_id": 11,
+    "product_name": "FashionForward Pants Elite",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 4,
+    "title": "Outstanding elite",
+    "comment": "Great elite! Exactly what I was looking for.",
+    "pros": [
+      "Comfortable fit",
+      "True to size",
+      "Good quality fabric",
+      "Stylish design"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 93,
+      "total_votes": 94,
+      "helpfulness_ratio": 0.99
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-11-21 03:37:51",
+    "created_at": "2025-11-21 03:37:51",
+    "updated_at": "2025-11-21 03:37:51"
+  },
+  {
+    "id": 45,
+    "product_id": 11,
+    "product_name": "FashionForward Pants Elite",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 5,
+    "title": "Excellent quality elite",
+    "comment": "Love this elite. Works perfectly and looks great.",
+    "pros": [
+      "Nice color",
+      "Good quality fabric",
+      "Comfortable fit",
+      "True to size"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 85,
+      "total_votes": 105,
+      "helpfulness_ratio": 0.81
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-03-01 05:11:10",
+    "created_at": "2025-03-01 05:11:10",
+    "updated_at": "2025-03-01 05:11:10"
+  },
+  {
+    "id": 46,
+    "product_id": 11,
+    "product_name": "FashionForward Pants Elite",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 5,
+    "title": "Great elite!",
+    "comment": "Very satisfied with this purchase. Good value for money.",
+    "pros": [
+      "Nice color",
+      "Stylish design",
+      "True to size"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 74,
+      "total_votes": 94,
+      "helpfulness_ratio": 0.79
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-01-11 10:43:00",
+    "created_at": "2025-01-11 10:43:00",
+    "updated_at": "2025-01-11 10:43:00"
+  },
+  {
+    "id": 47,
+    "product_id": 11,
+    "product_name": "FashionForward Pants Elite",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 5,
+    "title": "Very satisfied with elite",
+    "comment": "Love this elite. Works perfectly and looks great.",
+    "pros": [
+      "Nice color",
+      "Comfortable fit",
+      "Good quality fabric"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 96,
+      "total_votes": 111,
+      "helpfulness_ratio": 0.86
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-01-06 07:19:29",
+    "created_at": "2025-01-06 07:19:29",
+    "updated_at": "2025-01-06 07:19:29"
+  },
+  {
+    "id": 48,
+    "product_id": 12,
+    "product_name": "CasualPlus Jeans",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 5,
+    "title": "Outstanding jeans",
+    "comment": "Very satisfied with this purchase. Good value for money.",
+    "pros": [
+      "Stylish design",
+      "Nice color",
+      "Good quality fabric"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 45,
+      "total_votes": 65,
+      "helpfulness_ratio": 0.69
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2026-01-07 10:00:22",
+    "created_at": "2026-01-07 10:00:22",
+    "updated_at": "2026-01-07 10:00:22"
+  },
+  {
+    "id": 49,
+    "product_id": 12,
+    "product_name": "CasualPlus Jeans",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 5,
+    "title": "Great jeans!",
+    "comment": "Very satisfied with this purchase. Good value for money.",
+    "pros": [
+      "True to size",
+      "Nice color",
+      "Stylish design",
+      "Comfortable fit"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 25,
+      "total_votes": 44,
+      "helpfulness_ratio": 0.57
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-07-27 16:12:49",
+    "created_at": "2025-07-27 16:12:49",
+    "updated_at": "2025-07-27 16:12:49"
+  },
+  {
+    "id": 50,
+    "product_id": 12,
+    "product_name": "CasualPlus Jeans",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 5,
+    "title": "Love this jeans",
+    "comment": "Great jeans! Exactly what I was looking for.",
+    "pros": [
+      "True to size",
+      "Comfortable fit",
+      "Nice color"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 23,
+      "total_votes": 24,
+      "helpfulness_ratio": 0.96
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-02-18 03:31:01",
+    "created_at": "2025-02-18 03:31:01",
+    "updated_at": "2025-02-18 03:31:01"
+  },
+  {
+    "id": 51,
+    "product_id": 12,
+    "product_name": "CasualPlus Jeans",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 4,
+    "title": "Outstanding jeans",
+    "comment": "Love this jeans. Works perfectly and looks great.",
+    "pros": [
+      "Comfortable fit",
+      "True to size",
+      "Nice color",
+      "Good quality fabric"
+    ],
+    "cons": [
+      "Expensive"
+    ],
+    "helpfulness": {
+      "helpful_votes": 50,
+      "total_votes": 70,
+      "helpfulness_ratio": 0.71
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-08-17 13:40:55",
+    "created_at": "2025-08-17 13:40:55",
+    "updated_at": "2025-08-17 13:40:55"
+  },
+  {
+    "id": 52,
+    "product_id": 12,
+    "product_name": "CasualPlus Jeans",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 5,
+    "title": "Love this jeans",
+    "comment": "Great jeans! Exactly what I was looking for.",
+    "pros": [
+      "Nice color",
+      "Good quality fabric",
+      "Stylish design",
+      "Comfortable fit"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 70,
+      "total_votes": 79,
+      "helpfulness_ratio": 0.89
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-04-13 01:47:06",
+    "created_at": "2025-04-13 01:47:06",
+    "updated_at": "2025-04-13 01:47:06"
+  },
+  {
+    "id": 53,
+    "product_id": 14,
+    "product_name": "ClearPath Romance Elite",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 3,
+    "title": "Decent elite for the price",
+    "comment": "Average quality. Does the job but nothing special.",
+    "pros": [
+      "Informative",
+      "Well written"
+    ],
+    "cons": [
+      "Outdated information",
+      "Poor editing"
+    ],
+    "helpfulness": {
+      "helpful_votes": 15,
+      "total_votes": 17,
+      "helpfulness_ratio": 0.88
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": true
+    },
+    "review_date": "2025-12-25 10:00:22",
+    "created_at": "2025-12-25 10:00:22",
+    "updated_at": "2025-12-25 10:00:22"
+  },
+  {
+    "id": 54,
+    "product_id": 14,
+    "product_name": "ClearPath Romance Elite",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 2,
+    "title": "Disappointed with elite",
+    "comment": "Would not recommend. Had several issues.",
+    "pros": [
+      "Informative"
+    ],
+    "cons": [
+      "Outdated information",
+      "Boring content"
+    ],
+    "helpfulness": {
+      "helpful_votes": 93,
+      "total_votes": 96,
+      "helpfulness_ratio": 0.97
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": true
+    },
+    "review_date": "2025-01-11 16:25:03",
+    "created_at": "2025-01-11 16:25:03",
+    "updated_at": "2025-01-11 16:25:03"
+  },
+  {
+    "id": 55,
+    "product_id": 14,
+    "product_name": "ClearPath Romance Elite",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 4,
+    "title": "Excellent quality elite",
+    "comment": "Great elite! Exactly what I was looking for.",
+    "pros": [
+      "Engaging content",
+      "Well written",
+      "Good research"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 75,
+      "total_votes": 75,
+      "helpfulness_ratio": 1.0
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-07-20 10:37:19",
+    "created_at": "2025-07-20 10:37:19",
+    "updated_at": "2025-07-20 10:37:19"
+  },
+  {
+    "id": 56,
+    "product_id": 14,
+    "product_name": "ClearPath Romance Elite",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 3,
+    "title": "Okay elite",
+    "comment": "Decent elite for the price.",
+    "pros": [
+      "Easy to read",
+      "Engaging content"
+    ],
+    "cons": [
+      "Poor editing",
+      "Outdated information"
+    ],
+    "helpfulness": {
+      "helpful_votes": 94,
+      "total_votes": 108,
+      "helpfulness_ratio": 0.87
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": true
+    },
+    "review_date": "2025-10-14 18:54:51",
+    "created_at": "2025-10-14 18:54:51",
+    "updated_at": "2025-10-14 18:54:51"
+  },
+  {
+    "id": 57,
+    "product_id": 14,
+    "product_name": "ClearPath Romance Elite",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 1,
+    "title": "Poor quality elite",
+    "comment": "Disappointed with this purchase.",
+    "pros": [],
+    "cons": [
+      "Poor editing",
+      "Boring content"
+    ],
+    "helpfulness": {
+      "helpful_votes": 68,
+      "total_votes": 83,
+      "helpfulness_ratio": 0.82
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-10-18 06:35:30",
+    "created_at": "2025-10-18 06:35:30",
+    "updated_at": "2025-10-18 06:35:30"
+  },
+  {
+    "id": 58,
+    "product_id": 15,
+    "product_name": "WisdomBooks Cookbook",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 4,
+    "title": "Very satisfied with cookbook",
+    "comment": "Outstanding cookbook. Will definitely buy again.",
+    "pros": [
+      "Informative",
+      "Engaging content"
+    ],
+    "cons": [
+      "Boring content"
+    ],
+    "helpfulness": {
+      "helpful_votes": 77,
+      "total_votes": 86,
+      "helpfulness_ratio": 0.9
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-04-20 12:14:17",
+    "created_at": "2025-04-20 12:14:17",
+    "updated_at": "2025-04-20 12:14:17"
+  },
+  {
+    "id": 59,
+    "product_id": 15,
+    "product_name": "WisdomBooks Cookbook",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 5,
+    "title": "Love this cookbook",
+    "comment": "Outstanding cookbook. Will definitely buy again.",
+    "pros": [
+      "Easy to read",
+      "Well written"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 39,
+      "total_votes": 56,
+      "helpfulness_ratio": 0.7
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-12-16 10:00:22",
+    "created_at": "2025-12-16 10:00:22",
+    "updated_at": "2025-12-16 10:00:22"
+  },
+  {
+    "id": 60,
+    "product_id": 15,
+    "product_name": "WisdomBooks Cookbook",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 2,
+    "title": "Not what I expected",
+    "comment": "cookbook doesn't match description.",
+    "pros": [
+      "Engaging content"
+    ],
+    "cons": [
+      "Too technical",
+      "Boring content"
+    ],
+    "helpfulness": {
+      "helpful_votes": 90,
+      "total_votes": 109,
+      "helpfulness_ratio": 0.83
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": true
+    },
+    "review_date": "2025-09-18 13:51:22",
+    "created_at": "2025-09-18 13:51:22",
+    "updated_at": "2025-09-18 13:51:22"
+  },
+  {
+    "id": 61,
+    "product_id": 15,
+    "product_name": "WisdomBooks Cookbook",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 5,
+    "title": "Very satisfied with cookbook",
+    "comment": "Excellent quality and fast shipping. Highly recommend!",
+    "pros": [
+      "Well written",
+      "Good research"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 17,
+      "total_votes": 20,
+      "helpfulness_ratio": 0.85
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-10-27 09:06:15",
+    "created_at": "2025-10-27 09:06:15",
+    "updated_at": "2025-10-27 09:06:15"
+  },
+  {
+    "id": 62,
+    "product_id": 15,
+    "product_name": "WisdomBooks Cookbook",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 5,
+    "title": "Very satisfied with cookbook",
+    "comment": "Very satisfied with this purchase. Good value for money.",
+    "pros": [
+      "Engaging content",
+      "Well written",
+      "Easy to read",
+      "Informative"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 53,
+      "total_votes": 55,
+      "helpfulness_ratio": 0.96
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-08-02 15:31:23",
+    "created_at": "2025-08-02 15:31:23",
+    "updated_at": "2025-08-02 15:31:23"
+  },
+  {
+    "id": 63,
+    "product_id": 16,
+    "product_name": "InsightPublishing History",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 5,
+    "title": "Love this history",
+    "comment": "Excellent quality and fast shipping. Highly recommend!",
+    "pros": [
+      "Easy to read",
+      "Informative"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 23,
+      "total_votes": 27,
+      "helpfulness_ratio": 0.85
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-07-09 07:39:30",
+    "created_at": "2025-07-09 07:39:30",
+    "updated_at": "2025-07-09 07:39:30"
+  },
+  {
+    "id": 64,
+    "product_id": 17,
+    "product_name": "BrightMinds Novel",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 3,
+    "title": "Decent novel for the price",
+    "comment": "Good novel, but could be better.",
+    "pros": [
+      "Easy to read",
+      "Informative"
+    ],
+    "cons": [
+      "Too technical",
+      "Poor editing"
+    ],
+    "helpfulness": {
+      "helpful_votes": 66,
+      "total_votes": 76,
+      "helpfulness_ratio": 0.87
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-12-10 23:47:13",
+    "created_at": "2025-12-10 23:47:13",
+    "updated_at": "2025-12-10 23:47:13"
+  },
+  {
+    "id": 65,
+    "product_id": 17,
+    "product_name": "BrightMinds Novel",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 5,
+    "title": "Outstanding novel",
+    "comment": "Great novel! Exactly what I was looking for.",
+    "pros": [
+      "Good research",
+      "Easy to read"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 87,
+      "total_votes": 92,
+      "helpfulness_ratio": 0.95
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-08-02 18:22:57",
+    "created_at": "2025-08-02 18:22:57",
+    "updated_at": "2025-08-02 18:22:57"
+  },
+  {
+    "id": 66,
+    "product_id": 17,
+    "product_name": "BrightMinds Novel",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 4,
+    "title": "Excellent quality novel",
+    "comment": "Very satisfied with this purchase. Good value for money.",
+    "pros": [
+      "Informative",
+      "Good research"
+    ],
+    "cons": [
+      "Poor editing"
+    ],
+    "helpfulness": {
+      "helpful_votes": 88,
+      "total_votes": 90,
+      "helpfulness_ratio": 0.98
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-08-02 16:33:46",
+    "created_at": "2025-08-02 16:33:46",
+    "updated_at": "2025-08-02 16:33:46"
+  },
+  {
+    "id": 67,
+    "product_id": 17,
+    "product_name": "BrightMinds Novel",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 5,
+    "title": "Love this novel",
+    "comment": "Love this novel. Works perfectly and looks great.",
+    "pros": [
+      "Engaging content",
+      "Good research"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 64,
+      "total_votes": 72,
+      "helpfulness_ratio": 0.89
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": true
+    },
+    "review_date": "2025-11-22 02:21:05",
+    "created_at": "2025-11-22 02:21:05",
+    "updated_at": "2025-11-22 02:21:05"
+  },
+  {
+    "id": 68,
+    "product_id": 18,
+    "product_name": "ClearPath Novel Plus",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 4,
+    "title": "Great plus!",
+    "comment": "Love this plus. Works perfectly and looks great.",
+    "pros": [
+      "Informative",
+      "Easy to read",
+      "Well written"
+    ],
+    "cons": [
+      "Too technical"
+    ],
+    "helpfulness": {
+      "helpful_votes": 24,
+      "total_votes": 29,
+      "helpfulness_ratio": 0.83
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-04-24 23:05:20",
+    "created_at": "2025-04-24 23:05:20",
+    "updated_at": "2025-04-24 23:05:20"
+  },
+  {
+    "id": 69,
+    "product_id": 18,
+    "product_name": "ClearPath Novel Plus",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 3,
+    "title": "Decent plus for the price",
+    "comment": "Decent plus for the price.",
+    "pros": [
+      "Good research"
+    ],
+    "cons": [
+      "Poor editing",
+      "Too technical"
+    ],
+    "helpfulness": {
+      "helpful_votes": 30,
+      "total_votes": 30,
+      "helpfulness_ratio": 1.0
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-07-27 14:13:29",
+    "created_at": "2025-07-27 14:13:29",
+    "updated_at": "2025-07-27 14:13:29"
+  },
+  {
+    "id": 70,
+    "product_id": 18,
+    "product_name": "ClearPath Novel Plus",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 5,
+    "title": "Excellent quality plus",
+    "comment": "Outstanding plus. Will definitely buy again.",
+    "pros": [
+      "Easy to read",
+      "Engaging content",
+      "Well written",
+      "Informative"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 56,
+      "total_votes": 57,
+      "helpfulness_ratio": 0.98
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-09-30 03:00:53",
+    "created_at": "2025-09-30 03:00:53",
+    "updated_at": "2025-09-30 03:00:53"
+  },
+  {
+    "id": 71,
+    "product_id": 18,
+    "product_name": "ClearPath Novel Plus",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 2,
+    "title": "Would not recommend",
+    "comment": "Would not recommend. Had several issues.",
+    "pros": [],
+    "cons": [
+      "Poor editing",
+      "Boring content",
+      "Outdated information"
+    ],
+    "helpfulness": {
+      "helpful_votes": 23,
+      "total_votes": 36,
+      "helpfulness_ratio": 0.64
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": true
+    },
+    "review_date": "2025-07-22 11:57:29",
+    "created_at": "2025-07-22 11:57:29",
+    "updated_at": "2025-07-22 11:57:29"
+  },
+  {
+    "id": 72,
+    "product_id": 18,
+    "product_name": "ClearPath Novel Plus",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 1,
+    "title": "Would not recommend",
+    "comment": "plus doesn't match description.",
+    "pros": [],
+    "cons": [
+      "Poor editing",
+      "Too technical"
+    ],
+    "helpfulness": {
+      "helpful_votes": 6,
+      "total_votes": 7,
+      "helpfulness_ratio": 0.86
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-07-30 21:30:24",
+    "created_at": "2025-07-30 21:30:24",
+    "updated_at": "2025-07-30 21:30:24"
+  },
+  {
+    "id": 73,
+    "product_id": 19,
+    "product_name": "GardenPro Kitchen Utensils X",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 1,
+    "title": "Would not recommend",
+    "comment": "Not what I expected. Poor quality.",
+    "pros": [],
+    "cons": [
+      "Overpriced",
+      "Installation difficult",
+      "Build quality poor"
+    ],
+    "helpfulness": {
+      "helpful_votes": 79,
+      "total_votes": 86,
+      "helpfulness_ratio": 0.92
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-10-31 18:29:45",
+    "created_at": "2025-10-31 18:29:45",
+    "updated_at": "2025-10-31 18:29:45"
+  },
+  {
+    "id": 74,
+    "product_id": 19,
+    "product_name": "GardenPro Kitchen Utensils X",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 4,
+    "title": "Great x!",
+    "comment": "Love this x. Works perfectly and looks great.",
+    "pros": [
+      "Works as expected",
+      "Good design",
+      "Easy to install"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 79,
+      "total_votes": 82,
+      "helpfulness_ratio": 0.96
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-04-17 00:02:05",
+    "created_at": "2025-04-17 00:02:05",
+    "updated_at": "2025-04-17 00:02:05"
+  },
+  {
+    "id": 75,
+    "product_id": 19,
+    "product_name": "GardenPro Kitchen Utensils X",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 2,
+    "title": "Not what I expected",
+    "comment": "Not what I expected. Poor quality.",
+    "pros": [
+      "Durable"
+    ],
+    "cons": [
+      "Installation difficult",
+      "Build quality poor",
+      "Instructions unclear"
+    ],
+    "helpfulness": {
+      "helpful_votes": 80,
+      "total_votes": 83,
+      "helpfulness_ratio": 0.96
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-10-21 05:14:36",
+    "created_at": "2025-10-21 05:14:36",
+    "updated_at": "2025-10-21 05:14:36"
+  },
+  {
+    "id": 76,
+    "product_id": 19,
+    "product_name": "GardenPro Kitchen Utensils X",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 1,
+    "title": "Not what I expected",
+    "comment": "Disappointed with this purchase.",
+    "pros": [],
+    "cons": [
+      "Overpriced",
+      "Installation difficult"
+    ],
+    "helpfulness": {
+      "helpful_votes": 9,
+      "total_votes": 10,
+      "helpfulness_ratio": 0.9
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-03-10 16:25:03",
+    "created_at": "2025-03-10 16:25:03",
+    "updated_at": "2025-03-10 16:25:03"
+  },
+  {
+    "id": 77,
+    "product_id": 19,
+    "product_name": "GardenPro Kitchen Utensils X",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 1,
+    "title": "Not what I expected",
+    "comment": "x doesn't match description.",
+    "pros": [],
+    "cons": [
+      "Build quality poor",
+      "Installation difficult"
+    ],
+    "helpfulness": {
+      "helpful_votes": 82,
+      "total_votes": 82,
+      "helpfulness_ratio": 1.0
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-08-12 07:39:30",
+    "created_at": "2025-08-12 07:39:30",
+    "updated_at": "2025-08-12 07:39:30"
+  },
+  {
+    "id": 78,
+    "product_id": 20,
+    "product_name": "HomeEssentials Bedding",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 5,
+    "title": "Very satisfied with bedding",
+    "comment": "Excellent quality and fast shipping. Highly recommend!",
+    "pros": [
+      "Works as expected",
+      "Durable"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 30,
+      "total_votes": 40,
+      "helpfulness_ratio": 0.75
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-03-09 23:34:01",
+    "created_at": "2025-03-09 23:34:01",
+    "updated_at": "2025-03-09 23:34:01"
+  },
+  {
+    "id": 79,
+    "product_id": 20,
+    "product_name": "HomeEssentials Bedding",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 5,
+    "title": "Very satisfied with bedding",
+    "comment": "Excellent quality and fast shipping. Highly recommend!",
+    "pros": [
+      "Works as expected",
+      "Easy to install",
+      "Good design",
+      "Good quality"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 62,
+      "total_votes": 65,
+      "helpfulness_ratio": 0.95
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-03-20 16:25:03",
+    "created_at": "2025-03-20 16:25:03",
+    "updated_at": "2025-03-20 16:25:03"
+  },
+  {
+    "id": 80,
+    "product_id": 20,
+    "product_name": "HomeEssentials Bedding",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 4,
+    "title": "Very satisfied with bedding",
+    "comment": "Excellent quality and fast shipping. Highly recommend!",
+    "pros": [
+      "Easy to install",
+      "Works as expected",
+      "Good quality",
+      "Good design"
+    ],
+    "cons": [
+      "Instructions unclear"
+    ],
+    "helpfulness": {
+      "helpful_votes": 21,
+      "total_votes": 25,
+      "helpfulness_ratio": 0.84
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-07-30 16:12:49",
+    "created_at": "2025-07-30 16:12:49",
+    "updated_at": "2025-07-30 16:12:49"
+  },
+  {
+    "id": 81,
+    "product_id": 20,
+    "product_name": "HomeEssentials Bedding",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 5,
+    "title": "Excellent quality bedding",
+    "comment": "Outstanding bedding. Will definitely buy again.",
+    "pros": [
+      "Good design",
+      "Durable"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 57,
+      "total_votes": 58,
+      "helpfulness_ratio": 0.98
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-12-06 23:47:13",
+    "created_at": "2025-12-06 23:47:13",
+    "updated_at": "2025-12-06 23:47:13"
+  },
+  {
+    "id": 82,
+    "product_id": 20,
+    "product_name": "HomeEssentials Bedding",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 4,
+    "title": "Very satisfied with bedding",
+    "comment": "Outstanding bedding. Will definitely buy again.",
+    "pros": [
+      "Good design",
+      "Good quality",
+      "Works as expected",
+      "Durable"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 90,
+      "total_votes": 100,
+      "helpfulness_ratio": 0.9
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-08-19 21:51:10",
+    "created_at": "2025-08-19 21:51:10",
+    "updated_at": "2025-08-19 21:51:10"
+  },
+  {
+    "id": 83,
+    "product_id": 21,
+    "product_name": "PracticalLiving Coffee Maker",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 4,
+    "title": "Outstanding maker",
+    "comment": "Great maker! Exactly what I was looking for.",
+    "pros": [
+      "Durable",
+      "Works as expected",
+      "Good design"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 3,
+      "total_votes": 11,
+      "helpfulness_ratio": 0.27
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-03-16 10:43:00",
+    "created_at": "2025-03-16 10:43:00",
+    "updated_at": "2025-03-16 10:43:00"
+  },
+  {
+    "id": 84,
+    "product_id": 21,
+    "product_name": "PracticalLiving Coffee Maker",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 5,
+    "title": "Great maker!",
+    "comment": "Excellent quality and fast shipping. Highly recommend!",
+    "pros": [
+      "Works as expected",
+      "Good quality"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 95,
+      "total_votes": 106,
+      "helpfulness_ratio": 0.9
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-03-13 21:37:37",
+    "created_at": "2025-03-13 21:37:37",
+    "updated_at": "2025-03-13 21:37:37"
+  },
+  {
+    "id": 85,
+    "product_id": 21,
+    "product_name": "PracticalLiving Coffee Maker",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 5,
+    "title": "Very satisfied with maker",
+    "comment": "Love this maker. Works perfectly and looks great.",
+    "pros": [
+      "Good quality",
+      "Durable",
+      "Easy to install",
+      "Works as expected"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 1,
+      "total_votes": 1,
+      "helpfulness_ratio": 1.0
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-01-30 12:55:11",
+    "created_at": "2025-01-30 12:55:11",
+    "updated_at": "2025-01-30 12:55:11"
+  },
+  {
+    "id": 86,
+    "product_id": 21,
+    "product_name": "PracticalLiving Coffee Maker",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 5,
+    "title": "Love this maker",
+    "comment": "Great maker! Exactly what I was looking for.",
+    "pros": [
+      "Durable",
+      "Good design",
+      "Easy to install"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 1,
+      "total_votes": 3,
+      "helpfulness_ratio": 0.33
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-06-18 07:39:30",
+    "created_at": "2025-06-18 07:39:30",
+    "updated_at": "2025-06-18 07:39:30"
+  },
+  {
+    "id": 87,
+    "product_id": 21,
+    "product_name": "PracticalLiving Coffee Maker",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 5,
+    "title": "Love this maker",
+    "comment": "Love this maker. Works perfectly and looks great.",
+    "pros": [
+      "Durable",
+      "Good design"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 11,
+      "total_votes": 19,
+      "helpfulness_ratio": 0.58
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-08-19 21:30:24",
+    "created_at": "2025-08-19 21:30:24",
+    "updated_at": "2025-08-19 21:30:24"
+  },
+  {
+    "id": 88,
+    "product_id": 23,
+    "product_name": "GardenPro Blender",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 5,
+    "title": "Outstanding blender",
+    "comment": "Great blender! Exactly what I was looking for.",
+    "pros": [
+      "Durable",
+      "Easy to install",
+      "Good design"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 17,
+      "total_votes": 34,
+      "helpfulness_ratio": 0.5
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": true
+    },
+    "review_date": "2025-10-24 14:24:54",
+    "created_at": "2025-10-24 14:24:54",
+    "updated_at": "2025-10-24 14:24:54"
+  },
+  {
+    "id": 89,
+    "product_id": 23,
+    "product_name": "GardenPro Blender",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 5,
+    "title": "Outstanding blender",
+    "comment": "Very satisfied with this purchase. Good value for money.",
+    "pros": [
+      "Durable",
+      "Good design"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 40,
+      "total_votes": 58,
+      "helpfulness_ratio": 0.69
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-04-05 07:37:05",
+    "created_at": "2025-04-05 07:37:05",
+    "updated_at": "2025-04-05 07:37:05"
+  },
+  {
+    "id": 90,
+    "product_id": 23,
+    "product_name": "GardenPro Blender",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 5,
+    "title": "Very satisfied with blender",
+    "comment": "Love this blender. Works perfectly and looks great.",
+    "pros": [
+      "Works as expected",
+      "Durable",
+      "Good quality"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 54,
+      "total_votes": 61,
+      "helpfulness_ratio": 0.89
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-06-21 09:07:51",
+    "created_at": "2025-06-21 09:07:51",
+    "updated_at": "2025-06-21 09:07:51"
+  },
+  {
+    "id": 91,
+    "product_id": 23,
+    "product_name": "GardenPro Blender",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 5,
+    "title": "Love this blender",
+    "comment": "Love this blender. Works perfectly and looks great.",
+    "pros": [
+      "Good design",
+      "Durable",
+      "Easy to install",
+      "Good quality"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 0,
+      "total_votes": 3,
+      "helpfulness_ratio": 0.0
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-10-10 18:12:06",
+    "created_at": "2025-10-10 18:12:06",
+    "updated_at": "2025-10-10 18:12:06"
+  },
+  {
+    "id": 92,
+    "product_id": 24,
+    "product_name": "ComfortZone Lamp",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 3,
+    "title": "Good lamp, but...",
+    "comment": "Average quality. Does the job but nothing special.",
+    "pros": [
+      "Good quality"
+    ],
+    "cons": [
+      "Installation difficult",
+      "Build quality poor"
+    ],
+    "helpfulness": {
+      "helpful_votes": 90,
+      "total_votes": 109,
+      "helpfulness_ratio": 0.83
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-03-16 10:54:05",
+    "created_at": "2025-03-16 10:54:05",
+    "updated_at": "2025-03-16 10:54:05"
+  },
+  {
+    "id": 93,
+    "product_id": 24,
+    "product_name": "ComfortZone Lamp",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 5,
+    "title": "Love this lamp",
+    "comment": "Great lamp! Exactly what I was looking for.",
+    "pros": [
+      "Good quality",
+      "Good design",
+      "Easy to install"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 69,
+      "total_votes": 79,
+      "helpfulness_ratio": 0.87
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-05-24 13:49:47",
+    "created_at": "2025-05-24 13:49:47",
+    "updated_at": "2025-05-24 13:49:47"
+  },
+  {
+    "id": 94,
+    "product_id": 24,
+    "product_name": "ComfortZone Lamp",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 5,
+    "title": "Very satisfied with lamp",
+    "comment": "Outstanding lamp. Will definitely buy again.",
+    "pros": [
+      "Durable",
+      "Good design",
+      "Works as expected"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 38,
+      "total_votes": 39,
+      "helpfulness_ratio": 0.97
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-03-15 23:34:01",
+    "created_at": "2025-03-15 23:34:01",
+    "updated_at": "2025-03-15 23:34:01"
+  },
+  {
+    "id": 95,
+    "product_id": 24,
+    "product_name": "ComfortZone Lamp",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 5,
+    "title": "Great lamp!",
+    "comment": "Very satisfied with this purchase. Good value for money.",
+    "pros": [
+      "Good design",
+      "Easy to install",
+      "Durable"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 95,
+      "total_votes": 110,
+      "helpfulness_ratio": 0.86
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-07-27 11:34:22",
+    "created_at": "2025-07-27 11:34:22",
+    "updated_at": "2025-07-27 11:34:22"
+  },
+  {
+    "id": 96,
+    "product_id": 24,
+    "product_name": "ComfortZone Lamp",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 5,
+    "title": "Love this lamp",
+    "comment": "Great lamp! Exactly what I was looking for.",
+    "pros": [
+      "Durable",
+      "Easy to install",
+      "Good quality",
+      "Good design"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 88,
+      "total_votes": 102,
+      "helpfulness_ratio": 0.86
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-09-28 16:33:46",
+    "created_at": "2025-09-28 16:33:46",
+    "updated_at": "2025-09-28 16:33:46"
+  },
+  {
+    "id": 97,
+    "product_id": 25,
+    "product_name": "ActiveLife Yoga Mat",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 5,
+    "title": "Great mat!",
+    "comment": "Love this mat. Works perfectly and looks great.",
+    "pros": [
+      "Comfortable",
+      "Works well",
+      "Good value"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 80,
+      "total_votes": 87,
+      "helpfulness_ratio": 0.92
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-02-04 07:22:22",
+    "created_at": "2025-02-04 07:22:22",
+    "updated_at": "2025-02-04 07:22:22"
+  },
+  {
+    "id": 98,
+    "product_id": 25,
+    "product_name": "ActiveLife Yoga Mat",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 5,
+    "title": "Very satisfied with mat",
+    "comment": "Love this mat. Works perfectly and looks great.",
+    "pros": [
+      "Good quality",
+      "Works well",
+      "Good value",
+      "Comfortable"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 28,
+      "total_votes": 43,
+      "helpfulness_ratio": 0.65
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-05-09 16:20:47",
+    "created_at": "2025-05-09 16:20:47",
+    "updated_at": "2025-05-09 16:20:47"
+  },
+  {
+    "id": 99,
+    "product_id": 25,
+    "product_name": "ActiveLife Yoga Mat",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 4,
+    "title": "Very satisfied with mat",
+    "comment": "Outstanding mat. Will definitely buy again.",
+    "pros": [
+      "Works well",
+      "Comfortable"
+    ],
+    "cons": [
+      "Sizing issues"
+    ],
+    "helpfulness": {
+      "helpful_votes": 35,
+      "total_votes": 41,
+      "helpfulness_ratio": 0.85
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-10-17 06:35:25",
+    "created_at": "2025-10-17 06:35:25",
+    "updated_at": "2025-10-17 06:35:25"
+  },
+  {
+    "id": 100,
+    "product_id": 25,
+    "product_name": "ActiveLife Yoga Mat",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 5,
+    "title": "Outstanding mat",
+    "comment": "Great mat! Exactly what I was looking for.",
+    "pros": [
+      "Durable",
+      "Good value",
+      "Comfortable"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 91,
+      "total_votes": 110,
+      "helpfulness_ratio": 0.83
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-08-08 16:12:49",
+    "created_at": "2025-08-08 16:12:49",
+    "updated_at": "2025-08-08 16:12:49"
+  },
+  {
+    "id": 101,
+    "product_id": 25,
+    "product_name": "ActiveLife Yoga Mat",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 4,
+    "title": "Love this mat",
+    "comment": "Love this mat. Works perfectly and looks great.",
+    "pros": [
+      "Works well",
+      "Durable"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 25,
+      "total_votes": 38,
+      "helpfulness_ratio": 0.66
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-08-03 16:33:46",
+    "created_at": "2025-08-03 16:33:46",
+    "updated_at": "2025-08-03 16:33:46"
+  },
+  {
+    "id": 102,
+    "product_id": 26,
+    "product_name": "PowerSport Swimming Goggles",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 4,
+    "title": "Love this goggles",
+    "comment": "Love this goggles. Works perfectly and looks great.",
+    "pros": [
+      "Comfortable",
+      "Good quality",
+      "Durable"
+    ],
+    "cons": [
+      "Sizing issues"
+    ],
+    "helpfulness": {
+      "helpful_votes": 44,
+      "total_votes": 54,
+      "helpfulness_ratio": 0.81
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-09-26 03:00:53",
+    "created_at": "2025-09-26 03:00:53",
+    "updated_at": "2025-09-26 03:00:53"
+  },
+  {
+    "id": 103,
+    "product_id": 26,
+    "product_name": "PowerSport Swimming Goggles",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 5,
+    "title": "Love this goggles",
+    "comment": "Love this goggles. Works perfectly and looks great.",
+    "pros": [
+      "Durable",
+      "Works well",
+      "Comfortable",
+      "Good value"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 86,
+      "total_votes": 101,
+      "helpfulness_ratio": 0.85
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-07-13 07:39:30",
+    "created_at": "2025-07-13 07:39:30",
+    "updated_at": "2025-07-13 07:39:30"
+  },
+  {
+    "id": 104,
+    "product_id": 26,
+    "product_name": "PowerSport Swimming Goggles",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 5,
+    "title": "Love this goggles",
+    "comment": "Very satisfied with this purchase. Good value for money.",
+    "pros": [
+      "Works well",
+      "Good value"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 59,
+      "total_votes": 72,
+      "helpfulness_ratio": 0.82
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": true
+    },
+    "review_date": "2026-01-19 23:47:13",
+    "created_at": "2026-01-19 23:47:13",
+    "updated_at": "2026-01-19 23:47:13"
+  },
+  {
+    "id": 105,
+    "product_id": 26,
+    "product_name": "PowerSport Swimming Goggles",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 5,
+    "title": "Love this goggles",
+    "comment": "Very satisfied with this purchase. Good value for money.",
+    "pros": [
+      "Good value",
+      "Works well",
+      "Durable"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 75,
+      "total_votes": 87,
+      "helpfulness_ratio": 0.86
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-01-20 05:06:23",
+    "created_at": "2025-01-20 05:06:23",
+    "updated_at": "2025-01-20 05:06:23"
+  },
+  {
+    "id": 106,
+    "product_id": 26,
+    "product_name": "PowerSport Swimming Goggles",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 5,
+    "title": "Excellent quality goggles",
+    "comment": "Excellent quality and fast shipping. Highly recommend!",
+    "pros": [
+      "Works well",
+      "Good value"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 46,
+      "total_votes": 51,
+      "helpfulness_ratio": 0.9
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-01-26 10:43:00",
+    "created_at": "2025-01-26 10:43:00",
+    "updated_at": "2025-01-26 10:43:00"
+  },
+  {
+    "id": 107,
+    "product_id": 27,
+    "product_name": "FitGear Protein Powder",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 5,
+    "title": "Very satisfied with powder",
+    "comment": "Excellent quality and fast shipping. Highly recommend!",
+    "pros": [
+      "Good quality",
+      "Durable",
+      "Good value"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 16,
+      "total_votes": 25,
+      "helpfulness_ratio": 0.64
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-11-20 09:05:47",
+    "created_at": "2025-11-20 09:05:47",
+    "updated_at": "2025-11-20 09:05:47"
+  },
+  {
+    "id": 108,
+    "product_id": 27,
+    "product_name": "FitGear Protein Powder",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 5,
+    "title": "Love this powder",
+    "comment": "Outstanding powder. Will definitely buy again.",
+    "pros": [
+      "Works well",
+      "Good quality",
+      "Good value"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 11,
+      "total_votes": 22,
+      "helpfulness_ratio": 0.5
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-11-10 20:16:11",
+    "created_at": "2025-11-10 20:16:11",
+    "updated_at": "2025-11-10 20:16:11"
+  },
+  {
+    "id": 109,
+    "product_id": 27,
+    "product_name": "FitGear Protein Powder",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 5,
+    "title": "Outstanding powder",
+    "comment": "Love this powder. Works perfectly and looks great.",
+    "pros": [
+      "Good value",
+      "Good quality",
+      "Works well"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 70,
+      "total_votes": 86,
+      "helpfulness_ratio": 0.81
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-11-03 14:12:16",
+    "created_at": "2025-11-03 14:12:16",
+    "updated_at": "2025-11-03 14:12:16"
+  },
+  {
+    "id": 110,
+    "product_id": 27,
+    "product_name": "FitGear Protein Powder",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 4,
+    "title": "Love this powder",
+    "comment": "Love this powder. Works perfectly and looks great.",
+    "pros": [
+      "Good value",
+      "Durable"
+    ],
+    "cons": [
+      "Uncomfortable"
+    ],
+    "helpfulness": {
+      "helpful_votes": 94,
+      "total_votes": 108,
+      "helpfulness_ratio": 0.87
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-06-05 22:51:53",
+    "created_at": "2025-06-05 22:51:53",
+    "updated_at": "2025-06-05 22:51:53"
+  },
+  {
+    "id": 111,
+    "product_id": 27,
+    "product_name": "FitGear Protein Powder",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 5,
+    "title": "Very satisfied with powder",
+    "comment": "Outstanding powder. Will definitely buy again.",
+    "pros": [
+      "Works well",
+      "Good quality",
+      "Comfortable",
+      "Good value"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 19,
+      "total_votes": 34,
+      "helpfulness_ratio": 0.56
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-11-18 18:54:51",
+    "created_at": "2025-11-18 18:54:51",
+    "updated_at": "2025-11-18 18:54:51"
+  },
+  {
+    "id": 112,
+    "product_id": 28,
+    "product_name": "SportCraft Running Shoes",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 5,
+    "title": "Excellent quality shoes",
+    "comment": "Excellent quality and fast shipping. Highly recommend!",
+    "pros": [
+      "Durable",
+      "Good quality",
+      "Works well"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 74,
+      "total_votes": 88,
+      "helpfulness_ratio": 0.84
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-08-25 23:32:34",
+    "created_at": "2025-08-25 23:32:34",
+    "updated_at": "2025-08-25 23:32:34"
+  },
+  {
+    "id": 113,
+    "product_id": 28,
+    "product_name": "SportCraft Running Shoes",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 4,
+    "title": "Great shoes!",
+    "comment": "Very satisfied with this purchase. Good value for money.",
+    "pros": [
+      "Works well",
+      "Good quality",
+      "Comfortable"
+    ],
+    "cons": [
+      "Poor durability"
+    ],
+    "helpfulness": {
+      "helpful_votes": 52,
+      "total_votes": 69,
+      "helpfulness_ratio": 0.75
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-04-13 16:17:36",
+    "created_at": "2025-04-13 16:17:36",
+    "updated_at": "2025-04-13 16:17:36"
+  },
+  {
+    "id": 114,
+    "product_id": 28,
+    "product_name": "SportCraft Running Shoes",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 5,
+    "title": "Excellent quality shoes",
+    "comment": "Outstanding shoes. Will definitely buy again.",
+    "pros": [
+      "Good quality",
+      "Good value"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 48,
+      "total_votes": 64,
+      "helpfulness_ratio": 0.75
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-12-01 01:34:12",
+    "created_at": "2025-12-01 01:34:12",
+    "updated_at": "2025-12-01 01:34:12"
+  },
+  {
+    "id": 115,
+    "product_id": 28,
+    "product_name": "SportCraft Running Shoes",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 5,
+    "title": "Very satisfied with shoes",
+    "comment": "Outstanding shoes. Will definitely buy again.",
+    "pros": [
+      "Good value",
+      "Comfortable"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 77,
+      "total_votes": 87,
+      "helpfulness_ratio": 0.89
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-09-04 21:51:10",
+    "created_at": "2025-09-04 21:51:10",
+    "updated_at": "2025-09-04 21:51:10"
+  },
+  {
+    "id": 116,
+    "product_id": 28,
+    "product_name": "SportCraft Running Shoes",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 5,
+    "title": "Love this shoes",
+    "comment": "Excellent quality and fast shipping. Highly recommend!",
+    "pros": [
+      "Works well",
+      "Good value",
+      "Good quality"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 46,
+      "total_votes": 56,
+      "helpfulness_ratio": 0.82
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": true
+    },
+    "review_date": "2024-12-28 12:48:52",
+    "created_at": "2024-12-28 12:48:52",
+    "updated_at": "2024-12-28 12:48:52"
+  },
+  {
+    "id": 117,
+    "product_id": 29,
+    "product_name": "ActiveZone Bicycle",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 2,
+    "title": "Not what I expected",
+    "comment": "Would not recommend. Had several issues.",
+    "pros": [],
+    "cons": [
+      "Not as expected",
+      "Uncomfortable"
+    ],
+    "helpfulness": {
+      "helpful_votes": 34,
+      "total_votes": 36,
+      "helpfulness_ratio": 0.94
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-03-26 10:39:56",
+    "created_at": "2025-03-26 10:39:56",
+    "updated_at": "2025-03-26 10:39:56"
+  },
+  {
+    "id": 118,
+    "product_id": 29,
+    "product_name": "ActiveZone Bicycle",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 5,
+    "title": "Outstanding bicycle",
+    "comment": "Outstanding bicycle. Will definitely buy again.",
+    "pros": [
+      "Works well",
+      "Comfortable",
+      "Durable",
+      "Good quality"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 73,
+      "total_votes": 88,
+      "helpfulness_ratio": 0.83
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Desktop",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-02-20 07:19:29",
+    "created_at": "2025-02-20 07:19:29",
+    "updated_at": "2025-02-20 07:19:29"
+  },
+  {
+    "id": 119,
+    "product_id": 29,
+    "product_name": "ActiveZone Bicycle",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 4,
+    "title": "Great bicycle!",
+    "comment": "Great bicycle! Exactly what I was looking for.",
+    "pros": [
+      "Durable",
+      "Works well",
+      "Comfortable",
+      "Good quality"
+    ],
+    "cons": [
+      "Sizing issues"
+    ],
+    "helpfulness": {
+      "helpful_votes": 51,
+      "total_votes": 67,
+      "helpfulness_ratio": 0.76
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-07-25 16:33:46",
+    "created_at": "2025-07-25 16:33:46",
+    "updated_at": "2025-07-25 16:33:46"
+  },
+  {
+    "id": 120,
+    "product_id": 29,
+    "product_name": "ActiveZone Bicycle",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 5,
+    "title": "Excellent quality bicycle",
+    "comment": "Very satisfied with this purchase. Good value for money.",
+    "pros": [
+      "Good quality",
+      "Comfortable",
+      "Works well"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 78,
+      "total_votes": 80,
+      "helpfulness_ratio": 0.97
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": true
+    },
+    "review_date": "2025-10-03 18:13:32",
+    "created_at": "2025-10-03 18:13:32",
+    "updated_at": "2025-10-03 18:13:32"
+  },
+  {
+    "id": 121,
+    "product_id": 29,
+    "product_name": "ActiveZone Bicycle",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 4,
+    "title": "Great bicycle!",
+    "comment": "Very satisfied with this purchase. Good value for money.",
+    "pros": [
+      "Durable",
+      "Good value",
+      "Works well"
+    ],
+    "cons": [
+      "Uncomfortable"
+    ],
+    "helpfulness": {
+      "helpful_votes": 6,
+      "total_votes": 8,
+      "helpfulness_ratio": 0.75
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-07-07 02:15:52",
+    "created_at": "2025-07-07 02:15:52",
+    "updated_at": "2025-07-07 02:15:52"
+  },
+  {
+    "id": 122,
+    "product_id": 30,
+    "product_name": "EndurancePro Fitness Tracker",
+    "user_id": 3,
+    "user_name": "Stacey R.",
+    "rating": 5,
+    "title": "Outstanding tracker",
+    "comment": "Love this tracker. Works perfectly and looks great.",
+    "pros": [
+      "Comfortable",
+      "Good value",
+      "Works well"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 62,
+      "total_votes": 81,
+      "helpfulness_ratio": 0.77
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-09-27 16:17:54",
+    "created_at": "2025-09-27 16:17:54",
+    "updated_at": "2025-09-27 16:17:54"
+  },
+  {
+    "id": 123,
+    "product_id": 30,
+    "product_name": "EndurancePro Fitness Tracker",
+    "user_id": 5,
+    "user_name": "Micheal C.",
+    "rating": 4,
+    "title": "Great tracker!",
+    "comment": "Outstanding tracker. Will definitely buy again.",
+    "pros": [
+      "Durable",
+      "Good quality",
+      "Comfortable"
+    ],
+    "cons": [
+      "Sizing issues"
+    ],
+    "helpfulness": {
+      "helpful_votes": 45,
+      "total_votes": 48,
+      "helpfulness_ratio": 0.94
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Tablet",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-12-03 23:47:13",
+    "created_at": "2025-12-03 23:47:13",
+    "updated_at": "2025-12-03 23:47:13"
+  },
+  {
+    "id": 124,
+    "product_id": 30,
+    "product_name": "EndurancePro Fitness Tracker",
+    "user_id": 4,
+    "user_name": "Sean C.",
+    "rating": 4,
+    "title": "Very satisfied with tracker",
+    "comment": "Very satisfied with this purchase. Good value for money.",
+    "pros": [
+      "Good quality",
+      "Durable",
+      "Comfortable"
+    ],
+    "cons": [
+      "Sizing issues"
+    ],
+    "helpfulness": {
+      "helpful_votes": 3,
+      "total_votes": 23,
+      "helpfulness_ratio": 0.13
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": false,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-07-14 14:28:21",
+    "created_at": "2025-07-14 14:28:21",
+    "updated_at": "2025-07-14 14:28:21"
+  },
+  {
+    "id": 125,
+    "product_id": 30,
+    "product_name": "EndurancePro Fitness Tracker",
+    "user_id": 1,
+    "user_name": "Morgan B.",
+    "rating": 5,
+    "title": "Excellent quality tracker",
+    "comment": "Great tracker! Exactly what I was looking for.",
+    "pros": [
+      "Durable",
+      "Good value",
+      "Works well",
+      "Good quality"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 47,
+      "total_votes": 62,
+      "helpfulness_ratio": 0.76
+    },
+    "metadata": {
+      "verified_purchase": true,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-02-13 19:47:58",
+    "created_at": "2025-02-13 19:47:58",
+    "updated_at": "2025-02-13 19:47:58"
+  },
+  {
+    "id": 126,
+    "product_id": 30,
+    "product_name": "EndurancePro Fitness Tracker",
+    "user_id": 2,
+    "user_name": "David G.",
+    "rating": 5,
+    "title": "Great tracker!",
+    "comment": "Great tracker! Exactly what I was looking for.",
+    "pros": [
+      "Good quality",
+      "Works well",
+      "Good value",
+      "Comfortable"
+    ],
+    "cons": [],
+    "helpfulness": {
+      "helpful_votes": 63,
+      "total_votes": 76,
+      "helpfulness_ratio": 0.83
+    },
+    "metadata": {
+      "verified_purchase": false,
+      "early_reviewer": true,
+      "vine_customer": false,
+      "device_used": "Mobile",
+      "review_language": "en",
+      "contains_media": false
+    },
+    "review_date": "2025-02-19 12:55:11",
+    "created_at": "2025-02-19 12:55:11",
+    "updated_at": "2025-02-19 12:55:11"
+  }
+]

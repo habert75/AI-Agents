@@ -1,0 +1,704 @@
+[
+  {
+    "type": "text",
+    "bbox": [
+      0.715133547782898,
+      0.5278925895690918,
+      0.7649851441383362,
+      0.5444214940071106
+    ],
+    "interactivity": false,
+    "content": "Out-of-this --",
+    "source": "box_ocr_content_ocr",
+    "id": 0
+  },
+  {
+    "type": "text",
+    "bbox": [
+      0.715133547782898,
+      0.5506198406219482,
+      0.7626112699508667,
+      0.5650826692581177
+    ],
+    "interactivity": false,
+    "content": "world trivia",
+    "source": "box_ocr_content_ocr",
+    "id": 1
+  },
+  {
+    "type": "text",
+    "bbox": [
+      0.5632047653198242,
+      0.7902892827987671,
+      0.6201780438423157,
+      0.8068181872367859
+    ],
+    "interactivity": false,
+    "content": "Games for you",
+    "source": "box_ocr_content_ocr",
+    "id": 2
+  },
+  {
+    "type": "text",
+    "bbox": [
+      0.7471809983253479,
+      0.7923553586006165,
+      0.7780415415763855,
+      0.8047520518302917
+    ],
+    "interactivity": false,
+    "content": "See more",
+    "source": "box_ocr_content_ocr",
+    "id": 3
+  },
+  {
+    "type": "text",
+    "bbox": [
+      0.029080118983983994,
+      0.9597107172012329,
+      0.045697327703237534,
+      0.9741735458374023
+    ],
+    "interactivity": false,
+    "content": "37'F",
+    "source": "box_ocr_content_ocr",
+    "id": 4
+  },
+  {
+    "type": "text",
+    "bbox": [
+      0.9620177745819092,
+      0.9597107172012329,
+      0.977448046207428,
+      0.9741735458374023
+    ],
+    "interactivity": false,
+    "content": "7.53",
+    "source": "box_ocr_content_ocr",
+    "id": 5
+  },
+  {
+    "type": "text",
+    "bbox": [
+      0.029080118983983994,
+      0.9783057570457458,
+      0.07655785977840424,
+      0.9927685856819153
+    ],
+    "interactivity": false,
+    "content": "Mosty cloudy",
+    "source": "box_ocr_content_ocr",
+    "id": 6
+  },
+  {
+    "type": "text",
+    "bbox": [
+      0.9548961520195007,
+      0.9762396812438965,
+      0.9905044436454773,
+      0.9927685856819153
+    ],
+    "interactivity": false,
+    "content": "12/4/2025",
+    "source": "box_ocr_content_ocr",
+    "id": 7
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5359311103820801,
+      0.2588634490966797,
+      0.7907271385192871,
+      0.4367813766002655
+    ],
+    "interactivity": true,
+    "content": "December Cold Moon ",
+    "source": "box_yolo_content_ocr",
+    "id": 8
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.6217413544654846,
+      0.4457221031188965,
+      0.7040721774101257,
+      0.5767960548400879
+    ],
+    "interactivity": true,
+    "content": "The moon'$ slow drift ",
+    "source": "box_yolo_content_ocr",
+    "id": 9
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5359463691711426,
+      0.4456848204135895,
+      0.618095874786377,
+      0.5776651501655579
+    ],
+    "interactivity": true,
+    "content": "Space style sticker with Al ",
+    "source": "box_yolo_content_ocr",
+    "id": 10
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.6047974824905396,
+      0.8160114288330078,
+      0.6631404161453247,
+      0.9333257079124451
+    ],
+    "interactivity": true,
+    "content": "Steal Brainrot ",
+    "source": "box_yolo_content_ocr",
+    "id": 11
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.6630492210388184,
+      0.8157580494880676,
+      0.7212203145027161,
+      0.9332852363586426
+    ],
+    "interactivity": true,
+    "content": "Blockbuster ",
+    "source": "box_yolo_content_ocr",
+    "id": 12
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5460485816001892,
+      0.669991672039032,
+      0.6623654961585999,
+      0.7043172717094421
+    ],
+    "interactivity": true,
+    "content": "venezuela news ",
+    "source": "box_yolo_content_ocr",
+    "id": 13
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5459975004196167,
+      0.6301214694976807,
+      0.6623769402503967,
+      0.6656296253204346
+    ],
+    "interactivity": true,
+    "content": "gwen stefani ",
+    "source": "box_yolo_content_ocr",
+    "id": 14
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5448647737503052,
+      0.8154922723770142,
+      0.6040120124816895,
+      0.9366350769996643
+    ],
+    "interactivity": true,
+    "content": "Space Waves ",
+    "source": "box_yolo_content_ocr",
+    "id": 15
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.6637999415397644,
+      0.6699187755584717,
+      0.7800543904304504,
+      0.7049386501312256
+    ],
+    "interactivity": true,
+    "content": "taylor swift ",
+    "source": "box_yolo_content_ocr",
+    "id": 16
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.6628105044364929,
+      0.7093106508255005,
+      0.7796971797943115,
+      0.7441972494125366
+    ],
+    "interactivity": true,
+    "content": "powerball winning ",
+    "source": "box_yolo_content_ocr",
+    "id": 17
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.6641128063201904,
+      0.6294592022895813,
+      0.7801470756530762,
+      0.6659801006317139
+    ],
+    "interactivity": true,
+    "content": "chris paul ",
+    "source": "box_yolo_content_ocr",
+    "id": 18
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.7229034900665283,
+      0.8154962062835693,
+      0.7769473195075989,
+      0.9347876310348511
+    ],
+    "interactivity": true,
+    "content": "Cut tne Rope ",
+    "source": "box_yolo_content_ocr",
+    "id": 19
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.342791885137558,
+      0.9550920128822327,
+      0.47487300634384155,
+      0.9913899302482605
+    ],
+    "interactivity": true,
+    "content": "Fearch ",
+    "source": "box_yolo_content_ocr",
+    "id": 20
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5458967089653015,
+      0.7094778418540955,
+      0.6617835760116577,
+      0.7436336278915405
+    ],
+    "interactivity": true,
+    "content": "ihsa football playoffs ",
+    "source": "box_yolo_content_ocr",
+    "id": 21
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.0010814726119861007,
+      0.10644165426492691,
+      0.04259438440203667,
+      0.19842098653316498
+    ],
+    "interactivity": true,
+    "content": "Microsoft Edge ",
+    "source": "box_yolo_content_ocr",
+    "id": 22
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.35376447439193726,
+      0.2494158148765564,
+      0.5188347101211548,
+      0.29723069071769714
+    ],
+    "interactivity": true,
+    "content": "Notepad ",
+    "source": "box_yolo_content_ocr",
+    "id": 23
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.35198017954826355,
+      0.2962177097797394,
+      0.520163893699646,
+      0.3448147177696228
+    ],
+    "interactivity": true,
+    "content": "Command Prompt ",
+    "source": "box_yolo_content_ocr",
+    "id": 24
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.0,
+      0.20875351130962372,
+      0.04437047988176346,
+      0.299833208322525
+    ],
+    "interactivity": true,
+    "content": "Visual Studio Code ",
+    "source": "box_yolo_content_ocr",
+    "id": 25
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.3481881022453308,
+      0.3434842824935913,
+      0.5169476270675659,
+      0.3924337327480316
+    ],
+    "interactivity": true,
+    "content": "Control Panel ",
+    "source": "box_yolo_content_ocr",
+    "id": 26
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.0,
+      0.0017949329921975732,
+      0.04433208703994751,
+      0.09756051748991013
+    ],
+    "interactivity": true,
+    "content": "Recycle Bin ",
+    "source": "box_yolo_content_ocr",
+    "id": 27
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.9181317687034607,
+      0.9519060850143433,
+      0.9505749940872192,
+      0.9971869587898254
+    ],
+    "interactivity": true,
+    "content": "ch)) ",
+    "source": "box_yolo_content_ocr",
+    "id": 28
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.543651282787323,
+      0.007378856651484966,
+      0.5843278169631958,
+      0.09438131004571915
+    ],
+    "interactivity": true,
+    "content": "Learn about this picture ",
+    "source": "box_yolo_content_ocr",
+    "id": 29
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.3491581082344055,
+      0.3914487361907959,
+      0.5159253478050232,
+      0.43691104650497437
+    ],
+    "interactivity": true,
+    "content": "Task Manager ",
+    "source": "box_yolo_content_ocr",
+    "id": 30
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.3495798408985138,
+      0.20823730528354645,
+      0.5191546678543091,
+      0.2502453029155731
+    ],
+    "interactivity": true,
+    "content": "Recent ",
+    "source": "box_yolo_content_ocr",
+    "id": 31
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5365870594978333,
+      0.2198616862297058,
+      0.5597593188285828,
+      0.24018624424934387
+    ],
+    "interactivity": true,
+    "content": "Today ",
+    "source": "box_yolo_content_ocr",
+    "id": 32
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5710902810096741,
+      0.21983765065670013,
+      0.6199507117271423,
+      0.23940864205360413
+    ],
+    "interactivity": true,
+    "content": "December ",
+    "source": "box_yolo_content_ocr",
+    "id": 33
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5413751602172852,
+      0.5868929028511047,
+      0.786342978477478,
+      0.6281237006187439
+    ],
+    "interactivity": true,
+    "content": "Trending searches ",
+    "source": "box_yolo_content_ocr",
+    "id": 34
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.6575609445571899,
+      0.9534217715263367,
+      0.6828651428222656,
+      0.9992339015007019
+    ],
+    "interactivity": true,
+    "content": "Mail",
+    "source": "box_yolo_content_yolo",
+    "id": 35
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5799936056137085,
+      0.9512850046157837,
+      0.6047336459159851,
+      0.9992585182189941
+    ],
+    "interactivity": true,
+    "content": "Microsoft 365",
+    "source": "box_yolo_content_yolo",
+    "id": 36
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5547467470169067,
+      0.9516053795814514,
+      0.5791968107223511,
+      0.9991468787193298
+    ],
+    "interactivity": true,
+    "content": "Microsoft Edge browser",
+    "source": "box_yolo_content_yolo",
+    "id": 37
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.6058278679847717,
+      0.9519689083099365,
+      0.6318467259407043,
+      1.0
+    ],
+    "interactivity": true,
+    "content": "Microsoft Outlook",
+    "source": "box_yolo_content_yolo",
+    "id": 38
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.4758186340332031,
+      0.9539012312889099,
+      0.5000237822532654,
+      0.9966119527816772
+    ],
+    "interactivity": true,
+    "content": "Copy",
+    "source": "box_yolo_content_yolo",
+    "id": 39
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.631877601146698,
+      0.9524853229522705,
+      0.6581475138664246,
+      1.0
+    ],
+    "interactivity": true,
+    "content": "Toggle Terminal",
+    "source": "box_yolo_content_yolo",
+    "id": 40
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5282814502716064,
+      0.951461911201477,
+      0.5536717176437378,
+      0.9978218674659729
+    ],
+    "interactivity": true,
+    "content": "folder",
+    "source": "box_yolo_content_yolo",
+    "id": 41
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.31651929020881653,
+      0.9538953304290771,
+      0.34092265367507935,
+      0.9965352416038513
+    ],
+    "interactivity": true,
+    "content": "Windows",
+    "source": "box_yolo_content_yolo",
+    "id": 42
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.5020599961280823,
+      0.9524797201156616,
+      0.5266211628913879,
+      0.9957855939865112
+    ],
+    "interactivity": true,
+    "content": "Microsoft Edge browser",
+    "source": "box_yolo_content_yolo",
+    "id": 43
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.7640991806983948,
+      0.21145512163639069,
+      0.788965106010437,
+      0.24939695000648499
+    ],
+    "interactivity": true,
+    "content": "Microsoft 365",
+    "source": "box_yolo_content_yolo",
+    "id": 44
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.8980329632759094,
+      0.9542498588562012,
+      0.918248176574707,
+      0.9940494894981384
+    ],
+    "interactivity": true,
+    "content": "Arrow",
+    "source": "box_yolo_content_yolo",
+    "id": 45
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.7447546720504761,
+      0.2123188078403473,
+      0.7629725337028503,
+      0.24817857146263123
+    ],
+    "interactivity": true,
+    "content": "More options",
+    "source": "box_yolo_content_yolo",
+    "id": 46
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.8807500600814819,
+      0.9566454887390137,
+      0.897569477558136,
+      0.9906110763549805
+    ],
+    "interactivity": true,
+    "content": "Go to the next item",
+    "source": "box_yolo_content_yolo",
+    "id": 47
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.7915566563606262,
+      0.2599109709262848,
+      0.8026782274246216,
+      0.28581365942955017
+    ],
+    "interactivity": true,
+    "content": "M0,0L9,5 4.5,5z",
+    "source": "box_yolo_content_yolo",
+    "id": 48
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.7750384211540222,
+      0.8390296697616577,
+      0.7901366353034973,
+      0.8849413394927979
+    ],
+    "interactivity": true,
+    "content": "Play button.",
+    "source": "box_yolo_content_yolo",
+    "id": 49
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.7900174260139465,
+      0.9095494747161865,
+      0.8045620918273926,
+      0.9382851719856262
+    ],
+    "interactivity": true,
+    "content": "M0,0L9,0 4.5,5z",
+    "source": "box_yolo_content_yolo",
+    "id": 50
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.006599324755370617,
+      0.9504177570343018,
+      0.02988213486969471,
+      0.9950246214866638
+    ],
+    "interactivity": true,
+    "content": "Notifications",
+    "source": "box_yolo_content_yolo",
+    "id": 51
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      0.7773630023002625,
+      0.49307289719581604,
+      0.7900667190551758,
+      0.5303654670715332
+    ],
+    "interactivity": true,
+    "content": "Play button",
+    "source": "box_yolo_content_yolo",
+    "id": 52
+  },
+  {
+    "type": "icon",
+    "bbox": [
+      4.5245142246130854e-05,
+      0.9485878348350525,
+      0.005728414747864008,
+      0.9964156150817871
+    ],
+    "interactivity": true,
+    "content": "a text box or label.",
+    "source": "box_yolo_content_yolo",
+    "id": 53
+  }
+]

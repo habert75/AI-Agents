@@ -1,0 +1,52 @@
+[project]
+name = "rl-trading-bot"
+version = "0.1.0"
+description = "Reinforcement Learning Trading Bot for AI Agents Course"
+readme = "README.md"
+requires-python = ">=3.9"
+
+dependencies = [
+    # Core RL and ML libraries
+    "gymnasium>=0.29.1",
+    "stable-baselines3>=2.2.1",
+    "torch>=2.0.0",
+    
+    # Financial data and analysis
+    "yfinance>=0.2.33",
+    "pandas>=2.1.4",
+    "numpy>=1.26.2",
+    "scipy>=1.11.4",  # Scientific computing library
+    "ta>=0.11.0",  # Technical Analysis library
+    
+    # Visualization
+    "matplotlib>=3.8.2",
+    "seaborn>=0.13.0",
+    "plotly>=5.18.0",
+    
+    # Utilities
+    "tqdm>=4.66.1",
+    "rich>=13.7.0",  # For stable-baselines3 progress bars
+    "pyyaml>=6.0.1",
+    "python-dotenv>=1.0.0",
+    
+    # Jupyter notebooks
+    "jupyter>=1.0.0",
+    "ipywidgets>=8.1.1",
+    
+    # Type checking
+    "mypy>=1.7.1",
+    "types-PyYAML>=6.0.12.12",
+    "pandas-stubs>=2.1.4.231227",
+]
+
+[project.scripts]
+rl-train = "training.train:main"
+rl-demo = "demo:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "."}
+packages = ["environment", "agents", "training", "evaluation"]

@@ -1,0 +1,9 @@
+[project]
+name = "5-agent-with-session-and-context"
+version = "0.1.0"
+description = "Demonstrates the synergy between session (conversation memory) and context (local state)"
+requires-python = ">=3.12"
+dependencies = [
+    "openai-agents>=0.4.1",
+    "redis>=5.2.1",
+]

@@ -1,0 +1,82 @@
+{
+  "session_id": "20251204_175312",
+  "start_time": "2025-12-04T17:53:12.509717",
+  "big_cycles": {
+    "1": {
+      "start_time": "2025-12-04T17:53:12.516626",
+      "node_steps": {
+        "1": {
+          "node_name": "plan",
+          "start_time": "2025-12-04T17:53:12.516781",
+          "small_cycles": null
+        },
+        "2": {
+          "node_name": "execute",
+          "start_time": "2025-12-04T17:53:20.530706",
+          "small_cycles": {
+            "1": {
+              "start_time": "2025-12-04T17:53:20.556240"
+            },
+            "2": {
+              "start_time": "2025-12-04T17:53:30.026515"
+            }
+          }
+        },
+        "3": {
+          "node_name": "replan",
+          "start_time": "2025-12-04T17:53:34.136192",
+          "small_cycles": null
+        }
+      },
+      "total_node_steps": 3,
+      "total_small_cycles": 2
+    },
+    "2": {
+      "start_time": "2025-12-04T17:53:41.500497",
+      "node_steps": {
+        "4": {
+          "node_name": "execute",
+          "start_time": "2025-12-04T17:53:41.501359",
+          "small_cycles": {
+            "1": {
+              "start_time": "2025-12-04T17:53:41.526209"
+            },
+            "2": {
+              "start_time": "2025-12-04T17:53:48.014527"
+            },
+            "3": {
+              "start_time": "2025-12-04T17:53:52.778993"
+            }
+          }
+        },
+        "5": {
+          "node_name": "replan",
+          "start_time": "2025-12-04T17:53:56.484985",
+          "small_cycles": null
+        }
+      },
+      "total_node_steps": 5,
+      "total_small_cycles": 3
+    },
+    "3": {
+      "start_time": "2025-12-04T17:54:04.860777",
+      "node_steps": {
+        "6": {
+          "node_name": "execute",
+          "start_time": "2025-12-04T17:54:04.861670",
+          "small_cycles": {
+            "1": {
+              "start_time": "2025-12-04T17:54:04.888212"
+            }
+          }
+        }
+      },
+      "total_node_steps": 6,
+      "total_small_cycles": 1
+    }
+  },
+  "total_big_cycles": 3,
+  "total_node_steps": 6,
+  "total_small_cycles": 6,
+  "task_completed": false
+}

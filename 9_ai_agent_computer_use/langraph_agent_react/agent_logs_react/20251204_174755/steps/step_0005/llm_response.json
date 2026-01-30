@@ -1,0 +1,17 @@
+{
+  "type": "AIMessage",
+  "content": "",
+  "tool_calls": [
+    {
+      "name": "keyboard_type",
+      "args": {
+        "text": "notepad"
+      },
+      "id": "call_ybYeBuFDjFYbZbeWooUI2qm0",
+      "type": "tool_call"
+    }
+  ],
+  "additional_kwargs": {
+    "refusal": null
+  }
+}
