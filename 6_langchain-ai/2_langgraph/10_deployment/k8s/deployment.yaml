@@ -49,6 +49,21 @@ spec:
                 secretKeyRef:
                   name: langgraph-agent-secrets
                   key: LANGSMITH_API_KEY
+            - name: LANGFUSE_SECRET_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: langgraph-agent-secrets
+                  key: LANGFUSE_SECRET_KEY
+            - name: LANGFUSE_PUBLIC_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: langgraph-agent-secrets
+                  key: LANGFUSE_PUBLIC_KEY
+            - name: LANGFUSE_BASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: langgraph-agent-secrets
+                  key: LANGFUSE_BASE_URL
           ports:
             - containerPort: 8005
           readinessProbe:

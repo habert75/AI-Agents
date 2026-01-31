@@ -1,18 +1,13 @@
-from pydantic import BaseModel
+# Imports
+import os
+import socket
+import uuid
 from typing import Dict
 from contextlib import asynccontextmanager
-from langchain_core.messages import HumanMessage, AIMessage
-from agent import create_agent_graph
-import uuid
-
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
-from typing import Dict
-from contextlib import asynccontextmanager
 from langchain_core.messages import HumanMessage, AIMessage
 from agent import create_agent_graph
-import uuid
-import os
 from langfuse import Langfuse
 # Pydantic models for request/response
 class HealthResponse(BaseModel):
@@ -34,8 +29,22 @@ sessions: Dict[str, list] = {}
 # Global agent graph instance
 agent_graph = None
 
-# Initialize Langfuse from environment variables
-langfuse = Langfuse()
+# Initialize Langfuse with correct BASE_URL for Docker/Kubernetes
+def get_langfuse_base_url():
+    # Use environment variable if set
+    env_url = os.environ.get("LANGFUSE_BASE_URL")
+    if env_url:
+        return env_url
+    # If running in Docker/K8s, use host.docker.internal if available
+    try:
+        # Try to resolve host.docker.internal (works in Docker Desktop)
+        socket.gethostbyname("host.docker.internal")
+        return "http://host.docker.internal:3000"
+    except Exception:
+        # Fallback to localhost
+        return "http://localhost:3000"
+
+langfuse = Langfuse(base_url=get_langfuse_base_url())
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Lifespan context manager for startup and shutdown events."""
@@ -140,4 +149,4 @@ async def clear_session(session_id: str):
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="0.0.0.0", port=8006)
+    uvicorn.run(app, host="0.0.0.0", port=8005)
