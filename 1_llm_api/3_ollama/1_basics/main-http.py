@@ -3,7 +3,7 @@ import requests
 from pprint import pprint
 
 data = {
-    "model": "llama3.2",
+    "model": "mistral",
     "prompt": "Tell me a joke.",
     "stream": False
 }
